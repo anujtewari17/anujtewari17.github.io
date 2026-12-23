@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>How far will an EV go at 70 mph?</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>
+  body{margin:5vw auto;max-width:780px;padding:0 5%;background:#fcfbf7;color:#182f3c;font:19px/1.58 Georgia,serif}h1,h2,h3,table,header,figure,small{font-family:system-ui,sans-serif}h1{font-size:clamp(38px,6vw,65px);line-height:1.05;letter-spacing:-.05em;margin:.5em 0}h1+p{font-size:1.2em;color:#42605d}body:before{content:"HIGHWAY RANGE   /   FIELD NOTES";font:700 13px system-ui;letter-spacing:.15em;color:#08685e;display:block;border-top:5px solid;padding-top:13px}h2{font-size:29px;line-height:1.2;margin-top:1.8em;letter-spacing:-.025em}h3{font-size:20px}a{color:#006b68}table{width:100%;font-size:clamp(12px,2.3vw,16px);border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:10px 4px;border-bottom:1px solid #bbc6c6}th{background:#193949;color:white}tr.even{background:#edf2ee}figure{margin:2em 0;background:#edf2ee;padding:12px}svg{width:100%;height:auto}figcaption{font-size:14px}hr{border:0;border-top:2px solid;margin-top:40px}hr~p{font-size:16px}figure,table{break-inside:avoid}h2,h3{break-after:avoid}@media print{body{font-size:12pt;margin:0;padding:0}*{print-color-adjust:exact}h1{font-size:33pt}table{font-size:10pt}figure{max-width:500px}}
+  </style>
+</head>
+<body>
+<h1 id="how-far-will-an-ev-go-at-70-mph">How far will an EV go at 70 mph?</h1>
+<p><em>We used three details from the spec sheet to predict 65 Out of Spec range tests. The model beat the window sticker on average. Two Mercedes vehicles show why a single forecast can still leave you 80 miles off.</em></p>
+<p>The 2022 Mercedes EQS 450+ sedan went 344 miles in Out of Spec’s highway range test. Our model predicted 345. If we had stopped there, we might have thought we’d figured out highway range.</p>
+<p>Then there was the 2023 EQS SUV 450+. Our model predicted 295 miles. The SUV went <strong>375 miles</strong>, beating the prediction by 80 miles and the sedan by 31.</p>
+<p>Both vehicles had a listed battery capacity of 107.8 kilowatt-hours. The sedan carried a higher range rating, 350 miles against the SUV’s 305. The model followed the ratings and picked the wrong winner.</p>
+<p>The test notes offer some clues. The sedan ran on snow tires in temperatures from 47°F to 69°F. The SUV ran on different tires on an 85°F to 100°F day. More than a year separated the drives. With so many things changing at once, we can’t say how much any one of them mattered.</p>
+<p>That pair captures the challenge of using a highway test to choose a car. A published result tells you what a particular vehicle achieved on a particular drive. How much of that result could you have predicted before the driver left the charger?</p>
+<p><a href="#project">Try the 70 mph range calculator ↓</a></p><h2 id="what-we-asked-the-model-to-predict">What we asked the model to predict</h2>
+<p>We started with 82 entries from <a href="https://outofspecstudios.com/70-mph-range">Out of Spec Studios’ 70 mph range test archive</a>. The dated drives ran from August 2021 through March 2025. We wanted to see how well a buyer could anticipate the result using three pieces of information available on a spec sheet.</p>
+<ul>
+<li><strong>Rated range</strong>, in miles, as recorded in the archive’s EPA field.</li>
+<li><strong>Battery capacity</strong>, in kilowatt-hours, using the figure listed for the vehicle.</li>
+<li><strong>Vehicle class</strong>, using the archive’s categories of sedan, crossover, full-size SUV and truck.</li>
+</ul>
+<p>We left out the manufacturer’s name, the actual weather during the drive and the dashboard efficiency recorded at the finish. That last number would give away much of the answer.</p>
+<p>The target was the distance Out of Spec reported. Its <a href="https://outofspecstudios.com/70-mph-range">published procedure</a> calls for charging to a displayed 100%, setting the recommended tire pressure, checking 70 mph against GPS and avoiding drafting. The usual route runs from Wellington, Colorado, toward Cheyenne, Wyoming, then east along Interstate 80.</p>
+<p>Near depletion, drivers may leave the highway and try to maintain at least 55 mph on frontage roads. The protocol aims to reach a charger around displayed zero. That distinction matters if you’re planning a trip that requires holding 70 mph all the way to the exit.</p>
+<h2 id="why-we-focused-on-recent-model-years">Why we focused on recent model years</h2>
+<p>One entry in the archive describes a 2019 Tesla Model S with 250,000 miles. Another describes a 2017 Chevrolet Bolt with a new battery. A third covers a Model Y that had accumulated 12,000 miles as a rental despite being just one model year behind its test date.</p>
+<p>These cars pose different questions for a buyer. A prospective owner comparing new EVs wants to know what a fresh vehicle might do. Someone shopping for a used EV also needs to know how much energy that particular battery can still deliver.</p>
+<p>The archive gave us only five approximate mileage figures and one reported battery-health percentage. No entry documented both fewer than 5,000 miles and battery health of at least 98%. We therefore used a definition we could apply consistently and called the group <strong>recent model years</strong>.</p>
+<p>One of the 82 entries lacked a rated range, leaving 81 for modeling. For the recent group, we kept vehicles whose model year matched the calendar year of the test or the following year. A 2025 vehicle tested in 2024 qualified. We excluded entries explicitly described as used in the vehicle name or notes. Two undated drives couldn’t qualify.</p>
+<p>That left <strong>65 drives on 55 dates across 13 manufacturer groups</strong>. Some of those vehicles may have seen substantial use. The records cannot tell us which ones.</p>
+<h2 id="how-the-model-learned-from-other-manufacturers">How the model learned from other manufacturers</h2>
+<p>The simplest prediction is the number on the window sticker. But a combined range rating covers a different mix of driving than sustained highway travel. We trained the model to estimate the fraction of rated range a vehicle would achieve in this particular test.</p>
+<p>For example, if a car carries a 300-mile rating and the model estimates a fraction of 0.92, the forecast is 276 miles. The model can also estimate a fraction above one. The Mercedes SUV achieved about 1.23 times its rating.</p>
+<p>We used gradient boosting, a method that builds a sequence of small decision trees. Each tree tries to correct some of the mistakes left by earlier trees. That lets the relationship between battery capacity and expected highway performance vary across classes and ratings.</p>
+<p>To check whether the model could generalize, we withheld entire manufacturer groups. When predicting a Chevrolet, we also removed GMC from training. Hyundai, Kia and Genesis stayed together. We repeated the process until each drive had a prediction from a model trained without its group.</p>
+<p>These are retrospective predictions. We had access to the historical archive while developing the analysis. The next level of evidence would come from sealing predictions before new drives take place.</p>
+<h2 id="the-model-saved-about-four-miles-of-error">The model saved about four miles of error</h2>
+<p>On the same 65 drives, using the listed rating directly produced an average absolute miss of 25.9 miles. Our three-input model reduced that to <strong>22.0 miles</strong>. It came closer than the rating on 37 of the 65 drives.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Forecast for the same 65 drives</th>
+<th style="text-align: right;">Average absolute percentage error</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Use the listed EPA rating</td>
+<td style="text-align: right;">8.87%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Multiply every rating by a single factor learned from recent training vehicles</td>
+<td style="text-align: right;">8.29%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Train the three-input model on all eligible model years</td>
+<td style="text-align: right;">8.16%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Train the three-input model on recent model years</td>
+<td style="text-align: right;"><strong>7.45%</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The average absolute percentage error counts a 10% overestimate and a 10% underestimate equally. If we allow those errors to cancel, the model overpredicted by only 0.51% on average. That small signed average hides some substantial misses.</p>
+<h3 id="where-the-65-predictions-landed">Where the 65 predictions landed</h3>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Distance from the observed result</th>
+<th style="text-align: right;">Drives</th>
+<th style="text-align: right;">Share</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Within 5%</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">45%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">More than 5% and up to 10%</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">26%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">More than 10%</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">29%</td>
+</tr>
+</tbody>
+</table>
+<p>The median absolute error was 5.5%. At the 90th percentile, it reached 16.8%. In mileage terms, <strong>13 of the 65 forecasts missed by more than 40 miles</strong> in either direction.</p>
+<figure><svg viewBox="0 0 700 565" role="img" aria-label="Predicted versus driven miles for 65 vehicles"><g font-size="17" fill="#183747"><text x="66" y="24">Predicted miles</text><path d="M68 495H662 M68.0 45V495" stroke="#c9d6d2"/><text x="56" y="500" text-anchor="end">100</text><text x="68.0" y="519" text-anchor="middle">100</text><path d="M68 445H662 M134.0 45V495" stroke="#c9d6d2"/><text x="56" y="450" text-anchor="end">150</text><text x="134.0" y="519" text-anchor="middle">150</text><path d="M68 395H662 M200.0 45V495" stroke="#c9d6d2"/><text x="56" y="400" text-anchor="end">200</text><text x="200.0" y="519" text-anchor="middle">200</text><path d="M68 345H662 M266.0 45V495" stroke="#c9d6d2"/><text x="56" y="350" text-anchor="end">250</text><text x="266.0" y="519" text-anchor="middle">250</text><path d="M68 295H662 M332.0 45V495" stroke="#c9d6d2"/><text x="56" y="300" text-anchor="end">300</text><text x="332.0" y="519" text-anchor="middle">300</text><path d="M68 245H662 M398.0 45V495" stroke="#c9d6d2"/><text x="56" y="250" text-anchor="end">350</text><text x="398.0" y="519" text-anchor="middle">350</text><path d="M68 195H662 M464.0 45V495" stroke="#c9d6d2"/><text x="56" y="200" text-anchor="end">400</text><text x="464.0" y="519" text-anchor="middle">400</text><path d="M68 145H662 M530.0 45V495" stroke="#c9d6d2"/><text x="56" y="150" text-anchor="end">450</text><text x="530.0" y="519" text-anchor="middle">450</text><path d="M68 95H662 M596.0 45V495" stroke="#c9d6d2"/><text x="56" y="100" text-anchor="end">500</text><text x="596.0" y="519" text-anchor="middle">500</text><path d="M68 45H662 M662.0 45V495" stroke="#c9d6d2"/><text x="56" y="50" text-anchor="end">550</text><text x="662.0" y="519" text-anchor="middle">550</text><text x="365" y="551" text-anchor="middle">Miles driven</text><path d="M68 495L662 45" stroke="#566772" stroke-width="2" stroke-dasharray="6 5"/><circle cx="229.04" cy="355.7212531338572" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2021 Polestar 2 Performance • 239.3 predicted, 222 driven</title></circle><circle cx="213.20000000000002" cy="380.17176218499077" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2022 Volvo XC40 Recharge (20&#x27;&#x27;) • 214.8 predicted, 210 driven</title></circle><circle cx="229.04" cy="377.28169620541667" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2022 Volvo C40 Recharge • 217.7 predicted, 222 driven</title></circle><circle cx="268.64" cy="380.11567771943135" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2022 Porsche Taycan 4 Cross Turismo (19&#x27;&#x27;) • 214.9 predicted, 252 driven</title></circle><circle cx="189.44" cy="396.14524898828495" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2023 Volkswagen ID.4 RWD (20&#x27;&#x27;) • 198.9 predicted, 192 driven</title></circle><circle cx="263.36" cy="346.38745710879044" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2023 Volkswagen ID.4 AWD Pro S (20&#x27;&#x27;) • 248.6 predicted, 248 driven</title></circle><circle cx="318.8" cy="312.04613430238965" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2024 Audi Q8 e-tron (21&#x27;&#x27;) • 283.0 predicted, 290 driven</title></circle><circle cx="420.44" cy="283.25368308265695" r="6" stroke="white" fill="#b64720" opacity=".87"><title>2025 Porsche Taycan (19&#x27;&#x27;) • 311.7 predicted, 367 driven</title></circle><circle cx="321.44000000000005" cy="319.0732142564522" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2025 Porsche Macan Turbo EV (22&#x27;&#x27;) • 275.9 predicted, 292 driven</title></circle><circle cx="218.47999999999996" cy="369.786284675022" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2025 Volkswagen ID.Buzz (20&quot;) • 225.2 predicted, 214 driven</title></circle><circle cx="235.64000000000001" cy="350.90603565991285" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2022 Hyundai Ioniq 5 AWD (19&#x27;&#x27;) • 244.1 predicted, 227 driven</title></circle><circle cx="271.28000000000003" cy="333.7431787922505" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2022 Kia EV6 (AWD 19&#x27;&#x27;) • 261.3 predicted, 254 driven</title></circle><circle cx="246.20000000000002" cy="370.9293686721856" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2023 Genesis GV60 Performance • 224.1 predicted, 235 driven</title></circle><circle cx="218.47999999999996" cy="398.58063807008614" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2023 Kia EV6 GT • 196.4 predicted, 214 driven</title></circle><circle cx="306.91999999999996" cy="328.88815036835877" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2024 Hyundai Ioniq 6 (20&#x27;&#x27;) • 266.1 predicted, 281 driven</title></circle><circle cx="287.12" cy="321.00630646170583" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2024 Kia EV9 GT-Line (21&#x27;&#x27;) • 274.0 predicted, 266 driven</title></circle><circle cx="301.64" cy="292.7953795621569" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2024 Kia EV9 Light LR (19&#x27;&#x27;) • 302.2 predicted, 277 driven</title></circle><circle cx="374.23999999999995" cy="242.8979094843308" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2024 Hyundai IONIQ 6 SE (18&#x27;&#x27;) • 352.1 predicted, 332 driven</title></circle><circle cx="223.76000000000002" cy="379.71675964024826" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2025 Hyundai Ioniq 5 N (21&quot;) • 215.3 predicted, 218 driven</title></circle><circle cx="240.92000000000002" cy="318.5038505950737" r="6" stroke="white" fill="#b64720" opacity=".87"><title>2025 Hyundai Ioniq 5 AWD (19&quot;) • 276.5 predicted, 231 driven</title></circle><circle cx="390.08000000000004" cy="249.6553743185566" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2022 Mercedes EQS 450+ • 345.3 predicted, 344 driven</title></circle><circle cx="321.44000000000005" cy="315.22629311169993" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2023 Mercedes EQE 350 4MATIC (20&#x27;&#x27;) • 279.8 predicted, 292 driven</title></circle><circle cx="214.52" cy="377.4341796628918" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2023 Mercedes EQB 350 4MATIC (19&#x27;&#x27;) • 217.6 predicted, 211 driven</title></circle><circle cx="431.0" cy="299.7819956894999" r="6" stroke="white" fill="#b64720" opacity=".87"><title>2023 Mercedes EQS SUV 450+ (21&#x27;&#x27;) • 295.2 predicted, 375 driven</title></circle><circle cx="295.03999999999996" cy="371.2604553155232" r="6" stroke="white" fill="#b64720" opacity=".87"><title>2024 Mercedes AMG EQE SUV • 223.7 predicted, 272 driven</title></circle><circle cx="337.28000000000003" cy="338.8896275739393" r="6" stroke="white" fill="#b64720" opacity=".87"><title>2024 Mercedes EQE SUV 500 4MATIC (20&#x27;&#x27;) • 256.1 predicted, 304 driven</title></circle><circle cx="479.84000000000003" cy="247.6819764575198" r="6" stroke="white" fill="#b64720" opacity=".87"><title>2024 Mercedes EQS 450+ (20&#x27;&#x27;) • 347.3 predicted, 412 driven</title></circle><circle cx="305.6" cy="282.8761395510523" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2022 Tesla Model 3 Performance • 312.1 predicted, 280 driven</title></circle><circle cx="372.92" cy="246.30326841765657" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2022 Tesla Model X LR (20&#x27;&#x27;) • 348.7 predicted, 331 driven</title></circle><circle cx="417.80000000000007" cy="207.4518364127456" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2022 Tesla Model S Plaid (19&#x27;&#x27;) • 387.5 predicted, 365 driven</title></circle><circle cx="313.52" cy="268.34731466711503" r="6" stroke="white" fill="#b64720" opacity=".87"><title>2023 Tesla Model X Plaid (20&#x27;&#x27;) • 326.7 predicted, 286 driven</title></circle><circle cx="284.48" cy="326.0638455075257" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2023 Tesla Model 3 RWD (18&#x27;&#x27;) • 268.9 predicted, 264 driven</title></circle><circle cx="238.27999999999997" cy="327.3134338590631" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2023 Tesla Model Y AWD 4680 (19&#x27;&#x27;) • 267.7 predicted, 229 driven</title></circle><circle cx="337.28000000000003" cy="300.3452640920875" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2024 Tesla Cybertruck Cyberbeast (20&#x27;&#x27;) • 294.7 predicted, 304 driven</title></circle><circle cx="266.0" cy="346.50243501611953" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2024 Tesla Model Y RWD (19&#x27;&#x27;) • 248.5 predicted, 250 driven</title></circle><circle cx="424.40000000000003" cy="257.11353519653596" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2024 Tesla Model 3 AWD (18&#x27;&#x27;) • 337.9 predicted, 370 driven</title></circle><circle cx="316.15999999999997" cy="295.868729413826" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2024 Tesla Model 3 Performance • 299.1 predicted, 288 driven</title></circle><circle cx="342.56" cy="292.7848335335585" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2024 Tesla Model 3 AWD LG (19&#x27;&#x27;) • 302.2 predicted, 308 driven</title></circle><circle cx="301.64" cy="326.0638455075257" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2024 Tesla Model 3 RWD LFP (18&#x27;&#x27;) • 268.9 predicted, 277 driven</title></circle><circle cx="445.5200000000001" cy="249.5002088225624" r="6" stroke="white" fill="#b64720" opacity=".87"><title>2024 Tesla Model 3 RWD LR (18&#x27;&#x27;) • 345.5 predicted, 386 driven</title></circle><circle cx="326.72" cy="278.66086184242187" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2025 Tesla Model Y LR AWD (19&quot;) • 316.3 predicted, 296 driven</title></circle><circle cx="317.48" cy="318.0484631118247" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2022 Rivian R1T quad motor, large (20&#x27;&#x27;) • 277.0 predicted, 289 driven</title></circle><circle cx="314.84000000000003" cy="316.0269190469475" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2023 Rivian R1S quad motor, large (20&#x27;&#x27;) • 279.0 predicted, 287 driven</title></circle><circle cx="378.20000000000005" cy="218.3598918189632" r="6" stroke="white" fill="#b64720" opacity=".87"><title>2024 Rivian R1T dual motor, max (21&#x27;&#x27;) • 376.6 predicted, 335 driven</title></circle><circle cx="391.4" cy="264.4463908788195" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2024 Rivian R1T dual motor, large (21&#x27;&#x27;) • 330.6 predicted, 345 driven</title></circle><circle cx="392.72" cy="227.54623592093975" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2024 Rivian R1S dual motor, max (21&#x27;&#x27;) • 367.5 predicted, 346 driven</title></circle><circle cx="254.12" cy="311.2742559883312" r="6" stroke="white" fill="#b64720" opacity=".87"><title>2025 Rivian R1S dual motor, standard (22&#x27;&#x27;) • 283.7 predicted, 241 driven</title></circle><circle cx="329.35999999999996" cy="286.0450642020785" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2025 Rivian R1T tri motor, max (20&quot;) • 309.0 predicted, 298 driven</title></circle><circle cx="279.20000000000005" cy="294.86989803131416" r="6" stroke="white" fill="#b64720" opacity=".87"><title>2022 Ford F150 Lightning Platinum • 300.1 predicted, 260 driven</title></circle><circle cx="259.4" cy="373.38840498279296" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2022 BMW i4 M50 • 221.6 predicted, 245 driven</title></circle><circle cx="383.48" cy="322.319635762905" r="6" stroke="white" fill="#b64720" opacity=".87"><title>2022 BMW iX M60 (22&#x27;&#x27;) • 272.7 predicted, 339 driven</title></circle><circle cx="305.6" cy="332.01103592176037" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2024 BMW i5 (21&#x27;&#x27;) • 263.0 predicted, 280 driven</title></circle><circle cx="388.76000000000005" cy="288.618389915839" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2024 BMW i7 eDrive50 (20&#x27;&#x27;) • 306.4 predicted, 343 driven</title></circle><circle cx="244.88" cy="361.2521469367156" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2022 Chevrolet Bolt EUV • 233.7 predicted, 234 driven</title></circle><circle cx="355.76" cy="282.4138176629681" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2022 Hummer EV • 312.6 predicted, 318 driven</title></circle><circle cx="508.88" cy="179.32274089460208" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2024 Chevrolet Silverado EV 4WT (18&#x27;&#x27;) • 415.7 predicted, 434 driven</title></circle><circle cx="370.2800000000001" cy="231.97519371461914" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2024 Chevrolet Silverado EV 3WT (18&#x27;&#x27;) • 363.0 predicted, 329 driven</title></circle><circle cx="263.36" cy="330.3936932631907" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2024 Chevrolet Blazer EV AWD (21&#x27;&#x27;) • 264.6 predicted, 248 driven</title></circle><circle cx="434.9599999999999" cy="188.5600133191664" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2024 Chevrolet Silverado EV RST (24&#x27;&#x27;) • 406.4 predicted, 378 driven</title></circle><circle cx="362.36" cy="263.3819199581381" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2024 Hummer EV 3X (18&quot;) • 331.6 predicted, 323 driven</title></circle><circle cx="511.52" cy="85.95941740187072" r="6" stroke="white" fill="#b64720" opacity=".87"><title>2022 Lucid Air Grand Touring (19&#x27;&#x27;) • 509.0 predicted, 436 driven</title></circle><circle cx="610.52" cy="89.90546842976312" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2025 Lucid Air Grand Touring (19&#x27;&#x27;) • 505.1 predicted, 511 driven</title></circle><circle cx="252.8" cy="346.7849120740825" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2023 Nissan Ariya Platinum+ e-4orce • 248.2 predicted, 240 driven</title></circle><circle cx="215.83999999999997" cy="380.72800790902335" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2023 Toyota bZ4X • 214.3 predicted, 212 driven</title></circle><circle cx="98.36" cy="451.0354076316904" r="6" stroke="white" fill="#00665e" opacity=".87"><title>2024 Fiat 500e • 144.0 predicted, 123 driven</title></circle></g></svg><figcaption>Each dot is one drive. Above the dashed line, the model overestimated range. Below it, the car went farther than predicted. Orange marks the 13 misses greater than 40 miles. Hover over a dot for the vehicle and distances.</figcaption></figure>
+<p>For a driver, the direction matters. An underestimate might prompt an unnecessary stop. An overestimate could put the next charger out of reach.</p>
+<h2>Which vehicles account for the improvement?</h2>
+<p>Against the EPA rating, the model reduced mean absolute percentage error by 1.42 percentage points. Splitting the results by vehicle class shows where that advantage came from.</p>
+<table><tr><th>Class</th><th>EPA error</th><th>Model error</th><th>Model closer</th></tr>
+<tr><td>Trucks</td><td>10.05%</td><td>6.31%</td><td>7 of 11</td></tr>
+<tr><td>Crossovers</td><td>9.08%</td><td>6.95%</td><td>18 of 25</td></tr>
+<tr><td>Full-size SUVs</td><td>9.94%</td><td>9.72%</td><td>4 of 11</td></tr>
+<tr><td>Sedans</td><td>7.21%</td><td>7.45%</td><td>8 of 18</td></tr></table>
+<p>Trucks showed the biggest reduction in average error, yet the model still overestimated their range by 3.16% on average. For sedans it underestimated by 2.27%. Those opposing errors help explain why the overall signed average looks so reassuring.</p>
+<p>The full-size SUVs illustrate a different trap. The model lost seven of eleven head-to-head comparisons and still edged out the rating on average. The size of each miss matters. A few large improvements can outweigh several small losses.</p>
+<p>How stable is the overall gain? Resampling the 13 manufacturer groups 20,000 times while keeping forecasts fixed gave a central 95% interval of <strong>0.39 to 2.87 percentage points</strong> for the reduction in error. Positive values favor the model. The calculation captures sensitivity to the mix of manufacturers in our sample. It leaves uncertainty about new designs and future weather unresolved.</p>
+<h2 id="five-drives-that-show-what-the-average-hides">Five drives that show what the average hides</h2>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Vehicle</th>
+<th style="text-align: right;">Rated</th>
+<th style="text-align: right;">Predicted</th>
+<th style="text-align: right;">Driven</th>
+<th style="text-align: right;">Forecast error</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">2022 Chevrolet Bolt EUV</td>
+<td style="text-align: right;">247</td>
+<td style="text-align: right;">234</td>
+<td style="text-align: right;">234</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2024 Chevrolet Silverado EV 4WT</td>
+<td style="text-align: right;">450</td>
+<td style="text-align: right;">416</td>
+<td style="text-align: right;">434</td>
+<td style="text-align: right;">−18</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2024 Chevrolet Silverado EV 3WT</td>
+<td style="text-align: right;">393</td>
+<td style="text-align: right;">363</td>
+<td style="text-align: right;">329</td>
+<td style="text-align: right;">+34</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2025 Hyundai Ioniq 5 AWD, 19-inch wheels</td>
+<td style="text-align: right;">290</td>
+<td style="text-align: right;">276</td>
+<td style="text-align: right;">231</td>
+<td style="text-align: right;">+45</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2023 Mercedes EQS SUV 450+</td>
+<td style="text-align: right;">305</td>
+<td style="text-align: right;">295</td>
+<td style="text-align: right;">375</td>
+<td style="text-align: right;">−80</td>
+</tr>
+</tbody>
+</table>
+<p><em>Selected examples, in miles, rounded to the nearest mile. A positive error means the prediction was too optimistic. The Bolt prediction was within half a mile.</em></p>
+<p>The two Silverados make a useful comparison. Out of Spec tested them ten days apart in March 2024. Both had 18-inch wheels. The model expected the 4WT to travel about 53 miles farther. The observed difference was 105 miles.</p>
+<p>The 3WT entry mentions a 15 mph headwind. The 4WT entry contains no wind note. It would be tempting to attribute the additional 52 miles of separation to wind, but silence in a notes field tells us nothing about wind speed. We also lack a continuous record of direction, exposure time and speed for those drives.</p>
+<p>A headwind on the outbound leg can still matter after the turn. Air resistance grows roughly with the square of relative airspeed. At a road speed of 70 mph, a steady 15 mph wind aligned with the road gives relative airspeeds of 85 mph one way and 55 mph the other. Across equal distances, the average of those squared speeds is about 4.6% higher than in calm air. That figure applies to aerodynamic drag alone. It cannot explain a specific truck’s range loss without more measurements.</p>
+<h2 id="did-excluding-older-vehicles-actually-help">Did excluding older vehicles actually help?</h2>
+<p>There are two ways to improve a model’s reported score. One is to improve its predictions. The other is to give it an easier set of vehicles. We found evidence of both, depending on which model we used.</p>
+<p>Our earlier model included the midpoint of the recorded temperature range and an indicator for vehicles labeled used. Across all 81 rated drives, its average percentage error was 9.05%. Simply scoring those existing predictions on the 65 recent drives reduced the error to 7.87%. Retraining on recent vehicles moved it to 7.91%.</p>
+<p>For that model, almost the entire apparent improvement came from changing which drives counted.</p>
+<p>The three-input model behaved differently. On identical recent drives, restricting training reduced error from 8.16% to 7.45%. We then made the comparison harder by training only on drives before 2024.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Validation on recent vehicles</th>
+<th style="text-align: right;">Drives</th>
+<th style="text-align: right;">All eligible training years</th>
+<th style="text-align: right;">Recent-only training</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Withhold the manufacturer group</td>
+<td style="text-align: right;">65</td>
+<td style="text-align: right;">8.16%</td>
+<td style="text-align: right;"><strong>7.45%</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Withhold 2024 and later drives</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">9.16%</td>
+<td style="text-align: right;"><strong>8.04%</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Withhold both later drives and the manufacturer group</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">9.16%</td>
+<td style="text-align: right;"><strong>8.43%</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The last two rows use the same 29 drives. In the strictest comparison, the model had to predict later vehicles from manufacturers it had never seen. Recent-only training still helped on average, but the evidence was less decisive.</p>
+<p>We resampled manufacturer groups 20,000 times, keeping the predictions fixed. In the first comparison, the estimated improvement was 0.71 percentage points, with a descriptive 95% interval from 0.23 to 1.40 points. In the strictest comparison, the interval ranged from a 0.91-point deterioration to a 1.82-point improvement.</p>
+<p>The archive is also uneven. Tesla supplied 14 of the 65 recent drives. Four manufacturer groups supplied only one each. Giving every group equal weight instead of every drive raised the three-input model’s error from 7.45% to 8.06%.</p>
+<p>That’s enough variation to make us cautious about promising a specific accuracy level for the next unfamiliar EV.</p>
+<h2 id="how-to-read-the-next-highway-range-test">How to read the next highway range test</h2>
+<p>For a buyer, the most useful question is how closely the tested vehicle and the drive resemble the trip you have in mind. Start with the exact battery, drivetrain, wheels and tires. Check the temperature and wind notes. Look for the point at which the car left the highway or lost the ability to hold speed.</p>
+<p>If two vehicles finish five miles apart on different days, look for a simultaneous comparison or a repeat run before treating the order as decisive. Our model’s 22-mile average miss cannot tell us how much the same car would vary on repeated runs. Estimating that requires driving the same configuration again.</p>
+<p>For reviewers, a few additions would make the archive much more informative. Record the odometer and any battery replacement before departure. Report how battery health was measured. Publish separate distances for sustained highway driving and displayed zero. Give each repeat run its own record, including the conditions that prompted a retest.</p>
+<p>The most useful next experiment would pair a familiar reference EV with each candidate, record both vehicles’ speed and energy use on common road segments, and repeat the comparison on different days. That would help separate what changed with the vehicle from what changed with the day.</p>
+<p>The Mercedes sedan and SUV offer a final reminder. The model almost perfectly predicted one and missed the other by 80 miles. A buyer comparing those two vehicles would have learned more from seeing them run together, on documented tires in the same weather, than from another decimal place in our average score.</p>
+<hr />
+<h2 id="research-notes-and-sources">Research notes and sources</h2>
+<p><strong>Scope.</strong> This independent retrospective analysis uses the <a href="https://outofspecstudios.com/70-mph-range">Out of Spec Studios test procedure</a> and its <a href="https://public.tableau.com/workbooks/OutofSpec70mphrange.twb">downloadable Tableau workbook</a>. Dated entries in the snapshot span August 24, 2021 through March 17, 2025. The archive may omit other published drives. We used the listed ratings and capacities without independent verification of every trim or gross-versus-usable capacity convention.</p>
+<p><strong>Model.</strong> The three-input model uses four binary class indicators, rated miles and listed battery capacity. It fits 40 depth-two regression trees with a learning rate of 0.04, a minimum of six observations per leaf and a fixed random seed of 7. We multiply the predicted driven-to-rated ratio by the listed rating. All reported comparisons use predictions generated outside the corresponding training group or period.</p>
+<p><strong>Uncertainty.</strong> We explored several model-year definitions and models after examining the archive. The intervals describe variation across the observed manufacturer groups. They omit model-selection and retraining uncertainty. The study cannot establish the cause of a range difference, a battery degradation rate or systematic bias by a testing organization. Independent replication and prospective validation remain open.</p>
+<style>
+#project{font:16px/1.5 system-ui;background:#112e3c;color:#fafbf9;padding:clamp(16px,4vw,32px);border-radius:12px;margin:3em 0}#project h2{margin:.4em 0}#project small{color:#9ae4cf}#project label{display:block;font-weight:bold;font-size:14px}#project input,#project select{display:block;font:inherit;font-size:17px;width:100%;padding:10px;border:none;box-sizing:border-box;background:white;color:#15303d;border-radius:4px;margin-top:7px}.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:14px}#project strong{font-size:40px;color:#a6ecd3}#result{margin-top:20px;border-top:1px solid #59808c;padding-top:14px}#project button{background:none;color:white;border:1px solid #80abae;border-radius:30px;padding:7px 12px;cursor:pointer;margin:4px 2px}#project li{margin-bottom:8px}#project summary{cursor:pointer}#warning{color:#ffd2a1}
+</style>
+<section id="project"><small>INTERACTIVE &nbsp; / &nbsp; 70 MPH</small><h2>How far might your EV go?</h2>
+<p>Enter the combined EPA rating and battery capacity for the same trim. Choose the closest vehicle class. The starting values describe a hypothetical crossover.</p>
+<div class="fields"><label>Vehicle class<select id="kind"><option value="Crossovers">Crossover</option><option value="Full size SUVs">Full-size SUV</option><option value="Sedans">Sedan</option><option value="Trucks">Truck</option></select></label>
+<label>EPA range (mi)<input type="number" id="rated" min="1" max="1000" step="any" value="300"></label>
+<label>Battery (kWh)<input type="number" id="pack" min="1" max="500" step="any" value="85"></label></div>
+<p>Try an example<br><button data-set="Crossovers,300,85">Crossover</button><button data-set="Sedans,340,80">Sedan</button><button data-set="Trucks,400,190">Truck</button><button data-set="Full size SUVs,300,105">Large SUV</button></p>
+<div aria-live="polite" id="result"></div><div id="warning"></div>
+<details open id="near"><summary>Closest archived drives</summary><ul id="list"></ul><small>Same class, ranked by combined relative differences in range rating and pack size. Actual test conditions varied.</small></details>
+<p><small>The widget fits all 65 recent drives. The article scores predictions made while withholding manufacturers, so re-entering a tested vehicle may produce a different number. The historical spread applies the 10th and 90th percentiles of actual-to-predicted ratios across all 65 held-out drives. It is descriptive, not a guarantee for this vehicle.</small></p>
+<small>These estimates reflect the test protocol. Weather, speed changes, battery wear and reserve energy can materially affect a trip. The archive mixes battery capacity conventions. Small input changes can cross a tree threshold and cause a jump in the estimate. Keep a charging reserve.</small><noscript>Enable JavaScript to calculate range.</noscript></section>
+<script>
+const [base,trees,classes,cars,quantiles]=[0.9736008282348885, [[4, 1.2599999904632568, [5, 0.8880000114440918, -0.021300232387402862, 0.05451720495020901], -0.08516533591979183], [5, 1.3799999952316284, [5, 0.8880000114440918, -0.020448223091906748, 0.05271352946947142], -0.08293688722447111], [4, 1.2599999904632568, [5, 0.8880000114440918, -0.019630294168230478, 0.05087909757355272], -0.08047600324443041], [5, 1.3799999952316284, [5, 0.8880000114440918, -0.01884508240150129, 0.04920032887167672], -0.07837069811798475], [4, 1.2599999904632568, [5, 0.8880000114440918, -0.018091279105441282, 0.04748826144529393], -0.07603570059477867], [5, 1.3799999952316284, [5, 0.8880000114440918, -0.017367627941223596, 0.045925700276790236], -0.07404730160007528], [4, 1.2599999904632568, [5, 0.8880000114440918, -0.016672922823574687, 0.044327573385419455], -0.07183197553513752], [2, 0.5, [4, 0.925000011920929, 0.013674210449251923, -0.050679309139708265], [4, 1.1516666412353516, 0.062215021681842536, 0.012674900191716005]], [2, 0.5, [4, 0.925000011920929, 0.013127242031281839, -0.048652136774119906], [4, 1.1516666412353516, 0.05972642081456889, 0.012167904184047324]], [4, 1.2599999904632568, [5, 0.8880000114440918, -0.017512827785297967, 0.0438077963432685], -0.06684805243152273], [2, 0.5, [4, 0.925000011920929, 0.012517761472596827, -0.04700643271981637], [4, 1.006666660308838, 0.07152113442647384, 0.0243392230385162]], [2, 0.5, [4, 0.925000011920929, 0.012017051013692952, -0.045126175411023664], [4, 1.1516666412353516, 0.05558891647518515, 0.011553071781879856]], [4, 1.2599999904632568, [5, 0.8880000114440918, -0.018156825651320367, 0.04321168069074492], -0.062409199553296754], [2, 0.5, [4, 0.925000011920929, 0.011477125118019571, -0.04364308939205169], [4, 1.006666660308838, 0.06675388204084642, 0.022724712202463804]], [2, 0.5, [4, 0.925000011920929, 0.011018040113298766, -0.04189736581636966], [4, 1.006666660308838, 0.06408372675921258, 0.021815723714365298]], [4, 1.2599999904632568, [5, 0.8880000114440918, -0.018632660934767568, 0.042551382550008586], -0.05844242672970683], [2, 0.5, [5, 0.8880000114440918, -0.042115536228052516, 0.00983013910214184], [4, 1.1516666412353516, 0.05028118316311871, 0.010821375619872493]], [5, 1.3799999952316284, [5, 0.8880000114440918, -0.017374538421025314, 0.040325367536779295], -0.05651861986833427], [4, 1.2599999904632568, [5, 0.8880000114440918, -0.016679556884184314, 0.03917534282414418], -0.05570471878871347], [2, 0.5, [4, 0.925000011920929, 0.011467848294129905, -0.04065883437036827], [4, 1.006666660308838, 0.06045167495091223, 0.020424008257448185]], [2, 0.5, [4, 0.925000011920929, 0.011009134362364685, -0.03903248099555351], [4, 1.1516666412353516, 0.047115955276711426, 0.009315816399890351]], [4, 1.2599999904632568, [5, 0.8880000114440918, -0.017175900981674645, 0.03860286350386414], -0.05193034452287694], [2, 0.5, [4, 0.925000011920929, 0.010541836841722243, -0.037786603390293425], [4, 1.006666660308838, 0.056464147351170745, 0.019081205786364668]], [2, 0.5, [5, 0.8880000114440918, -0.03855582589211185, 0.010177821705103361], [4, 1.1516666412353516, 0.04393381331578303, 0.008825290418293052]], [4, 1.2599999904632568, [5, 0.8880000114440918, -0.01652418411886565, 0.03701703843787675], -0.04958150864290198], [2, 0.5, [4, 0.925000011920929, 0.011014245430521848, -0.036631856904001364], [4, 1.006666660308838, 0.052752254805535616, 0.01783593227431446]], [4, 1.2599999904632568, [5, 0.8880000114440918, -0.016377581269581554, 0.0359873010998487], -0.04694999085870062], [2, 0.5, [4, 0.925000011920929, 0.010558508369755484, -0.03547126378225262], [4, 1.1516666412353516, 0.04124705721666362, 0.008955352083195882]], [2, 0.5, [5, 0.8880000114440918, -0.03584671144443185, 0.009885848081770142], [4, 1.006666660308838, 0.049298286359634624, 0.01666326433743635]], [4, 1.2599999904632568, [5, 0.8880000114440918, -0.015748020373502016, 0.034498789303090575], -0.044816635078150036], [2, 0.5, [4, 0.925000011920929, 0.010971421381886804, -0.034408717637779924], [4, 1.006666660308838, 0.047621296989012074, 0.016414872629159565]], [5, 0.7164999842643738, -0.042854937414850844, [5, 1.0989999771118164, 0.01846947587938323, -0.02885856584101937]], [2, 0.5, [5, 0.8880000114440918, -0.033913954184367025, 0.009746186952271692], [4, 1.006666660308838, 0.04579532491819941, 0.015335018966953903]], [4, 1.2599999904632568, [5, 0.8880000114440918, -0.015236470353522342, 0.03293178680668117], -0.04196595235678931], [5, 1.3799999952316284, [5, 1.0285000205039978, -0.0070299974221566305, 0.049231255582527125], -0.04133580449974529], [5, 1.0989999771118164, [5, 1.0285000205039978, -0.006748797525270373, 0.11969170953275625], [4, 1.1850000023841858, -0.011273085646337, -0.04278644582003546]], [2, 0.5, [4, 0.925000011920929, 0.011319714708780326, -0.032558312085216805], [4, 1.1516666412353516, 0.035720788060102905, 0.005765904213447185]], [5, 0.7164999842643738, -0.03989807311776421, [4, 0.8066666722297668, 0.04877622362877537, -0.003586758539268886]], [5, 0.7829999923706055, [5, 0.7164999842643738, -0.03830215019305365, -0.011210584482268597], [4, 0.9316666722297668, 0.04711911440854114, -0.0071854365896933566]], [2, 0.5, [4, 0.925000011920929, 0.010092085721681547, -0.030702495381773446], [4, 1.1516666412353516, 0.034657150771891285, 0.005989156695168244]]], ["Crossovers", "Full size SUVs", "Sedans", "Trucks"], [["Crossovers", 249.0, 78.0, "2021 Polestar 2 Performance", 222], ["Crossovers", 215.0, 93.4, "2022 Porsche Taycan 4 Cross Turismo (19'')", 252], ["Crossovers", 256.0, 77.4, "2022 Hyundai Ioniq 5 AWD (19'')", 227], ["Sedans", 350.0, 107.8, "2022 Mercedes EQS 450+", 344], ["Trucks", 274.0, 135.0, "2022 Rivian R1T quad motor, large (20'')", 289], ["Crossovers", 274.0, 77.4, "2022 Kia EV6 (AWD 19'')", 254], ["Crossovers", 223.0, 75.0, "2022 Volvo XC40 Recharge (20'')", 210], ["Sedans", 315.0, 82.0, "2022 Tesla Model 3 Performance", 280], ["Trucks", 300.0, 131.0, "2022 Ford F150 Lightning Platinum", 260], ["Crossovers", 226.0, 75.0, "2022 Volvo C40 Recharge", 222], ["Sedans", 227.0, 81.5, "2022 BMW i4 M50", 245], ["Crossovers", 235.0, 77.4, "2023 Genesis GV60 Performance", 235], ["Crossovers", 247.0, 66.0, "2022 Chevrolet Bolt EUV", 234], ["Full size SUVs", 274.0, 105.7, "2022 BMW iX M60 (22'')", 339], ["Full size SUVs", 348.0, 100.0, "2022 Tesla Model X LR (20'')", 331], ["Sedans", 516.0, 112.0, "2022 Lucid Air Grand Touring (19'')", 436], ["Crossovers", 305.0, 90.6, "2023 Mercedes EQE 350 4MATIC (20'')", 292], ["Sedans", 396.0, 100.0, "2022 Tesla Model S Plaid (19'')", 365], ["Crossovers", 227.0, 70.5, "2023 Mercedes EQB 350 4MATIC (19'')", 211], ["Full size SUVs", 276.0, 135.0, "2023 Rivian R1S quad motor, large (20'')", 287], ["Trucks", 329.0, 212.7, "2022 Hummer EV", 318], ["Full size SUVs", 326.0, 95.0, "2023 Tesla Model X Plaid (20'')", 286], ["Crossovers", 206.0, 77.4, "2023 Kia EV6 GT", 214], ["Crossovers", 257.0, 87.0, "2023 Nissan Ariya Platinum+ e-4orce", 240], ["Crossovers", 222.0, 72.8, "2023 Toyota bZ4X", 212], ["Crossovers", 208.0, 62.0, "2023 Volkswagen ID.4 RWD (20'')", 192], ["Sedans", 272.0, 60.0, "2023 Tesla Model 3 RWD (18'')", 264], ["Full size SUVs", 305.0, 107.8, "2023 Mercedes EQS SUV 450+ (21'')", 375], ["Crossovers", 235.0, 90.6, "2024 Mercedes AMG EQE SUV", 272], ["Crossovers", 255.0, 82.0, "2023 Volkswagen ID.4 AWD Pro S (20'')", 248], ["Full size SUVs", 285.0, 106.0, "2024 Audi Q8 e-tron (21'')", 290], ["Crossovers", 269.0, 90.6, "2024 Mercedes EQE SUV 500 4MATIC (20'')", 304], ["Sedans", 270.0, 77.4, "2024 Hyundai Ioniq 6 (20'')", 281], ["Crossovers", 279.0, 67.6, "2023 Tesla Model Y AWD 4680 (19'')", 229], ["Trucks", 410.0, 141.0, "2024 Rivian R1T dual motor, max (21'')", 335], ["Full size SUVs", 270.0, 99.8, "2024 Kia EV9 GT-Line (21'')", 266], ["Full size SUVs", 304.0, 99.8, "2024 Kia EV9 Light LR (19'')", 277], ["Trucks", 450.0, 215.0, "2024 Chevrolet Silverado EV 4WT (18'')", 434], ["Trucks", 301.0, 123.0, "2024 Tesla Cybertruck Cyberbeast (20'')", 304], ["Trucks", 352.0, 135.0, "2024 Rivian R1T dual motor, large (21'')", 345], ["Trucks", 393.0, 193.0, "2024 Chevrolet Silverado EV 3WT (18'')", 329], ["Sedans", 270.0, 81.2, "2024 BMW i5 (21'')", 280], ["Crossovers", 149.0, 42.0, "2024 Fiat 500e", 123], ["Crossovers", 259.0, 62.0, "2024 Tesla Model Y RWD (19'')", 250], ["Full size SUVs", 400.0, 141.0, "2024 Rivian R1S dual motor, max (21'')", 346], ["Full size SUVs", 270.0, 92.5, "2025 Rivian R1S dual motor, standard (22'')", 241], ["Sedans", 512.0, 118.0, "2025 Lucid Air Grand Touring (19'')", 511], ["Sedans", 301.0, 105.7, "2024 BMW i7 eDrive50 (20'')", 343], ["Sedans", 352.0, 107.8, "2024 Mercedes EQS 450+ (20'')", 412], ["Sedans", 341.0, 78.6, "2024 Tesla Model 3 AWD (18'')", 370], ["Sedans", 303.0, 77.8, "2024 Tesla Model 3 Performance", 288], ["Sedans", 305.0, 78.6, "2024 Tesla Model 3 AWD LG (19'')", 308], ["Sedans", 361.0, 77.4, "2024 Hyundai IONIQ 6 SE (18'')", 332], ["Sedans", 272.0, 60.0, "2024 Tesla Model 3 RWD LFP (18'')", 277], ["Sedans", 363.0, 78.6, "2024 Tesla Model 3 RWD LR (18'')", 386], ["Sedans", 318.0, 95.0, "2025 Porsche Taycan (19'')", 367], ["Crossovers", 288.0, 100.0, "2025 Porsche Macan Turbo EV (22'')", 292], ["Crossovers", 283.0, 85.0, "2024 Chevrolet Blazer EV AWD (21'')", 248], ["Trucks", 440.0, 215.0, "2024 Chevrolet Silverado EV RST (24'')", 378], ["Crossovers", 221.0, 84.0, "2025 Hyundai Ioniq 5 N (21\")", 218], ["Full size SUVs", 231.0, 86.0, "2025 Volkswagen ID.Buzz (20\")", 214], ["Trucks", 359.0, 217.0, "2024 Hummer EV 3X (18\")", 323], ["Trucks", 329.0, 141.0, "2025 Rivian R1T tri motor, max (20\")", 298], ["Crossovers", 290.0, 84.0, "2025 Hyundai Ioniq 5 AWD (19\")", 231], ["Crossovers", 335.0, 82.0, "2025 Tesla Model Y LR AWD (19\")", 296]], [0.8811059044952697, 1.1514419504718707]];
+function forecast(g,r,k){
+ const x=[...classes.map(c=>+(g===c)),Math.fround(r/300),Math.fround(k/100)];
+ let ratio=base;
+ for(let t of trees){while(Array.isArray(t)) t=t[x[t[0]]<=t[1]?2:3];ratio+=.04*t}
+ return r*ratio
+}
+
+const el=id=>document.getElementById(id);
+function update(){
+ const g=el('kind').value,r=el('rated').valueAsNumber,k=el('pack').valueAsNumber;
+ el('warning').textContent='';el('near').hidden=true;
+ if(!(r>=1&&r<=1000&&k>=1&&k<=500)){el('result').textContent='Enter a rating from 1 to 1,000 miles and a capacity from 1 to 500 kWh.';return}
+ const group=cars.filter(c=>c[0]===g),f=forecast(g,r,k),delta=(f/r-1)*100;
+ el('result').innerHTML='<strong>'+Math.round(f)+' mi</strong> estimated highway range<br>'+delta.toFixed(1)+'% relative to the EPA rating<p>Historical spread at this estimate &nbsp; <b>'+quantiles.map(q=>Math.round(q*f)).join('–')+' mi</b></p>';
+ const domain=i=>[Math.min(...group.map(x=>x[i])),Math.max(...group.map(x=>x[i]))], [a,b]=domain(1),[c,d]=domain(2);
+ const dist=x=>Math.hypot(x[1]/r-1,x[2]/k-1);
+ group.sort((x,y)=>dist(x)-dist(y));
+ el('warning').textContent=(r<a||r>b||k<c||k>d||dist(group[0])>.2?'Weak match. Treat this estimate as extrapolation. ':'')+group.length+' drives in this class covered ratings of '+a+'–'+b+' mi and packs of '+c+'–'+d+' kWh.';
+ el('near').hidden=false;el('list').replaceChildren(...group.slice(0,3).map(x=>{const li=document.createElement('li');li.textContent=x[3]+' · '+x[1]+' mi rated · '+x[2]+' kWh · '+x[4]+' mi driven';return li}))
+}
+el('project').addEventListener('input',update);
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>{[el('kind').value,el('rated').value,el('pack').value]=b.dataset.set.split(',');update()});update()
+</script>
+<p><a href="https://github.com/anujtewari17/anujtewari17.github.io/tree/master/ev-range-lab">Research code and methods</a> · <a href="./scores.csv">Download validation results</a></p></body>
+</html>

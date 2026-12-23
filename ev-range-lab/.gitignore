@@ -1,0 +1,7 @@
+*.twb*
+*.hyper
+*.log
+__pycache__/
+flags.csv
+forecasts.csv
+eligibility.csv
