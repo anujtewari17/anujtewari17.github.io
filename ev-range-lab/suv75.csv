@@ -1,0 +1,45 @@
+vehicle,family,GM,mi,rated,url
+2024 Acura ZDX Type S,ZDX,False,260,278.0,https://www.caranddriver.com/acura/zdx-2024
+2022 Audi Q4 e-tron,Q4,False,190,241.0,https://www.caranddriver.com/audi/q4-e-tron-2023
+2024 Audi Q4 Sportback 55 e-tron Quattro,Q4,False,220,258.0,https://www.caranddriver.com/audi/q4-e-tron-2024
+2025 Audi Q6 e-tron Quattro,Q6,False,250,295.0,https://www.caranddriver.com/audi/q6-e-tron-2025
+2022 BMW iX xDrive50,iX,False,290,315.0,https://www.caranddriver.com/bmw/ix-2022
+2023 BMW iX M60,iX,False,290,274.0,https://www.caranddriver.com/bmw/ix-2023
+2026 BMW iX xDrive45,iX,False,290,279.0,https://www.caranddriver.com/bmw/ix-2026
+2023 Cadillac Lyriq Luxury AWD,Lyriq,True,220,307.0,https://www.caranddriver.com/cadillac/lyriq-2023
+2026 Cadillac Lyriq-V Premium,Lyriq,True,260,285.0,https://www.caranddriver.com/cadillac/lyriq-2026
+2025 Cadillac Optiq Luxury 2,Optiq,True,240,302.0,https://www.caranddriver.com/cadillac/optiq-2025
+2026 Cadillac Vistiq Sport,Vistiq,True,250,305.0,https://www.caranddriver.com/cadillac/vistiq-2026
+2024 Chevrolet Blazer EV RS AWD,Blazer,True,200,279.0,https://www.caranddriver.com/chevrolet/blazer-ev-2024
+2025 Chevrolet Blazer EV SS,Blazer,True,250,303.0,https://www.caranddriver.com/chevrolet/blazer-ev-2025
+2022 Chevrolet Bolt EUV,Bolt,True,190,247.0,https://www.caranddriver.com/chevrolet/bolt-euv-2022
+2024 Chevrolet Equinox EV 3RS,Equinox,True,260,319.0,https://www.caranddriver.com/chevrolet/equinox-ev-2024
+2024 Chevrolet Equinox EV 2LT AWD,Equinox,True,260,285.0,https://www.caranddriver.com/chevrolet/equinox-ev-2024
+2023 Genesis Electrified GV70,GV70,False,190,236.0,https://www.caranddriver.com/genesis/electrified-gv70-2023
+2023 Genesis GV60 Performance AWD,GV60,False,200,235.0,https://www.caranddriver.com/genesis/gv60-2023
+2024 Honda Prologue Elite AWD,Prologue,False,240,273.0,https://www.caranddriver.com/honda/prologue-2024
+2025 Hyundai Ioniq 5 XRT,I5,False,200,259.0,https://www.caranddriver.com/hyundai/ioniq-5-2025
+2025 Hyundai Ioniq 5 N,I5,False,190,221.0,https://www.caranddriver.com/hyundai/ioniq-5-n-2025
+2024 Hyundai Kona Electric Limited,Kona,False,230,261.0,https://www.caranddriver.com/hyundai/kona-electric-2024
+2023 Kia EV6 GT,EV6,False,190,206.0,https://www.caranddriver.com/kia/ev6-2023
+2024 Kia EV9,EV9,False,240,270.0,https://www.caranddriver.com/kia/ev9-2024
+2023 Kia Niro EV,Niro,False,210,253.0,https://www.caranddriver.com/kia/niro-ev-2023
+2023 Lexus RZ450e Premium,RZ,False,120,196.0,https://www.caranddriver.com/lexus/rz-2023
+2026 Lucid Gravity Touring,Gravity,False,260,337.0,https://www.caranddriver.com/lucid-motors/gravity-2026
+2023 Mercedes-Benz EQE350 4Matic SUV,EQE,False,260,253.0,https://www.caranddriver.com/mercedes-benz/eqe-suv-2023
+2023 Mercedes-Benz EQE500 4Matic SUV,EQE,False,250,269.0,https://www.caranddriver.com/mercedes-benz/eqe-suv-2023
+2023 Mercedes-Benz EQS450 4Matic SUV,EQS,False,290,285.0,https://www.caranddriver.com/mercedes-benz/eqs-suv-2023
+2023 Mercedes-Benz EQS580 4Matic SUV,EQS,False,290,285.0,https://www.caranddriver.com/mercedes-benz/eqs-suv-2023
+2025 Mini Countryman SE ALL4,Countryman,False,180,204.0,https://www.caranddriver.com/mini/countryman-electric-2025
+2023 Nissan Ariya Empower,Ariya,False,240,289.0,https://www.caranddriver.com/nissan/ariya-2023
+2023 Nissan Ariya e-4ORCE Platinum+,Ariya,False,210,267.0,https://www.caranddriver.com/nissan/ariya-2023
+2025 Porsche Macan 4S Electric,Macan,False,240,288.0,https://www.caranddriver.com/porsche/macan-ev-2025
+2022 Rivian R1S Launch Edition,R1S,False,230,316.0,https://www.caranddriver.com/rivian/r1s-2022
+2025 Rivian R1S Tri-Motor Max,R1S,False,250,371.0,https://www.caranddriver.com/rivian/r1s-2025
+2024 Subaru Solterra Touring,Solterra,False,200,222.0,https://www.caranddriver.com/subaru/solterra-2024
+2026 Tesla Model X,X,False,300,352.0,https://www.caranddriver.com/tesla/model-x-2026
+2026 Tesla Model Y Premium RWD,Y,False,270,357.0,https://www.caranddriver.com/tesla/model-y-2026
+2024 Volkswagen ID.4 Pro S AWD,ID4,False,240,263.0,https://www.caranddriver.com/volkswagen/id4-2024
+2022 Volvo C40 Recharge Ultimate,C40,False,200,226.0,https://www.caranddriver.com/volvo/c40-recharge-2022
+2025 Volvo EX30 Twin Motor Performance Ultra,EX30,False,160,253.0,https://www.caranddriver.com/volvo/ex30-2025
+2025 Volvo EX90 Twin Motor Performance Ultra,EX90,False,250,300.0,https://www.caranddriver.com/volvo/ex90-2025

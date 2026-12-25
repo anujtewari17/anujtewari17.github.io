@@ -17,3 +17,7 @@ The importer checks the original extract digest and stops if the source changes.
 The pretest model uses class, rated miles and pack size. The boost comparison adds temperature and a used indicator. Ridge uses class and temperature. Scale learns a single multiplier. Maker holds out related brands together. Future uses pre-2024 training. Both applies both restrictions. Recent means current or following model year without an explicit used flag. Each scores.csv row compares identical cases. Negative change_pp favors restricted training. The low and high values are descriptive manufacturer bootstrap bounds on that change.
 
 Use intake.csv with intake.py to screen new measurement records locally. Keep individual submissions private.
+
+## Expanded comparison
+
+The article now covers 354 publication records. Run python suv_analysis.py to reproduce the separate 75 mph comparisons from suv75.csv. Each row links to the corresponding Car and Driver review. Family codes group trims across years. The inventory counts published records and can include shared drives. The original 70 mph predictor remains unchanged.
