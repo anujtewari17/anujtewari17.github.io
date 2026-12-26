@@ -1,9 +1,9 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Is a 20-mile EV range advantage real? · EV Range Lab</title>
-<meta name="description" content="What 154 highway test records tell us about EV range, weather and rematches. Compare two EVs at 70 or 75 mph with a road-load calculator.">
+<title>What do 20 extra EPA miles buy you at 70 mph? · EV Range Lab</title>
+<meta name="description" content="I checked 154 EV highway tests to see how often a higher EPA rating translates into more miles on the road. Compare two EVs at 70 or 75 mph with a road-load calculator.">
 <link rel="canonical" href="https://anujtewari.net/ev-range-lab/">
-<meta property="og:title" content="Is a 20-mile EV range advantage real?">
-<meta property="og:description" content="Two Rivian pickups, one rematch and a closer look at 154 highway range tests. Includes a two-car calculator.">
+<meta property="og:title" content="What do 20 extra EPA miles buy you at 70 mph?">
+<meta property="og:description" content="In 138 comparisons, the higher-rated EV drove at least 20 miles farther 65 times. See the math and compare two cars.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://anujtewari.net/ev-range-lab/">
 <style>*{box-sizing:border-box}body{--ink:#142c38;--blue:#00665d;--accent:#ae492a;color:var(--ink);background:#fbfaf5;margin:0;font:19px/1.54 'Liberation Serif',Georgia,serif}main{width:min(100% - 38px,730px);margin:auto}section{padding:36px 0;border-top:1px solid #b8c6c0}h1,h2,h3,header,table,figure,blockquote,#calc,.tip{font-family:Arial,Helvetica,sans-serif}h1,h2,h3{line-height:1.07;margin:0 0 .6em;letter-spacing:-.035em;text-wrap:balance}h1{font-size:clamp(39px,7vw,68px)}h2{font-size:clamp(30px,5vw,43px)}h3{font-size:1.18em;margin-top:1.35em;letter-spacing:-.02em}header{font-size:11px;color:var(--blue);letter-spacing:.16em;font-weight:bold;text-transform:uppercase;display:flex;justify-content:space-between;gap:10px;margin:0 0 23px}header span+span{color:#8a4128}strong{color:var(--blue)}h1+p{font-size:1.25em;line-height:1.3}a{color:#00645d;text-decoration-color:#88b5ad;text-underline-offset:2px}p{margin:0 0 .82em;text-wrap:pretty}table{width:100%;border-collapse:collapse;font-size: .79em;line-height:1.25;margin:18px 0 22px;font-variant-numeric:tabular-nums}td,th{padding:9px 8px;border-bottom:1px solid #cddad5}th{background:var(--ink);color:white;vertical-align:bottom}td:first-child{font-weight:600}tr:nth-child(even){background:#e9f0ec}blockquote{background:#e5efea;color:#0c4e49;border-left:4px solid #14796e;padding:12px 17px;font-size:.93em;line-height:1.4;margin:16px 0}blockquote p{margin:0 0 4px}blockquote p:last-child{margin:0}figure{margin:18px 0;background:#e9efeb;padding:18px;font-size:14px;line-height:1.3}figcaption{margin:0 0 12px;font-weight:700}.bar{display:grid;grid-template-columns:27% 1fr 14%;align-items:center;gap:8px;margin:8px 0}.track{height:13px;background:#d0ded9;display:flex}.track i{height:100%;background:var(--blue)}.track i+i{background:var(--accent)}.track i+i+i{background:#b4bdbc}.bar b{text-align:right}.key{font-size:.86em;margin:10px 0 0;color:#315061}.key b{color:var(--blue)}.key strong{color:var(--accent)}.strip{display:flex;align-items:end;gap:3%;height:115px;margin:0 0 25px}.strip div{background:var(--blue);width:33%;position:relative;color:white;text-align:center;font-weight:bold;padding-top:7px}.strip div:nth-child(2){background:var(--accent)}.strip span{position:absolute;top:100%;left:0;width:100%;color:var(--ink);font-weight:400;padding-top:4px}#calc{background:#132f3c;color:#fcfaf4;padding:20px;font-size:15px;margin-bottom:22px}.switch,.cars{display:flex;gap:16px;justify-content:space-between;align-items:center}.cars>div{width:48%}.cars b{display:block;margin-bottom:5px}.cars{margin:16px 0}.fields{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}label{font-size:12px;color:#d5e1e1}.fields label{grid-column:span 2;min-width:0}.fields label:nth-child(-n+2){grid-column:span 3}input,select,button{font:inherit;border-radius:3px;color:#102e3c;background:white;padding:7px 5px;border:0}input,.cars select{width:100%;font-size:14px}button{cursor:pointer;background:#92e1c8}output{display:block;font-weight:bold;font-size:31px;line-height:1.2;color:#92e1c8;margin-top:10px}.cost{font-size:12px;margin-bottom:1em}#diff{border-top:1px solid #6f8b99;padding-top:12px;font-weight:bold}.print{display:none}
@@ -26,238 +26,102 @@ nav,footer{font-family:Arial,Helvetica,sans-serif}nav{display:flex;align-items:c
 @media screen and (max-width:600px){nav{gap:12px;font-size:12px}.logo{font-size:11px;letter-spacing:.03em}#article header span:first-child:after{font-size:9px}.race{padding:15px 12px}.run{grid-template-columns:28% 1fr 17%}.scale{margin:0 17% 0 28%}}
 @media screen and (max-width:365px){nav{gap:8px;font-size:11px}.run{font-size:11px}.logo{font-size:10px}}
 @media print{nav,footer{display:none}section:first-of-type{break-before:auto}section:nth-of-type(n){font-size:12pt;line-height:1.36}section:nth-of-type(1){font-size:13pt}section:nth-of-type(2),section:nth-of-type(4){font-size:11.6pt;line-height:1.31}.race{padding:16px 20px}section:nth-of-type(n) h2{font-size:24pt}#article header span:first-child{font-size:11px}#article header span:first-child:after{content:none}}
-</style></head><body><main><nav><a href="#article" class="logo">EV RANGE LAB</a><a href="#compare">Results</a><a href="#project">Calculator</a><a href="#research">Downloads</a></nav><section id="article"><header><span>EV Range Lab &nbsp; / &nbsp; 01</span><span>The rematch</span></header><h1 id="is-a-20-mile-ev-range-advantage-real">Is a 20-mile EV range advantage real?</h1>
-<p><em>We compared 154 highway test records. A small lead can disappear on the next drive. One electric pickup managed to beat its rival and lose to it in the same spreadsheet.</em></p>
-<p>The 2024 Rivian R1T Max Pack had a 58-mile advantage on the window sticker. On the highway, it lost to the smaller Large Pack by ten miles.</p>
-<p>Look at the two rows in <a href="https://outofspecstudios.com/70-mph-range">Out of Spec’s 70 mph archive</a> and the result seems straightforward. Both trucks had dual motors, 21-inch wheels and the same listed Pirelli tires. The Max Pack went 335 miles. The Large Pack went 345.</p>
-<p>Then, off to the right, in the notes column of the Large Pack entry, there’s a third number. <strong>308 miles.</strong> That was the earlier run.</p>
-<figure class="race"><figcaption>Rivian R1T · 70 mph range</figcaption><div class="run"><span>Large · first</span><div><i style="width:25.714285714285715%"></i></div><b>308 mi</b></div><div class="run"><span>Max Pack</span><div><i style="width:64.28571428571429%"></i></div><b>335 mi</b></div><div class="run"><span>Large · retest</span><div><i style="width:78.57142857142857%"></i></div><b>345 mi</b></div><div class="scale"><span>290 mi</span><span>325</span><span>360 mi</span></div></figure>
+#compare .bar{grid-template-columns:33% 1fr 16%;margin:14px 0}#compare .bar:nth-of-type(2) i{background:#478988}#compare .bar:nth-of-type(3) i{background:#a74826}#compare .track{height:11px}#compare figcaption{font-size:1.1em}#compare .key{margin-top:14px}#article header span:first-child:after{content:"Anuj Tewari   /   154 highway tests"}h1{font-size:clamp(37px,6.4vw,58px);line-height:1.05}header{margin-bottom:16px}blockquote{font-variant-numeric:tabular-nums}p{hyphens:none}#article p:first-of-type{font-size:1.12em;line-height:1.41}
+@media screen and (max-width:560px){#compare .bar{grid-template-columns:44% 1fr 20%;gap:5px}#compare .track{height:10px}#compare .bar span{font-size:12px}#article header span:first-child:after{font-size:9px}.race .run{grid-template-columns:29% 1fr 18%}.race .scale{margin:0 18% 0 29%}}
+@media print{section:nth-of-type(n){font-size:12.5pt;line-height:1.4}section:nth-of-type(3),section:nth-of-type(5){font-size:12pt;line-height:1.34}h1{font-size:35pt}#article header span:first-child:after{content:none}#article p:first-of-type{font-size:1.1em}section:nth-of-type(n) h2{font-size:25pt}figure{font-size:14px}}
 
-<p>Use the earlier result and the Max Pack wins by 27 miles. The difference between the Large Pack’s two runs was bigger than either margin of victory. The earlier drive and the Max Pack drive even shared a reported temperature range of 48–59°F. The note leaves the route, exact vehicle and tire setup of that first attempt unresolved.</p>
-<p>We came to this spreadsheet with a question about General Motors. Were differences in testing conditions making some brands look worse than others? The Rivian footnote gave us a way to approach it. First, estimate what each car should do before it leaves the charger. Then study the drives where the estimate falls apart.</p>
-<p>Here’s what we’d tell a buyer looking at a 20-mile gap. <strong>Give it some weight. If those miles decide whether you need a charging stop, look for a second run.</strong></p>
-</section><section id="compare"><header><span>EV Range Lab &nbsp; / &nbsp; 02</span><span>The ranking test</span></header><h2 id="how-often-does-the-favorite-win">How often does the favorite win?</h2>
-<p>Think of a buyer comparing two 2022 EVs. The Volvo C40 Recharge was rated for 226 miles and the Porsche Taycan 4 Cross Turismo for 215. Our highway calculation put the Porsche ahead, 242 miles to 217. The published drives came in at 252 and 222. The lower-rated car went 30 miles farther.</p>
-<p>We ran that comparison for every possible pair within each test series. Most of the time, the rating and the calculation picked the same car. We set those cases aside first. When they disagreed, which one picked the longer drive?</p>
+@media print{section:nth-of-type(1),section:nth-of-type(2){font-size:12pt;line-height:1.34}#compare .bar{margin:11px 0}#model blockquote{margin:14px 0}#methods{font-size:12pt;line-height:1.34}}
+</style></head><body><main><nav><a href="#article" class="logo">EV RANGE LAB</a><a href="#compare">Results</a><a href="#project">Calculator</a><a href="#research">Downloads</a></nav><section id="article"><header><span>EV Range Lab &nbsp; / &nbsp; 01</span><span>EPA ratings</span></header><h1 id="what-do-20-extra-epa-miles-buy-you-at-70-mph">What do 20 extra EPA miles buy you at 70 mph?</h1>
+<p>The 2022 Chevy Bolt EUV had an EPA range of 247 miles. The BMW i4 M50 and Mercedes EQB 350 in <a href="https://outofspecstudios.com/70-mph-range">Out of Spec’s spreadsheet</a> were both rated at 227. That gave the Bolt a 20-mile lead over each.</p>
+<p>At 70 mph the Bolt went 234 miles. It beat the Mercedes by 23 miles and lost to the BMW by 11.</p>
+<p>I found 138 pairs of EVs with EPA ratings about 20 miles apart. The higher-rated car went farther <strong>95 times</strong>. It went at least 20 miles farther <strong>65 times</strong>.</p>
+<figure id="compare"><figcaption>Highway advantage of the higher-rated car</figcaption><div class="bar"><span>Gained 20 miles or more</span><div class="track"><i style="width:47.10144927536232%"></i></div><b>65 pairs</b></div><div class="bar"><span>Gained 1–19 miles</span><div class="track"><i style="width:21.73913043478261%"></i></div><b>30 pairs</b></div><div class="bar"><span>Tied or fell short</span><div class="track"><i style="width:31.159420289855074%"></i></div><b>43 pairs</b></div><div class="key">Out of Spec, 70 mph. The higher-rated car lost 42 comparisons and tied one.</div></figure>
+
+<p>I used 61 drives. That gives 61 × 60 ÷ 2 = 1,830 possible pairs. I kept the 138 where the difference in EPA ratings was at least 15 miles and less than 25. For each pair I subtracted the lower-rated car’s highway distance from the higher-rated car’s. The median difference was <strong>17 miles</strong>.</p>
+<p>I repeated the calculation on two other sets of highway tests.</p>
 <table>
 <thead>
 <tr class="header">
-<th style="text-align: left;">Test series</th>
-<th style="text-align: right;">Model right</th>
-<th style="text-align: right;">Rating right</th>
-<th style="text-align: right;">Tie</th>
+<th style="text-align: left;">Source</th>
+<th style="text-align: right;">Pairs</th>
+<th style="text-align: right;">Went farther</th>
+<th style="text-align: right;">Gained 20+ mi</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">Out of Spec · 70 mph</td>
-<td style="text-align: right;">80</td>
-<td style="text-align: right;">36</td>
-<td style="text-align: right;">1</td>
+<td style="text-align: right;">138</td>
+<td style="text-align: right;">95</td>
+<td style="text-align: right;">65</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">InsideEVs group · 70 mph</td>
-<td style="text-align: right;">21</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">0</td>
+<td style="text-align: left;">InsideEVs / State of Charge · 70 mph</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">16</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Car and Driver · 75 mph</td>
-<td style="text-align: right;">130</td>
-<td style="text-align: right;">33</td>
-<td style="text-align: right;">20</td>
+<td style="text-align: right;">236</td>
+<td style="text-align: right;">134</td>
+<td style="text-align: right;">114</td>
 </tr>
 </tbody>
 </table>
-<p>The model won more often in all three samples. Removing any one manufacturer group left that result intact. A single car appears in many comparisons, though. A surprisingly good Porsche drive can make the model look clever a dozen times.</p>
-<h3 id="where-the-margin-starts-to-matter">Where the margin starts to matter</h3>
-<p>We brought the full set of pairs back and looked at forecast leads between 15 and just under 25 miles. Among Out of Spec’s 150 such pairings, the predicted leader went farther <strong>123 times</strong>, lost 26 times and tied once. That’s 82%. In the other 70 mph set it won 21 of 27. At 75 mph it won 167 of 261, with 29 ties at the published precision.</p>
-<figure><figcaption>How often did the predicted leader go farther?</figcaption><div class="bar"><span>Under 10 mi</span><div class="track"><i style="width:57.55813953488372%"></i><i style="width:41.86046511627907%"></i><i style="width:0.5813953488372093%"></i></div><b>58%</b></div><div class="bar"><span>10 to <20 mi</span><div class="track"><i style="width:69.75308641975309%"></i><i style="width:29.62962962962963%"></i><i style="width:0.6172839506172839%"></i></div><b>70%</b></div><div class="bar"><span>20 to <30 mi</span><div class="track"><i style="width:79.02097902097903%"></i><i style="width:19.58041958041958%"></i><i style="width:1.3986013986013985%"></i></div><b>79%</b></div><div class="bar"><span>30 to <50 mi</span><div class="track"><i style="width:89.96865203761756%"></i><i style="width:9.717868338557993%"></i><i style="width:0.31347962382445144%"></i></div><b>90%</b></div><div class="bar"><span>50 to <100 mi</span><div class="track"><i style="width:95.26515151515152%"></i><i style="width:4.734848484848484%"></i><i style="width:0.0%"></i></div><b>95%</b></div><div class="key"><b>Lead held</b> · <strong>Reversed</strong> · Gray indicates a tie. Out of Spec pairs grouped by forecast gap.</div></figure>
-
-<p>Those percentages answer a specific question about forecasts. If you watched one car beat another by 20 miles yesterday, they can’t tell you the odds of a repeat tomorrow. We’d need to drive the same cars again to measure that.</p>
-</section><section id="model"><header><span>EV Range Lab &nbsp; / &nbsp; 03</span><span>Road-load physics</span></header><h2 id="what-the-road-costs">What the road costs</h2>
-<p>At 70 mph, the Cadillac Vistiq in our model needs about 412 watt-hours to travel a mile. The Rivian R2 on 21-inch wheels needs about 319. Even with 14 more listed kilowatt-hours on board, the Cadillac starts with a disadvantage.</p>
-<p>You can calculate those numbers from an obscure corner of the <a href="https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy">EPA’s test-car database</a>. Look up a model and its wheel configuration, then find the three target road-load coefficients A, B and C. They describe the forces that slow a coasting car down. Maintaining speed means paying for those forces continuously.</p>
+<p>Each row uses a different mix of cars. Most pairs were assembled from separate drives. A single car can appear in several pairs, so these counts describe the published results. I wouldn’t read 65 out of 138 as the odds for a particular pair of cars.</p>
+<p>Could I get closer using the size of the battery and the energy it takes to drive one highway mile?</p>
+</section><section id="model"><header><span>EV Range Lab &nbsp; / &nbsp; 02</span><span>Calculation</span></header><h2 id="how-i-estimate-highway-range">How I estimate highway range</h2>
+<p>The 2026 Cadillac Vistiq has a 305-mile EPA rating and a 102 kWh battery. Suppose it uses 412 watt-hours per mile at 70 mph. Dividing capacity by consumption gives</p>
 <blockquote>
-<p>F(v) = A + Bv + Cv² × (ρ / ρ₀)</p>
-<p>e(v) = 1.9885 × F(v) / η + Pₐᵤₓ / v</p>
+<p>102,000 Wh ÷ 412 Wh/mi ≈ <strong>248 miles</strong></p>
 </blockquote>
-<p>Here v is mph, F is pounds-force and e is Wh per mile. The factor 1.9885 converts a pound-force acting over a mile to watt-hours. We assume 90% drivetrain efficiency η and 800 watts of auxiliary power. Our reference day is 70°F at sea-level pressure. We scale the quadratic term by air density relative to 1.225 kg/m³. That’s approximate because C includes more than aerodynamic drag.</p>
-<p>For a battery with E available kWh, the physics estimate is P = 1,000E / e(70). We used documented usable capacity where available. Many reviews give only a listed figure.</p>
-<h3 id="why-we-still-use-the-window-sticker">Why we still use the window sticker</h3>
-<p>The road-load equation misses things. Accessory use changes, motors have different efficiencies, and usable energy can vary. The EPA combined rating R captures some of that variation, but it includes city driving. We let the data choose the weights by regressing log(driven / R) on log(P / R).</p>
-<p>The result was 1.0023 × R<sup>0.5228</sup> × P<sup>0.4772</sup>. With both exponents so close to one-half, we tried rounding them.</p>
+<p>To estimate consumption, I used the <a href="https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy">EPA’s test-car files</a>. For each configuration the EPA lists three coefficients, A, B and C, that describe the force needed to keep the car moving on a level road.</p>
+<p>With speed v in mph, the road load in pounds-force is approximately A + Bv + Cv². At 70°F and sea level, I multiply the last term by 0.979 to adjust for air density. This is approximate because C also includes effects other than aerodynamic drag. For the Vistiq,</p>
 <blockquote>
-<p><strong>70 mph forecast = √(rated miles × physics miles)</strong></p>
+<p>F = 41.28 + 0.3382 × 70 + 0.02421 × 70² × 0.979</p>
+<p>F ≈ 181.1 pounds of force</p>
 </blockquote>
-<p>A 300-mile label and a 243-mile physics estimate give 270 miles. For 75 mph we multiply that forecast by e(70)/e(75). The calculator at the end lets you change the inputs.</p>
-</section><section id="validation"><header><span>EV Range Lab &nbsp; / &nbsp; 04</span><span>Validation</span></header><h2 id="the-harder-test-came-after-the-model-was-built">The harder test came after the model was built</h2>
-<p>We started with an inventory of 354 records from four publications. Some involved city driving. Others described a test already covered elsewhere. We kept the highway protocols separate.</p>
-<p>From 82 Out of Spec entries, we found 65 with a rating, a current or upcoming model year at the time of testing and no explicit used-car flag. Four lacked a workable EPA match. <strong>That left 61 drives across 13 manufacturer groups.</strong> Only five of the 82 entries mentioned odometer mileage, so we can’t guarantee every battery was new.</p>
-<p>Across three searches we tried 706 parameter combinations. Some limited the influence of big misses. Others learned curves, split the cars into groups or adjusted an estimate using past errors on vehicles with similar body styles and road loads. We tuned on training groups and tested on excluded groups. We also asked what would happen if we had stopped collecting data at the end of 2023.</p>
-<table>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Mean error</th>
-<th style="text-align: right;">Unseen maker</th>
-<th style="text-align: right;">Later drives</th>
-<th style="text-align: right;">Other 70 mph</th>
-<th style="text-align: right;">Other 75 mph</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">Combined rating</td>
-<td style="text-align: right;">8.87%</td>
-<td style="text-align: right;">9.40%</td>
-<td style="text-align: right;">8.50%</td>
-<td style="text-align: right;">19.45%</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Fitted regression</td>
-<td style="text-align: right;">6.92%</td>
-<td style="text-align: right;">7.21%</td>
-<td style="text-align: right;">6.80%</td>
-<td style="text-align: right;">9.17%</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Similar vehicles</td>
-<td style="text-align: right;">6.39%</td>
-<td style="text-align: right;">7.65%</td>
-<td style="text-align: right;">6.74%</td>
-<td style="text-align: right;">9.12%</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Geometric mean</td>
-<td style="text-align: right;">6.71%</td>
-<td style="text-align: right;">6.88%</td>
-<td style="text-align: right;">6.82%</td>
-<td style="text-align: right;">9.06%</td>
-</tr>
-</tbody>
-</table>
-<p>Each cell averages the absolute miss divided by miles driven. The first two columns cover 61 drives and an overlapping 28 later drives. The last two use frozen models on 25 InsideEVs or State of Charge records and 68 Car and Driver records.</p>
-<p>The more complex model beat the simple rule on unseen manufacturers and lost on later drives. On the external 70 mph sample all three models missed by about 17.6 miles on average. We kept the geometric mean because a reader can reproduce it with a calculator.</p>
-<h3 id="averages-hide-a-trade-off">Averages hide a trade-off</h3>
-<p>On those 25 drives the simple rule cut the average miss from 22.9 to 17.6 miles compared with the label. Yet the median percentage miss <strong>rose</strong> from 5.45% to 6.97%. The formula earned its keep by avoiding some expensive mistakes. It didn’t improve every ordinary prediction.</p>
-<p>At 75 mph, applying the typical fraction of rated miles achieved by the other manufacturers’ cars brought error down to 10.42%. Against that stronger benchmark the simple rule’s advantage was just 1.36 percentage points.</p>
-</section><section id="conditions"><header><span>EV Range Lab &nbsp; / &nbsp; 05</span><span>Shared conditions</span></header><h2 id="when-a-whole-day-beats-the-forecast">When a whole day beats the forecast</h2>
-<p>Five dates in the Out of Spec sample had multiple entries. On four dates every car beat its geometric forecast. On the fifth, every car fell short.</p>
-<table>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Archive date</th>
-<th style="text-align: right;">Cars</th>
-<th style="text-align: right;">Actual vs forecast</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">Sep 28, 2023</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">+8.9% to +19.5%</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Mar 20, 2024</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">+0.6% to +5.0%</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Oct 7, 2024</td>
-<td style="text-align: right;">3</td>
-<td style="text-align: right;">+7.8% to +15.8%</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Oct 8, 2024</td>
-<td style="text-align: right;">5</td>
-<td style="text-align: right;">+0.3% to +13.1%</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Dec 23, 2024</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">−3.0% to −2.9%</td>
-</tr>
-</tbody>
-</table>
-<p>That’s 16 of 16 pairs agreeing on the direction of the miss. Ten pairs come from October 8 alone. Some cars listed together have different temperature ranges, and the archive date could reflect publication. In a check that shuffled the signs within class and calendar year, about 8% of shuffles reproduced perfect agreement.</p>
-<p>We fitted a model that let cars share a manufacturer, a model line and a recorded date. After accounting for temperature and class, it assigned about 53% of the remaining variation to date and 7% to manufacturer. The tempting conclusion is that the day matters seven times more than the badge.</p>
-<p><strong>We wouldn’t publish that as a general rule.</strong> Forty-seven of the 52 dates contain a single car. Remove the two October dates and the model assigns almost nothing to unexplained variation. There are too few shared dates to separate these effects reliably.</p>
-<h3 id="wind-showed-up-twice-with-two-different-stories">Wind showed up twice, with two different stories</h3>
-<p>The 21 drives whose notes mentioned wind averaged 4.2% below forecast. The other 40 averaged 3.4% above it. Adjusting for temperature, class and manufacturer still left a 6.5-point gap. But on 59 drives with <a href="https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database">weather station data</a>, the correlation between mean squared wind and the miss was only −0.14.</p>
-<p>An airport station can miss a gusty stretch of highway. A disappointing result might also make a driver more likely to mention wind. Even “avoided winds” counted in our search. That’s why we left those notes out of the forecast.</p>
-</section><section id="gm"><header><span>EV Range Lab &nbsp; / &nbsp; 06</span><span>General Motors</span></header><h2 id="what-got-lost-in-the-gm-average">What got lost in the GM average</h2>
-<p>Five of the seven recent GM entries in the 65-drive sample were Silverados or Hummers. Imagine using that average to shop for an Equinox. Even the two Silverado work trucks told different stories.</p>
-<p>The 4WT went 434 miles on a listed 215 kWh. The 3WT went 329 miles on 193 kWh. Both listed 18-inch Bridgestone Alenzas. How much of the 105-mile gap came from the size of the battery?</p>
-<p>Write distance as E × u, where E is listed energy and u is miles driven per listed kWh. Taking each vehicle’s difference from the other and using their averages as multipliers gives an exact split.</p>
+<p>One pound of force over one mile takes 1.9885 Wh. I assume 90% of battery power reaches the wheels and the car uses another 800 watts for accessories. At 70 mph those accessories cost 800 ÷ 70, or about 11 Wh per mile.</p>
 <blockquote>
-<p>Δdistance = ΔE × average(u) + Δu × average(E)</p>
+<p>e(70) = 1.9885 × 181.1 ÷ 0.90 + 800 ÷ 70 ≈ <strong>412 Wh/mi</strong></p>
 </blockquote>
-<p><strong>41 miles</strong> came from the capacity term. <strong>64 miles</strong> came from the change in miles delivered per listed kWh. That second number combines efficiency, accessible battery fraction and measurement differences.</p>
-<p>The 3WT notes mention a 15 mph headwind. Even a return trip can’t cancel wind perfectly. For equal distances and a steady wind w parallel to the road, average squared airspeed is ½[(v + w)² + (v − w)²] = v² + w². At 70 mph, a 15 mph wind adds 4.6% to average aerodynamic drag. Our Silverado calculation translates that into roughly 3% less range. The actual exposure is unknown. We also had to use the same median road load for three Silverado variants.</p>
-<h3 id="three-crossovers-on-three-different-days">Three crossovers on three different days</h3>
-<table>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Separate 70 mph tests</th>
-<th style="text-align: right;">Air</th>
-<th style="text-align: right;">Specs</th>
-<th style="text-align: right;">With temp.</th>
-<th style="text-align: right;">Driven</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><a href="https://insideevs.com/reviews/756344/cadillac-optiq-awd-70-mph-range-test/">Optiq AWD</a></td>
-<td style="text-align: right;">~40°F</td>
-<td style="text-align: right;">270</td>
-<td style="text-align: right;">258</td>
-<td style="text-align: right;">249</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><a href="https://insideevs.com/reviews/732566/chevrolet-equinox-ev-range-test/">Equinox FWD</a></td>
-<td style="text-align: right;">~85°F</td>
-<td style="text-align: right;">279</td>
-<td style="text-align: right;">289</td>
-<td style="text-align: right;">303</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><a href="https://insideevs.com/reviews/675643/cadillac-lyriq-range-test-review/">Lyriq RWD</a></td>
-<td style="text-align: right;">~74°F</td>
-<td style="text-align: right;">291</td>
-<td style="text-align: right;">300</td>
-<td style="text-align: right;">330</td>
-</tr>
-</tbody>
-</table>
-<p>Adding temperature to the similar-vehicle approach moved all three estimates closer. Across the 12 external drives with usable weather descriptions, error fell from 7.18% to 5.45%. Six temperatures were approximate, and the two models also pool vehicles differently. The numbers give us a reason to record better weather data. The archive tells us nothing about which cars were offered or declined, so we can’t infer deliberate exclusion.</p>
-</section><section id="rivian"><header><span>EV Range Lab &nbsp; / &nbsp; 07</span><span>Rivian</span></header><h2 id="why-the-r2-still-bothers-us">Why the R2 still bothers us</h2>
-<p>In <a href="https://www.youtube.com/watch?v=xqCOWdgrYbw">Out of Spec’s five-car comparison</a>, the R2 Performance reportedly went 226 miles on 21-inch wheels. That would be 68.5% of its 330-mile rating. The four other vehicles averaged about 88% of theirs.</p>
-<p>The figures come from <a href="https://www.rivianforums.com/forum/threads/68176/">a viewer’s account</a>, which also mentions a tire-pressure issue and an earlier 260-mile run. We couldn’t verify the full transcript and excluded the comparison from our scored data. We can still check the arithmetic.</p>
-<h3 id="what-would-explain-226-miles">What would explain 226 miles?</h3>
-<p>If the reported 85 kWh of energy use is right, 226 miles requires <strong>376 Wh per mile</strong>. The 21-inch road-load coefficients imply <strong>319 Wh per mile</strong> at our reference conditions. At that rate, those same 85 kWh would carry the car about 266 miles.</p>
-<p>The difference is almost 18% in consumption. Revising the battery size alone can’t close it if the reported energy use is accurate. To go further we’d need pressures, wind along the route, actual speeds and a discharge log. The energy recorded after the drive belongs in that investigation, never in a prediction made before the drive.</p>
-<h3 id="a-second-publication-offers-a-useful-check">A second publication offers a useful check</h3>
+<h3 id="why-the-forecast-is-275-miles">Why the forecast is 275 miles</h3>
+<p>The two estimates disagree by 57 miles. The EPA rating includes city driving. My calculation assumes the same drivetrain efficiency for every car, and the listed capacity can differ from the energy a driver can use.</p>
+<p>Let R be the rating and P the physics estimate. I fit ln(driven / R) against ln(P / R) on 61 drives. Ordinary least squares gave a slope of 0.5554. I used ridge regression to shrink that slope. With a standardized predictor and penalty 10, the slope in the original units becomes 0.5554 × 61 ÷ (61 + 10) ≈ 0.4772. Converting back to miles gives</p>
+<blockquote>
+<p>Forecast = 1.0023 × R<sup>0.5228</sup> × P<sup>0.4772</sup></p>
+</blockquote>
+<p>Rounding both exponents to ½ and dropping the 0.23% adjustment gives the geometric mean.</p>
+<blockquote>
+<p><strong>70 mph forecast = √(R × P)</strong></p>
+<p>Vistiq ≈ √(305 × 248) ≈ <strong>275 miles</strong></p>
+</blockquote>
+</section><section id="validation"><header><span>EV Range Lab &nbsp; / &nbsp; 03</span><span>Model error</span></header><h2 id="how-close-did-it-get">How close did it get?</h2>
+<p>I checked the formula against 25 other 70 mph tests from <a href="https://insideevs.com/reviews/443791/ev-range-test-results/">InsideEVs</a> and State of Charge. The average miss fell from <strong>22.9 miles</strong> using the EPA rating to <strong>17.6 miles</strong> using the formula.</p>
+<p>The median absolute percentage error went the other way, from 5.45% to 6.97%. A few large misses can move the average quite a bit. The median depends only on the middle error when you sort all 25 by size.</p>
+<p>For 75 mph I multiplied the 70 mph forecast by e(70) ÷ e(75). The Vistiq’s estimated consumption rises from 412 to 453 Wh per mile. That brings its forecast down to 275 × 412 ÷ 453 ≈ 250 miles.</p>
 <table>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Car and Driver at 75 mph</th>
-<th style="text-align: right;">Rated</th>
+<th style="text-align: right;">EPA</th>
 <th style="text-align: right;">Forecast</th>
 <th style="text-align: right;">Driven</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;"><a href="https://www.caranddriver.com/rivian/r2-2027">Rivian R2 Performance</a></td>
-<td style="text-align: right;">330</td>
-<td style="text-align: right;">275</td>
-<td style="text-align: right;">260</td>
-</tr>
-<tr class="even">
 <td style="text-align: left;"><a href="https://www.caranddriver.com/cadillac/vistiq-2026">Cadillac Vistiq Sport</a></td>
 <td style="text-align: right;">305</td>
 <td style="text-align: right;">250</td>
 <td style="text-align: right;">250</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://www.caranddriver.com/rivian/r2-2027">Rivian R2 Performance</a></td>
+<td style="text-align: right;">330</td>
+<td style="text-align: right;">275</td>
+<td style="text-align: right;">260</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><a href="https://www.caranddriver.com/lexus/rz-2023">Lexus RZ450e</a></td>
@@ -267,19 +131,138 @@ nav,footer{font-family:Arial,Helvetica,sans-serif}nav{display:flex;align-items:c
 </tr>
 </tbody>
 </table>
-<p>The 260 miles in this table came from a separate <strong>75 mph</strong> test. For these forecasts we used listed battery capacities, including 88 kWh for the R2. The Vistiq was a perfect hit after rounding, and we already knew the published result. The Lexus was a 65-mile miss.</p>
-<p>The two other Rivians in our 75 mph set also came up short. An R1S Launch Edition went 230 miles against 283 predicted, and a Tri-Motor Max went 250 against 333. Three observations justify checking the assumptions behind the Rivian forecasts. That’s too little evidence to subtract a fixed percentage from every Rivian.</p>
-</section><section id="methods"><header><span>EV Range Lab &nbsp; / &nbsp; 08</span><span>Methods</span></header><h2 id="the-test-wed-like-to-see-next">The test we’d like to see next</h2>
-<p>Put the two Rivians from the opening story back on the road together. Run them on at least three days. Alternate which truck goes first and leave enough room to avoid drafting. Log tire pressures, battery temperature, speed, wind direction and energy discharged. Decide in advance what counts as the finish.</p>
-<p>That last detail can change the answer. In the <a href="https://insideevs.com/reviews/756344/cadillac-optiq-awd-70-mph-range-test/">Cadillac Optiq test</a>, the vehicle managed 249 miles before restricting performance and 252.3 including the final trip to the charger. Both distances are useful. Only one answers how long the driver could keep going at highway speed.</p>
-<p>We’d record three milestones for every attempt. When did the display reach zero? When could the car no longer hold the target speed? How far did it go in total? Then we’d publish every run, including the one that prompted a retest.</p>
-<p>A buyer deciding whether to pay for the bigger battery deserves to know how many times the truck won, what the smallest margin was and whether it would have saved a stop on a cold day. A second row in the spreadsheet could tell us more than another decimal place in the model.</p>
-<h3 id="how-to-read-the-evidence">How to read the evidence</h3>
-<p>The matched <a href="https://outofspecstudios.com/70-mph-range">Out of Spec archive</a> ends March 17, 2025. Nineteen of 61 drives had multiple candidate <a href="https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy">EPA road loads</a>. We used the median of each coefficient. Wheel and trim mismatches remain possible.</p>
-<p>The external tests include <a href="https://insideevs.com/reviews/443791/ev-range-test-results/">InsideEVs</a>, State of Charge and <a href="https://www.caranddriver.com/">Car and Driver</a>. Four 70 mph drives ended with 1–2% charge left. Removing them changed geometric error from 6.82% to 6.87%. Eleven of the 93 external records were new to our inventory. We had seen the rest before scoring. Results are retrospective, with possible overlap in models and contributors.</p>
-<p>The search tuned on training groups only. Earlier results informed later model designs. The date analysis used restricted maximum likelihood on log forecast errors, with 36 model lines inside 13 manufacturer groups. Because every 75 mph test came from one publication, we can’t separate its methods from the effect of speed.</p>
-</section><section id="project"><header><span>EV Range Lab &nbsp; / &nbsp; 09</span><span>Calculator</span></header><h2 id="compare-two-evs">Compare two EVs</h2>
-<p>Start with the R2 and Vistiq or choose another pair. Change the speed to see how each car’s energy demand changes the gap. To try a new vehicle, enter its rating, battery capacity and the three target coefficients from the <a href="https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy">EPA test-car files</a>.</p>
+<p>I’d already seen the Vistiq result when I ran the calculation. I included the Lexus because it shows how far off the same equation can be.</p>
+<h3 id="all-154-records">All 154 records</h3>
+<p>I used 61 Out of Spec drives to develop the model and kept the other 93 out of training. For each drive I divided the absolute error by the actual distance, then averaged those percentages. A 20-mile miss on a 200-mile drive counts as 10%.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Method</th>
+<th style="text-align: right;">Out of Spec, 61</th>
+<th style="text-align: right;">Other 70 mph, 25</th>
+<th style="text-align: right;">75 mph, 68</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">EPA combined</td>
+<td style="text-align: right;">8.87%</td>
+<td style="text-align: right;">8.50%</td>
+<td style="text-align: right;">19.45%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Ridge regression</td>
+<td style="text-align: right;">6.92%</td>
+<td style="text-align: right;">6.80%</td>
+<td style="text-align: right;">9.17%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Adjust for similar vehicles</td>
+<td style="text-align: right;">6.39%</td>
+<td style="text-align: right;">6.74%</td>
+<td style="text-align: right;">9.12%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Geometric mean</td>
+<td style="text-align: right;">6.71%</td>
+<td style="text-align: right;">6.82%</td>
+<td style="text-align: right;">9.06%</td>
+</tr>
+</tbody>
+</table>
+<p>For fitted models in the first column, I left out each manufacturer group in turn. I chose the geometric mean after looking at those results. On the other two samples, the more complicated models came within 0.12 percentage points of the simple formula. That’s why I use the simple one in the calculator.</p>
+</section><section id="rivian"><header><span>EV Range Lab &nbsp; / &nbsp; 04</span><span>Rivian</span></header><h2 id="what-a-second-run-can-change">What a second run can change</h2>
+<p>Two 2024 Rivian R1Ts in the Out of Spec spreadsheet had dual motors, 21-inch wheels and the same listed Pirelli tires. The Max Pack was rated for 410 miles and the Large Pack for 352. The Large Pack went ten miles farther.</p>
+<p>The notes for the Large Pack list an earlier result. Use that one instead and the Max Pack wins by 27 miles.</p>
+<figure class="race"><figcaption>Rivian R1T · 70 mph range</figcaption><div class="run"><span>Large · earlier</span><div><i style="width:25.714285714285715%"></i></div><b>308 mi</b></div><div class="run"><span>Max Pack</span><div><i style="width:64.28571428571429%"></i></div><b>335 mi</b></div><div class="run"><span>Large · listed</span><div><i style="width:78.57142857142857%"></i></div><b>345 mi</b></div><div class="scale"><span>290 mi</span><span>325</span><span>360 mi</span></div></figure>
+
+<p>The difference between the two Large Pack runs was 37 miles. The notes don’t say whether the earlier attempt used the same truck, tires or route. I can’t estimate normal test-to-test variation from that one example. I can say that keeping only the main entry changes which truck I’d pick.</p>
+<h3 id="what-about-the-r2">What about the R2?</h3>
+<p>A <a href="https://www.rivianforums.com/forum/threads/68176/">viewer’s breakdown</a> of <a href="https://www.youtube.com/watch?v=xqCOWdgrYbw">Out of Spec’s five-car comparison</a> puts the 21-inch R2 at 226 miles on 85 kWh. It also mentions a tire-pressure issue. I couldn’t verify those details against the transcript, so I left that drive out of the 154.</p>
+<p>If both figures are right, the R2 used 85,000 ÷ 226 ≈ <strong>376 Wh/mi</strong>. The road-load calculation gives 319 Wh/mi. At that rate 85 kWh would last 266 miles. The reported run required about 18% more energy per mile than the calculation allows.</p>
+<p>If 85 kWh actually left the battery, changing the pack-size assumption won’t explain the gap. I’d want the speed, wind, tire pressure and energy logs from that drive. The separate 260-mile Car and Driver result at 75 mph is a useful comparison, but it can’t supply those missing measurements.</p>
+</section><section id="gm"><header><span>EV Range Lab &nbsp; / &nbsp; 05</span><span>General Motors</span></header><h2 id="how-much-of-the-silverado-gap-was-battery">How much of the Silverado gap was battery?</h2>
+<p>I started collecting these results because I wanted to know whether GM vehicles faced different test conditions. Five of the seven recent GM entries in the original sample were Silverados or Hummers. A Chevrolet average would tell a prospective Equinox buyer very little.</p>
+<p>Even the two Silverado work trucks finished 105 miles apart. Both entries list 18-inch Bridgestone Alenza tires.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Silverado EV</th>
+<th style="text-align: right;">Listed kWh</th>
+<th style="text-align: right;">Miles driven</th>
+<th style="text-align: right;">Miles per listed kWh</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">4WT</td>
+<td style="text-align: right;">215</td>
+<td style="text-align: right;">434</td>
+<td style="text-align: right;">2.02</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">3WT</td>
+<td style="text-align: right;">193</td>
+<td style="text-align: right;">329</td>
+<td style="text-align: right;">1.70</td>
+</tr>
+</tbody>
+</table>
+<p>The trucks averaged 1.86 miles per listed kWh. At that rate the 4WT’s extra 22 kWh account for <strong>41 miles</strong>. The remaining <strong>64 miles</strong> come from the difference in miles per listed kWh. Using the unrounded values, the split is exact.</p>
+<blockquote>
+<p>Distance = energy × miles per kWh</p>
+<p>105 ≈ (215 − 193) × 1.86 + 204 × 0.314</p>
+</blockquote>
+<p>Here 204 is the average battery size in kWh, and 0.314 is the difference in miles per listed kWh. The second term includes how much of the listed energy was available and how quickly each truck used it. The notes mention a 15 mph headwind for the 3WT. Even an equal return leg leaves some penalty because drag depends on airspeed squared.</p>
+<blockquote>
+<p>½ [(70 + 15)² + (70 − 15)²] = 70² + 15²</p>
+</blockquote>
+<p>That adds 15² ÷ 70² ≈ 4.6% to average aerodynamic drag under steady wind along the route. For the Silverado, I estimate that would cut range by about 3%. I don’t know the actual exposure. The EPA data also gave me the same median road load for both trucks.</p>
+<h3 id="weather-and-the-test-date">Weather and the test date</h3>
+<p>On 12 external drives with temperature reports, a model using similar vehicles missed by 18.4 miles on average. The temperature version missed by 14.0. Six temperatures were approximate, and the two models also weight similar cars differently.</p>
+<p>Only five Out of Spec dates had multiple entries. On each date, every car missed the forecast in the same direction. The archive dates may reflect publication, and we don’t know which vehicles were offered for testing. I couldn’t separate a GM effect from the choice of vehicles and conditions.</p>
+</section><section id="methods"><header><span>EV Range Lab &nbsp; / &nbsp; 06</span><span>Test selection</span></header><h2 id="what-id-check-before-paying-for-more-range">What I’d check before paying for more range</h2>
+<p>For the three cars I started with, the formula gives 225 miles for the BMW, 225 for the Bolt and 219 for the Mercedes. It picks up the difference between the BMW and the Mercedes, but misses the BMW’s 11-mile lead over the Bolt.</p>
+<p>Across all pairs, how often did the formula pick the winner when it disagreed with the EPA ranking? I used the unrounded forecasts here.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Source</th>
+<th style="text-align: right;">Formula right</th>
+<th style="text-align: right;">EPA right</th>
+<th style="text-align: right;">Tied</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Out of Spec</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">InsideEVs / State of Charge</td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Car and Driver</td>
+<td style="text-align: right;">130</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">20</td>
+</tr>
+</tbody>
+</table>
+<p>I’d use the formula to compare two cars, then look for a repeat drive if the difference determines whether I can skip a stop. A 20-mile full-battery advantage amounts to about <strong>14 miles between 80% and 10% charge</strong>, assuming the same efficiency over that part of the battery.</p>
+<h3 id="how-i-chose-the-tests">How I chose the tests</h3>
+<p>The original inventory had 354 published records across four outlets, including mixed driving. I kept the highway tests separate by speed and publication. Of 82 Out of Spec records, 65 had a current or upcoming model year, a rating and no explicit used-car flag. Only five of the 82 stated mileage. Model year tells us little about battery health.</p>
+<p>Four of the 65 lacked a usable EPA road-load match. Nineteen of the remaining 61 had several possible matches. I used the median of each coefficient. The matched archive ends March 17, 2025.</p>
+<p>The model search covered 706 parameter combinations. I tuned each model on the training groups, but earlier scores informed later choices. I’d also seen many of the external results before scoring them. This was a retrospective study.</p>
+<p>Four of the 25 external 70 mph drives ended with 1–2% charge remaining. Dropping them changed the geometric mean’s error from 6.82% to 6.87%. In the <a href="https://insideevs.com/reviews/756344/cadillac-optiq-awd-70-mph-range-test/">Cadillac Optiq report</a>, I used 249 miles, where the car began limiting performance, instead of the 252.3 miles it covered by the time it reached the charger.</p>
+<p>In a range test I’d like to see both distances reported every time, with a separate row for each attempt.</p>
+</section><section id="project"><header><span>EV Range Lab &nbsp; / &nbsp; 07</span><span>Calculator</span></header><h2 id="compare-two-evs">Compare two EVs</h2>
+<p>Choose two cars and a speed. The first number is estimated range on a full charge. The second covers the 70% of the battery you use between 80% and 10%.</p>
 <div id="calc">
 <div class="switch"><label>Highway speed <select id="speed"><option value="70">70 mph</option><option value="75">75 mph</option></select></label><button id="reset">Reset comparison</button></div>
 <div class="cars"></div>
@@ -359,7 +342,7 @@ document.querySelector('#reset').onclick=reset; speed.onchange=update;reset()
 <td style="text-align: right;">248</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><strong>Geometric miles</strong></td>
+<td style="text-align: left;"><strong>Forecast miles</strong></td>
 <td style="text-align: right;"><strong>302</strong></td>
 <td style="text-align: right;"><strong>275</strong></td>
 </tr>
@@ -370,9 +353,9 @@ document.querySelector('#reset').onclick=reset; speed.onchange=update;reset()
 </tr>
 </tbody>
 </table>
-<p>The R2 leads by about 27 miles at 70 mph in this example. For editable inputs, open the companion HTML edition.</p>
+<p>The R2 leads by 27 miles at 70 mph. <a href="https://anujtewari.net/ev-range-lab/#project">Change the cars or speed in the online calculator</a>.</p>
 </div>
 
-<p>Use usable battery energy if you have it. Coefficients A, B and C use pounds-force and mph. The estimates assume 70°F, sea-level pressure, 90% drivetrain efficiency and 800 watts of accessories. They describe a full discharge. The 80% to 10% estimate simply takes 70% of that distance.</p>
-<p>A close result is worth checking against a second drive. Actual charging stops depend on conditions, speed and the reserve you want to keep.</p>
-</section><footer id="research"><h2>Research files</h2><p>Read offline, inspect the inputs or rerun the comparisons.</p><a href="range.pdf">Read the article <b>PDF · 9 pages</b></a><a href="research.zip" download>Data, models and scripts <b>ZIP</b></a><a href="https://github.com/anujtewari17/anujtewari17.github.io/tree/master/ev-range-lab">View on GitHub <b>↗</b></a><small>EV Range Lab · Independent research by Anuj Tewari</small></footer></main></body></html>
+<p>For a different car, enter the combined EPA rating, usable battery capacity and target coefficients A, B and C from the <a href="https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy">EPA test-car files</a>. Check the model year, drivetrain and wheels. The file uses pounds-force and mph.</p>
+<p>The calculator assumes 70°F, sea-level pressure, 90% drivetrain efficiency and 800 watts for accessories. It can’t account for your route, wind or battery condition. Leave a reserve when planning a charging stop.</p>
+</section><footer id="research"><h2>Research files</h2><p>Read offline, inspect the inputs or rerun the comparisons.</p><a href="range.pdf">Read the article <b>PDF · 7 pages</b></a><a href="research.zip" download>Data, models and scripts <b>ZIP</b></a><a href="https://github.com/anujtewari17/anujtewari17.github.io/tree/master/ev-range-lab">View on GitHub <b>↗</b></a><small>EV Range Lab · Independent research by Anuj Tewari</small></footer></main></body></html>
