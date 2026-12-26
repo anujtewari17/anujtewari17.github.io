@@ -1,361 +1,599 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>What do 20 extra EPA miles buy you at 70 mph? · EV Range Lab</title>
-<meta name="description" content="I checked 154 EV highway tests to see how often a higher EPA rating translates into more miles on the road. Compare two EVs at 70 or 75 mph with a road-load calculator.">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EV Range Lab | Highway tests and EV comparison</title>
+<meta name="description" content="Browse 154 EV highway tests and compare as many cars as you need at 70 or 75 mph.">
+<meta property="og:title" content="EV Range Lab | Highway tests and EV comparison">
+<meta property="og:description" content="Published highway test results, EPA ratings and forecasts at 70 or 75 mph.">
 <link rel="canonical" href="https://anujtewari.net/ev-range-lab/">
-<meta property="og:title" content="What do 20 extra EPA miles buy you at 70 mph?">
-<meta property="og:description" content="In 138 comparisons, the higher-rated EV drove at least 20 miles farther 65 times. See the math and compare two cars.">
-<meta property="og:type" content="article">
-<meta property="og:url" content="https://anujtewari.net/ev-range-lab/">
-<style>*{box-sizing:border-box}body{--ink:#142c38;--blue:#00665d;--accent:#ae492a;color:var(--ink);background:#fbfaf5;margin:0;font:19px/1.54 'Liberation Serif',Georgia,serif}main{width:min(100% - 38px,730px);margin:auto}section{padding:36px 0;border-top:1px solid #b8c6c0}h1,h2,h3,header,table,figure,blockquote,#calc,.tip{font-family:Arial,Helvetica,sans-serif}h1,h2,h3{line-height:1.07;margin:0 0 .6em;letter-spacing:-.035em;text-wrap:balance}h1{font-size:clamp(39px,7vw,68px)}h2{font-size:clamp(30px,5vw,43px)}h3{font-size:1.18em;margin-top:1.35em;letter-spacing:-.02em}header{font-size:11px;color:var(--blue);letter-spacing:.16em;font-weight:bold;text-transform:uppercase;display:flex;justify-content:space-between;gap:10px;margin:0 0 23px}header span+span{color:#8a4128}strong{color:var(--blue)}h1+p{font-size:1.25em;line-height:1.3}a{color:#00645d;text-decoration-color:#88b5ad;text-underline-offset:2px}p{margin:0 0 .82em;text-wrap:pretty}table{width:100%;border-collapse:collapse;font-size: .79em;line-height:1.25;margin:18px 0 22px;font-variant-numeric:tabular-nums}td,th{padding:9px 8px;border-bottom:1px solid #cddad5}th{background:var(--ink);color:white;vertical-align:bottom}td:first-child{font-weight:600}tr:nth-child(even){background:#e9f0ec}blockquote{background:#e5efea;color:#0c4e49;border-left:4px solid #14796e;padding:12px 17px;font-size:.93em;line-height:1.4;margin:16px 0}blockquote p{margin:0 0 4px}blockquote p:last-child{margin:0}figure{margin:18px 0;background:#e9efeb;padding:18px;font-size:14px;line-height:1.3}figcaption{margin:0 0 12px;font-weight:700}.bar{display:grid;grid-template-columns:27% 1fr 14%;align-items:center;gap:8px;margin:8px 0}.track{height:13px;background:#d0ded9;display:flex}.track i{height:100%;background:var(--blue)}.track i+i{background:var(--accent)}.track i+i+i{background:#b4bdbc}.bar b{text-align:right}.key{font-size:.86em;margin:10px 0 0;color:#315061}.key b{color:var(--blue)}.key strong{color:var(--accent)}.strip{display:flex;align-items:end;gap:3%;height:115px;margin:0 0 25px}.strip div{background:var(--blue);width:33%;position:relative;color:white;text-align:center;font-weight:bold;padding-top:7px}.strip div:nth-child(2){background:var(--accent)}.strip span{position:absolute;top:100%;left:0;width:100%;color:var(--ink);font-weight:400;padding-top:4px}#calc{background:#132f3c;color:#fcfaf4;padding:20px;font-size:15px;margin-bottom:22px}.switch,.cars{display:flex;gap:16px;justify-content:space-between;align-items:center}.cars>div{width:48%}.cars b{display:block;margin-bottom:5px}.cars{margin:16px 0}.fields{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}label{font-size:12px;color:#d5e1e1}.fields label{grid-column:span 2;min-width:0}.fields label:nth-child(-n+2){grid-column:span 3}input,select,button{font:inherit;border-radius:3px;color:#102e3c;background:white;padding:7px 5px;border:0}input,.cars select{width:100%;font-size:14px}button{cursor:pointer;background:#92e1c8}output{display:block;font-weight:bold;font-size:31px;line-height:1.2;color:#92e1c8;margin-top:10px}.cost{font-size:12px;margin-bottom:1em}#diff{border-top:1px solid #6f8b99;padding-top:12px;font-weight:bold}.print{display:none}
-@media screen and (max-width:620px){body{font-size:17px}header{font-size:9px;letter-spacing:.08em}table{font-size:12px}td,th{padding:7px 3px;overflow-wrap:anywhere}.cars{display:block}.cars>div{width:100%;margin:20px 0}figure{font-size:12px;padding:12px}.strip{height:88px}input,.cars select{font-size:16px}}
-@page{size:A4;margin:16mm 18mm 16mm}
-@media print{body{background:white;font-size:12pt;line-height:1.36;-webkit-print-color-adjust:exact}main{width:100%}section{border:none;padding:0;break-before:page}section:first-child{break-before:auto}header{border-top:2px solid var(--ink);padding-top:9px;margin-bottom:17px}h1{font-size:38pt}h2{font-size:26pt}h3{font-size:15pt;margin-top:1em}table{font-size:10pt;margin:12px 0 15px}td,th{padding:7px}blockquote{margin:12px 0}a{text-decoration:none}figure{margin:14px 0;font-size:13px}#calc{display:none}.print{display:block}section p:last-child{margin-bottom:0}}
-@media print{
-section:nth-child(n+4):nth-child(-n+6){font-size:11.35pt;line-height:1.29}
-section:nth-child(n+4):nth-child(-n+6) h2{font-size:23pt}
-section:nth-child(n+4):nth-child(-n+6) h3{font-size:14pt;margin-top:.72em}
-section:nth-child(n+4):nth-child(-n+6) th,section:nth-child(n+4):nth-child(-n+6) td{padding:5px}
-section:nth-child(n+4):nth-child(-n+6) table{margin:10px 0}
-figure{padding:12px 15px;font-size:12px}
-.bar{margin:6px 0}.track{height:12px}
-section:first-child{font-size:13pt;line-height:1.45}
-section:first-child h1{font-size:43pt}
-section:nth-child(8),section:nth-child(9){font-size:12.5pt;line-height:1.43}
+<style>:root {
+  color-scheme: light;
+  --ink: #18241f;
+  --muted: #48564e;
+  --accent: #225e47;
+  --dark: #112c23;
+  --paper: #f7f8f3;
+  --border: #d3dbd1;
+  --white: #fff;
+  font: 16px/1.5 system-ui, sans-serif;
 }
-nav,footer{font-family:Arial,Helvetica,sans-serif}nav{display:flex;align-items:center;gap:24px;padding:22px 0;font-size:14px}nav a{color:var(--ink);text-decoration:none;font-weight:600}nav a:hover,footer a:hover{text-decoration:underline}.logo{margin-right:auto;letter-spacing:.11em;color:var(--blue)}footer{border-top:3px solid var(--ink);font-size:16px;padding:34px 0}footer h2{font-size:26px}footer a{display:flex;justify-content:space-between;border-top:1px solid #b4c8c4;padding:13px 0;text-decoration:none}footer small{display:block;margin-top:30px}.window{font-weight:bold;margin:4px 0}.race{background:#132f3c;color:white;border-radius:4px;padding:22px 26px}.race figcaption{color:#c4dcd8;letter-spacing:.05em}.run{display:grid;grid-template-columns:23% 1fr 15%;align-items:center;gap:6px;margin:16px 0}.run div{position:relative;background:#415561;height:2px}.run i{display:block;height:2px;background:#77d9bf;position:relative}.run i:after{content:"";width:11px;height:11px;background:#77d9bf;border-radius:100%;position:absolute;right:-5.5px;top:-4.5px}.run:nth-child(3) i,.run:nth-child(3) i:after{background:#ffb479}.run b{text-align:right}.scale{display:flex;justify-content:space-between;margin:0 15% 0 23%;color:#bfcece;font-size:.84em}h1{letter-spacing:-.05em}section{scroll-margin-top:10px}#article header span:first-child{font-size:0}#article header span:first-child:after{font-size:11px;content:"Highway study   /   154 test records"}
-@media screen and (max-width:600px){nav{gap:12px;font-size:12px}.logo{font-size:11px;letter-spacing:.03em}#article header span:first-child:after{font-size:9px}.race{padding:15px 12px}.run{grid-template-columns:28% 1fr 17%}.scale{margin:0 17% 0 28%}}
-@media screen and (max-width:365px){nav{gap:8px;font-size:11px}.run{font-size:11px}.logo{font-size:10px}}
-@media print{nav,footer{display:none}section:first-of-type{break-before:auto}section:nth-of-type(n){font-size:12pt;line-height:1.36}section:nth-of-type(1){font-size:13pt}section:nth-of-type(2),section:nth-of-type(4){font-size:11.6pt;line-height:1.31}.race{padding:16px 20px}section:nth-of-type(n) h2{font-size:24pt}#article header span:first-child{font-size:11px}#article header span:first-child:after{content:none}}
-#compare .bar{grid-template-columns:33% 1fr 16%;margin:14px 0}#compare .bar:nth-of-type(2) i{background:#478988}#compare .bar:nth-of-type(3) i{background:#a74826}#compare .track{height:11px}#compare figcaption{font-size:1.1em}#compare .key{margin-top:14px}#article header span:first-child:after{content:"Anuj Tewari   /   154 highway tests"}h1{font-size:clamp(37px,6.4vw,58px);line-height:1.05}header{margin-bottom:16px}blockquote{font-variant-numeric:tabular-nums}p{hyphens:none}#article p:first-of-type{font-size:1.12em;line-height:1.41}
-@media screen and (max-width:560px){#compare .bar{grid-template-columns:44% 1fr 20%;gap:5px}#compare .track{height:10px}#compare .bar span{font-size:12px}#article header span:first-child:after{font-size:9px}.race .run{grid-template-columns:29% 1fr 18%}.race .scale{margin:0 18% 0 29%}}
-@media print{section:nth-of-type(n){font-size:12.5pt;line-height:1.4}section:nth-of-type(3),section:nth-of-type(5){font-size:12pt;line-height:1.34}h1{font-size:35pt}#article header span:first-child:after{content:none}#article p:first-of-type{font-size:1.1em}section:nth-of-type(n) h2{font-size:25pt}figure{font-size:14px}}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); }
+a { color: var(--accent); text-underline-offset: .22em; }
+p { margin: 0 0 .9rem; }
+h1, h2, h3 { line-height: 1.12; margin: 0 0 .6rem; letter-spacing: -.035em; text-wrap: balance; }
+h1 { font-size: clamp(2.4rem, 6vw, 4.8rem); }
+h2 { font-size: clamp(1.65rem, 3.5vw, 2.55rem); }
+h3 { font-size: 1.05rem; }
+.frame, main { width: min(1160px, calc(100% - 48px)); margin-inline: auto; }
+.masthead { background: var(--dark); color: #f4f8f1; }
+nav { display: flex; align-items: center; gap: 1.4rem; flex-wrap: wrap; padding-block: 16px; border-bottom: 1px solid #496155; font-size: .875rem; }
+nav a { color: #eef5eb; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+.wordmark { margin-right: auto; font-weight: 750; }
+.hero { padding: clamp(34px, 6vw, 76px) 0 clamp(36px, 6vw, 65px); }
+.hero p { max-width: 44ch; font-size: clamp(1rem, 2vw, 1.2rem); color: #e0eae1; }
+.hero a { display: inline-block; margin-top: .7rem; color: #e7f5e6; font-weight: 650; }
+.tool-section { margin-top: 30px; background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: clamp(15px, 3vw, 32px); }
+.section-heading { display: flex; align-items: end; justify-content: space-between; gap: 16px; }
+.section-heading p { margin: 0; color: var(--muted); }
+.section-heading > label { flex: 0 0 auto; }
+.toolbar, .toolbar form, .filters, .pager { display: flex; align-items: end; gap: 12px; }
+.toolbar, .filters { margin-top: 19px; }
+.toolbar form { flex: 1; max-width: 530px; }
+.toolbar label, .filters label:first-child { flex: 1; min-width: 0; }
+label { display: grid; align-content: end; gap: 4px; font-weight: 650; font-size: .85rem; }
+button, select, input {
+  min-height: 39px;
+  max-width: 100%;
+  min-width: 0;
+  border: 1px solid #a4b4a8;
+  border-radius: 6px;
+  color: var(--ink);
+  background: var(--white);
+  font: inherit;
+  padding: 6px 10px;
+}
+select, input { width: 100%; }
+button { cursor: pointer; font-weight: 650; font-size: .85rem; }
+button:hover { background: #ecf3ec; }
+button[disabled] { opacity: .48; cursor: default; }
+button.primary { background: var(--accent); color: white; border-color: var(--accent); white-space: nowrap; }
+button.primary:hover { background: var(--dark); }
+:focus-visible { outline: 3px solid #227a59; outline-offset: 3px; }
+.muted, .provenance, .back-link { color: var(--muted); font-size: .85rem; }
+.muted { margin: 12px 0 6px; min-height: 1.4em; }
+.car-entry { display: grid; grid-template-columns: minmax(150px, 2fr) minmax(95px, 1fr) minmax(70px, .8fr) minmax(60px, .7fr) minmax(110px, 1fr) auto; align-items: center; gap: 9px 14px; border-top: 1px solid var(--border); padding: 14px 0; }
+.car-title h3, .provenance { margin: 0; overflow-wrap: anywhere; }
+.car-title h3 { margin-bottom: .25rem; }
+.car-metric { font-size: .94rem; font-variant-numeric: tabular-nums; }
+.car-metric span { display: block; font-size: .78rem; color: var(--muted); }
+output { display: block; font-size: 1.2rem; font-weight: 760; color: var(--accent); white-space: nowrap; }
+.meter { height: 4px; border-radius: 2px; background: #e6ece4; margin-top: 3px; }
+.meter i { display: block; height: 100%; background: #459977; border-radius: 2px; }
+.specs { grid-column: 1 / -1; }
+summary { cursor: pointer; color: var(--accent); font-size: .85rem; }
+.specs[data-incomplete] summary::after { content: " · Enter valid inputs to calculate"; color: #903919; }
+.fields { display: flex; gap: 10px; margin-top: 9px; flex-wrap: wrap; }
+.fields label { flex: 1 1 96px; }
+.fields input[readonly] { background: #f5f7f2; }
+[hidden] { display: none !important; }
+#input-help { border-top: 1px solid var(--border); padding-top: 12px; }
+#input-help p { font-size: .93rem; margin-top: 9px; max-width: 74ch; }
+.table-scroll { overflow: auto; }
+table { width: 100%; border-collapse: collapse; font-size: .92rem; font-variant-numeric: tabular-nums; }
+.results-table { min-width: 570px; }
+th, td { text-align: left; padding: 9px; border-bottom: 1px solid var(--border); }
+thead th { background: #edf2e9; }
+.results-table th:first-child { width: 47%; }
+.results-table tbody th { font-weight: 650; }
+.results-table td { white-space: nowrap; }
+.results-table th a { display: block; font-size: .8rem; font-weight: 450; }
+.driven { font-weight: 750; }
+.higher { color: #17583c; }
+.lower { color: #963519; }
+.pager { align-items: center; justify-content: end; margin-top: 12px; font-size: .85rem; }
+#article { width: min(100%, 730px); margin: clamp(36px, 7vw, 80px) auto; }
+#article p, #article blockquote { font: 1.2rem/1.57 Georgia, serif; }
+#article h2 { margin-top: 1.4em; }
+#article .byline { font: .85rem system-ui, sans-serif; color: var(--muted); margin-bottom: 1.2rem; }
+#article table { margin: 1.1rem 0; }
+blockquote { padding: 13px 17px; margin: 16px 0; background: #edf3eb; border-left: 3px solid var(--accent); overflow-wrap: anywhere; }
+blockquote p:last-child { margin: 0; }
+footer { border-top: 1px solid var(--border); padding: 22px 0 30px; }
+footer a { margin-right: 1rem; }
+footer h2 { font-size: 1.35rem; }
+@media screen and (max-width: 790px) {
+  .car-entry { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .car-title { grid-column: 1 / 4; grid-row: 1; }
+  .remove { grid-column: 4; grid-row: 1; justify-self: end; }
+  .filters { flex-wrap: wrap; }
+  .filters label { flex: 1 1 130px; }
+}
+@media screen and (max-width: 520px) {
+  .frame, main { width: calc(100% - 24px); }
+  nav { gap: .65rem; font-size: .78rem; }
+  .wordmark { flex: 1 1 100%; }
+  .toolbar { flex-wrap: wrap; }
+  .toolbar form { flex-basis: 100%; }
+  .toolbar input, .toolbar select, .fields input, .filters input { font-size: 16px; }
+  .car-entry { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .car-title { grid-column: 1; }
+  .remove { grid-column: 2; }
+  .car-title h3 { text-wrap: wrap; }
+  #article p, #article blockquote { font-size: 1.08rem; }
+  #article td, #article th { padding: 6px 4px; font-size: .82rem; }
+}
+@page { size: A4; margin: 16mm 17mm; }
+@media print {
+  body { background: white; print-color-adjust: exact; }
+  .masthead, .tool-section, footer { display: none; }
+  #article, main { margin: 0; width: 100%; }
+  #article h1 { font-size: 26pt; }
+  #article h2 { font-size: 18pt; break-after: avoid; margin-top: .9em; }
+  #article p, #article blockquote { font-size: 11pt; line-height: 1.36; }
+  #article table { font-size: 9pt; }
+  #article tbody tr, #article blockquote { break-inside: avoid; }
+}
+.results-table details { font-size: .8rem; font-weight: 400; color: var(--muted); }
+.results-table details div { margin-top: .2rem; }
+@media print {
+  #how-i-estimate-70-mph-range, #where-it-misses { break-before: page; margin-top: 0; }
+}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="frame">
+    <nav aria-label="Main">
+      <a class="wordmark" href="./">EV Range Lab</a>
+      <a href="#project">Compare EVs</a>
+      <a href="#results">Test results</a>
+      <a href="#article">Analysis</a>
+      <a href="#research">Downloads</a>
+    </nav>
+    <div class="hero">
+      <h1>EV range at highway speeds</h1>
+      <p>Look up a published highway test. Put your shortlist side by side at 70 or 75 mph.</p>
+      <a href="#results">Browse the 154 test results ↓</a>
+    </div>
+  </div>
+</header>
+<main>
+  <section id="project" class="tool-section" aria-labelledby="compare-heading">
+  <div class="section-heading">
+    <div><h2 id="compare-heading">Compare EVs</h2><p>Add any number of cars. Forecasts use the same speed and conditions.</p></div>
+    <label>Forecast speed<select id="speed"><option value="70">70 mph</option><option value="75">75 mph</option></select></label>
+  </div>
+  <div class="toolbar">
+    <form id="add-car">
+      <label>Vehicle<select id="car-picker" required></select></label>
+      <button class="primary">Add car</button>
+    </form>
+    <button id="custom-car">Add custom car</button>
+  </div>
+  <p id="shortlist-status" class="muted" role="status"></p>
+  <div id="shortlist"></div>
+  <template id="entry">
+    <div class="car-entry">
+      <div class="car-title"><h3></h3><p class="provenance"></p></div>
+      <div class="car-metric"><span>Forecast</span><output class="forecast"></output><div class="meter" aria-hidden="true"><i></i></div></div>
+      <div class="car-metric"><span>80% → 10%</span><b class="window"></b></div>
+      <div class="car-metric"><span>EPA</span><b class="epa"></b></div>
+      <div class="car-metric"><span>Measured</span><b class="measured"></b></div>
+      <button class="remove">Remove</button>
+      <details class="specs">
+        <summary>Model inputs</summary>
+        <div class="fields">
+          <label class="custom-name">Name<input name="name" type="text" maxlength="120" autocomplete="off"></label>
+          <label>EPA range (mi)<input name="epa" type="number" min="0.01" step="any" required></label>
+          <label>Usable battery (kWh)<input name="battery" type="number" min="0.01" step="any" required></label>
+          <label>A<input name="a" type="number" step="any" required></label>
+          <label>B<input name="b" type="number" step="any" required></label>
+          <label>C<input name="c" type="number" step="any" required></label>
+        </div>
+      </details>
+    </div>
+  </template>
+  <details id="input-help"><summary>Calculator assumptions and custom inputs</summary>
+    <p>Forecasts assume level roads, 70°F, sea-level air pressure, 90% drivetrain efficiency and 800 W of accessory use. The charge window is 70% of the full-range estimate. Presets use usable capacity when available and listed capacity otherwise.</p>
+    <p>For a custom car, match the model year, wheels and drivetrain in the EPA file and use the target A, B and C coefficients in pounds-force and mph. <a href="https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy">EPA test-car files</a></p>
+  </details>
+</section>
+<section id="results" class="tool-section" aria-labelledby="results-heading">
+  <div class="section-heading"><div><h2 id="results-heading">Highway test results</h2><p>154 published drives from Out of Spec, InsideEVs / State of Charge, and Car and Driver.</p></div></div>
+  <div class="filters">
+    <label>Find a vehicle<input id="search" type="search" placeholder="Try Silverado or Model Y"></label>
+    <label>Test speed<select id="test-speed"><option value="">All speeds</option><option value="70">70 mph</option><option value="75">75 mph</option></select></label>
+    <label>Publication<select id="publisher"><option value="">All publications</option></select></label>
+    <label>Sort by<select id="order"><option value="range">Measured range</option><option value="gap">Difference from EPA</option><option value="name">Vehicle name</option></select></label>
+  </div>
+  <p id="result-count" class="muted" role="status"></p>
+  <div class="table-scroll" tabindex="0" aria-label="Highway test results table">
+    <table class="results-table">
+      <thead><tr><th scope="col">Vehicle / source</th><th scope="col">Speed</th><th scope="col">Driven</th><th scope="col">EPA</th><th scope="col">vs. EPA</th><th scope="col">Compare</th></tr></thead>
+      <tbody id="results-body"></tbody>
+    </table>
+  </div>
+  <div class="pager"><button id="previous">Previous</button><span id="page-count"></span><button id="next">Next</button></div>
+  <a class="back-link" href="#project">Back to comparison ↑</a>
+</section>
 
-@media print{section:nth-of-type(1),section:nth-of-type(2){font-size:12pt;line-height:1.34}#compare .bar{margin:11px 0}#model blockquote{margin:14px 0}#methods{font-size:12pt;line-height:1.34}}
-</style></head><body><main><nav><a href="#article" class="logo">EV RANGE LAB</a><a href="#compare">Results</a><a href="#project">Calculator</a><a href="#research">Downloads</a></nav><section id="article"><header><span>EV Range Lab &nbsp; / &nbsp; 01</span><span>EPA ratings</span></header><h1 id="what-do-20-extra-epa-miles-buy-you-at-70-mph">What do 20 extra EPA miles buy you at 70 mph?</h1>
-<p>The 2022 Chevy Bolt EUV had an EPA range of 247 miles. The BMW i4 M50 and Mercedes EQB 350 in <a href="https://outofspecstudios.com/70-mph-range">Out of Spec’s spreadsheet</a> were both rated at 227. That gave the Bolt a 20-mile lead over each.</p>
-<p>At 70 mph the Bolt went 234 miles. It beat the Mercedes by 23 miles and lost to the BMW by 11.</p>
-<p>I found 138 pairs of EVs with EPA ratings about 20 miles apart. The higher-rated car went farther <strong>95 times</strong>. It went at least 20 miles farther <strong>65 times</strong>.</p>
-<figure id="compare"><figcaption>Highway advantage of the higher-rated car</figcaption><div class="bar"><span>Gained 20 miles or more</span><div class="track"><i style="width:47.10144927536232%"></i></div><b>65 pairs</b></div><div class="bar"><span>Gained 1–19 miles</span><div class="track"><i style="width:21.73913043478261%"></i></div><b>30 pairs</b></div><div class="bar"><span>Tied or fell short</span><div class="track"><i style="width:31.159420289855074%"></i></div><b>43 pairs</b></div><div class="key">Out of Spec, 70 mph. The higher-rated car lost 42 comparisons and tied one.</div></figure>
-
-<p>I used 61 drives. That gives 61 × 60 ÷ 2 = 1,830 possible pairs. I kept the 138 where the difference in EPA ratings was at least 15 miles and less than 25. For each pair I subtracted the lower-rated car’s highway distance from the higher-rated car’s. The median difference was <strong>17 miles</strong>.</p>
-<p>I repeated the calculation on two other sets of highway tests.</p>
+  <noscript><p>Enable JavaScript for the comparison and test browser. The analysis and downloads are available below.</p></noscript>
+  <article id="article">
+    <p class="byline">Anuj Tewari · <a href="https://anujtewari.net/ev-range-lab/">EV Range Lab</a></p>
+    <h1 id="what-the-range-tests-show">What the range tests show</h1>
+<p>I started with a question about the Silverado. Two Silverado EV work trucks in Out of Spec’s 70 mph spreadsheet wore the same listed 18-inch Bridgestone tires. The 4WT did 434 miles. The 3WT did 329. How much of that 105-mile difference was the battery?</p>
+<p>The listed packs were 215 and 193 kWh. That works out to 2.02 and 1.70 miles per listed kWh. The average is 1.86. Multiply the extra 22 kWh by 1.86 and you get <strong>41 miles</strong>. The other <strong>64 miles</strong> come from the difference in miles per listed kWh.</p>
+<blockquote>
+<p>105 ≈ (215 − 193) × 1.86 + ((215 + 193) ÷ 2) × 0.314</p>
+</blockquote>
+<p>Those two terms add up exactly before rounding. They split the difference on paper. To find out why the second truck got fewer miles per kWh, I’d need to know how much energy each truck actually used. The 3WT notes mention a headwind. Even with a straight out-and-back, a steady 15 mph wind raises average aerodynamic drag by about 4.6% at 70 mph. That follows from averaging 85² and 55² and comparing the result with 70². With the Silverado’s road load, that would cut range by roughly 3%. I don’t know how long the truck spent in that wind. <a href="https://outofspecstudios.com/70-mph-range">Out of Spec test archive</a></p>
+<p>The calculator puts these trucks about 50 miles apart. It uses the same EPA road-load coefficients for both. With no difference in modeled consumption, the only things pulling the forecasts apart are the listed batteries and EPA ratings.</p>
+<p>Five of the seven newer GM entries in the original sample were Silverados or Hummers. I wanted to know whether GM got a fair shake. With that mix of cars and so few repeated drives, I couldn’t tell.</p>
+<h2 id="how-much-is-a-20-mile-epa-lead-worth">How much is a 20-mile EPA lead worth?</h2>
+<p>The Chevy Bolt EUV was rated for 247 miles. The BMW i4 M50 and Mercedes EQB 350 in the spreadsheet were both rated for 227. The Bolt went 234 miles. It beat the Mercedes by 23 and lost to the BMW by 11. These were separate drives.</p>
+<p>I took the 61 Out of Spec drives with usable road-load data and paired them up. That’s 61 × 60 ÷ 2 = 1,830 pairs. I kept the ones whose EPA ratings differed by at least 15 miles and less than 25. Here’s how often the higher-rated car went farther.</p>
 <table>
 <thead>
 <tr class="header">
-<th style="text-align: left;">Source</th>
+<th style="text-align: left;">Tests</th>
 <th style="text-align: right;">Pairs</th>
 <th style="text-align: right;">Went farther</th>
-<th style="text-align: right;">Gained 20+ mi</th>
+<th style="text-align: right;">Went 20+ miles farther</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">Out of Spec · 70 mph</td>
+<td style="text-align: left;">Out of Spec at 70 mph</td>
 <td style="text-align: right;">138</td>
 <td style="text-align: right;">95</td>
 <td style="text-align: right;">65</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">InsideEVs / State of Charge · 70 mph</td>
+<td style="text-align: left;">InsideEVs / State of Charge at 70 mph</td>
 <td style="text-align: right;">27</td>
 <td style="text-align: right;">22</td>
 <td style="text-align: right;">16</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Car and Driver · 75 mph</td>
+<td style="text-align: left;">Car and Driver at 75 mph</td>
 <td style="text-align: right;">236</td>
 <td style="text-align: right;">134</td>
 <td style="text-align: right;">114</td>
 </tr>
 </tbody>
 </table>
-<p>Each row uses a different mix of cars. Most pairs were assembled from separate drives. A single car can appear in several pairs, so these counts describe the published results. I wouldn’t read 65 out of 138 as the odds for a particular pair of cars.</p>
-<p>Could I get closer using the size of the battery and the energy it takes to drive one highway mile?</p>
-</section><section id="model"><header><span>EV Range Lab &nbsp; / &nbsp; 02</span><span>Calculation</span></header><h2 id="how-i-estimate-highway-range">How I estimate highway range</h2>
-<p>The 2026 Cadillac Vistiq has a 305-mile EPA rating and a 102 kWh battery. Suppose it uses 412 watt-hours per mile at 70 mph. Dividing capacity by consumption gives</p>
+<p>The median gain was 17 miles in the Out of Spec data. A single drive can turn up in several pairs, so I treat the counts as a description of these cars and these drives.</p>
+<h2 id="how-i-estimate-70-mph-range">How I estimate 70 mph range</h2>
+<p>Take the 2026 Cadillac Vistiq. It has a 305-mile combined EPA rating and a listed 102 kWh pack. EPA test-car files give three coefficients, A, B and C, for the force needed to move that configuration. At speed v in mph that force is A + Bv + Cv², in pounds-force. I scale C for air density. C includes some effects besides aerodynamic drag, so the adjustment is approximate. <a href="https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy">EPA test-car files</a></p>
+<p>At 70 mph, 70°F and sea level, the Vistiq calculation comes to 181 pounds-force. One pound-force over a mile takes 1.9885 watt-hours. I assume 90% drivetrain efficiency and 800 watts for accessories. The math then fits on three lines.</p>
 <blockquote>
-<p>102,000 Wh ÷ 412 Wh/mi ≈ <strong>248 miles</strong></p>
+<p>Consumption = 181 × 1.9885 ÷ 0.90 + 800 ÷ 70 ≈ <strong>412 Wh/mi</strong><br />
+Physics range = 102,000 Wh ÷ 412 Wh/mi ≈ <strong>248 mi</strong><br />
+Highway forecast = √(305 × 248) ≈ <strong>275 mi</strong></p>
 </blockquote>
-<p>To estimate consumption, I used the <a href="https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy">EPA’s test-car files</a>. For each configuration the EPA lists three coefficients, A, B and C, that describe the force needed to keep the car moving on a level road.</p>
-<p>With speed v in mph, the road load in pounds-force is approximately A + Bv + Cv². At 70°F and sea level, I multiply the last term by 0.979 to adjust for air density. This is approximate because C also includes effects other than aerodynamic drag. For the Vistiq,</p>
-<blockquote>
-<p>F = 41.28 + 0.3382 × 70 + 0.02421 × 70² × 0.979</p>
-<p>F ≈ 181.1 pounds of force</p>
-</blockquote>
-<p>One pound of force over one mile takes 1.9885 Wh. I assume 90% of battery power reaches the wheels and the car uses another 800 watts for accessories. At 70 mph those accessories cost 800 ÷ 70, or about 11 Wh per mile.</p>
-<blockquote>
-<p>e(70) = 1.9885 × 181.1 ÷ 0.90 + 800 ÷ 70 ≈ <strong>412 Wh/mi</strong></p>
-</blockquote>
-<h3 id="why-the-forecast-is-275-miles">Why the forecast is 275 miles</h3>
-<p>The two estimates disagree by 57 miles. The EPA rating includes city driving. My calculation assumes the same drivetrain efficiency for every car, and the listed capacity can differ from the energy a driver can use.</p>
-<p>Let R be the rating and P the physics estimate. I fit ln(driven / R) against ln(P / R) on 61 drives. Ordinary least squares gave a slope of 0.5554. I used ridge regression to shrink that slope. With a standardized predictor and penalty 10, the slope in the original units becomes 0.5554 × 61 ÷ (61 + 10) ≈ 0.4772. Converting back to miles gives</p>
-<blockquote>
-<p>Forecast = 1.0023 × R<sup>0.5228</sup> × P<sup>0.4772</sup></p>
-</blockquote>
-<p>Rounding both exponents to ½ and dropping the 0.23% adjustment gives the geometric mean.</p>
-<blockquote>
-<p><strong>70 mph forecast = √(R × P)</strong></p>
-<p>Vistiq ≈ √(305 × 248) ≈ <strong>275 miles</strong></p>
-</blockquote>
-</section><section id="validation"><header><span>EV Range Lab &nbsp; / &nbsp; 03</span><span>Model error</span></header><h2 id="how-close-did-it-get">How close did it get?</h2>
-<p>I checked the formula against 25 other 70 mph tests from <a href="https://insideevs.com/reviews/443791/ev-range-test-results/">InsideEVs</a> and State of Charge. The average miss fell from <strong>22.9 miles</strong> using the EPA rating to <strong>17.6 miles</strong> using the formula.</p>
-<p>The median absolute percentage error went the other way, from 5.45% to 6.97%. A few large misses can move the average quite a bit. The median depends only on the middle error when you sort all 25 by size.</p>
-<p>For 75 mph I multiplied the 70 mph forecast by e(70) ÷ e(75). The Vistiq’s estimated consumption rises from 412 to 453 Wh per mile. That brings its forecast down to 275 × 412 ÷ 453 ≈ 250 miles.</p>
+<p>Why multiply the EPA and physics estimates and take the square root? On the 61 Out of Spec drives, ridge regression of ln(driven ÷ EPA) against ln(physics ÷ EPA) gave a slope of 0.477 and an intercept of 0.0023. I rounded the slope to ½ and dropped the small intercept. The forecast is then the geometric mean of the two estimates. The original fit and larger model search are in the research download.</p>
+<p>At 75 mph I multiply by the ratio of energy per mile at 70 and 75. The Vistiq goes from 412 to 453 Wh/mi, so 275 × 412 ÷ 453 ≈ <strong>250 miles</strong>. Car and Driver got 250 miles. I’d already seen that number by the time I calculated it. <a href="https://www.caranddriver.com/cadillac/vistiq-2026">Car and Driver Vistiq test</a></p>
+<h2 id="where-it-misses">Where it misses</h2>
+<p>On 25 other 70 mph drives, the average error fell from 22.9 miles using EPA to 17.6 using the model. The median absolute percentage error rose from 5.45% to 6.97%. Both numbers matter. One tells you how big the misses were on average. The other tells you what happened in the middle of the sample.</p>
 <table>
 <thead>
 <tr class="header">
-<th style="text-align: left;">Car and Driver at 75 mph</th>
-<th style="text-align: right;">EPA</th>
-<th style="text-align: right;">Forecast</th>
-<th style="text-align: right;">Driven</th>
+<th style="text-align: left;">Mean absolute percentage error</th>
+<th style="text-align: right;">EPA combined</th>
+<th style="text-align: right;">Model</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;"><a href="https://www.caranddriver.com/cadillac/vistiq-2026">Cadillac Vistiq Sport</a></td>
-<td style="text-align: right;">305</td>
-<td style="text-align: right;">250</td>
-<td style="text-align: right;">250</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><a href="https://www.caranddriver.com/rivian/r2-2027">Rivian R2 Performance</a></td>
-<td style="text-align: right;">330</td>
-<td style="text-align: right;">275</td>
-<td style="text-align: right;">260</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><a href="https://www.caranddriver.com/lexus/rz-2023">Lexus RZ450e</a></td>
-<td style="text-align: right;">196</td>
-<td style="text-align: right;">185</td>
-<td style="text-align: right;">120</td>
-</tr>
-</tbody>
-</table>
-<p>I’d already seen the Vistiq result when I ran the calculation. I included the Lexus because it shows how far off the same equation can be.</p>
-<h3 id="all-154-records">All 154 records</h3>
-<p>I used 61 Out of Spec drives to develop the model and kept the other 93 out of training. For each drive I divided the absolute error by the actual distance, then averaged those percentages. A 20-mile miss on a 200-mile drive counts as 10%.</p>
-<table>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Method</th>
-<th style="text-align: right;">Out of Spec, 61</th>
-<th style="text-align: right;">Other 70 mph, 25</th>
-<th style="text-align: right;">75 mph, 68</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">EPA combined</td>
+<td style="text-align: left;">61 Out of Spec tests at 70 mph</td>
 <td style="text-align: right;">8.87%</td>
-<td style="text-align: right;">8.50%</td>
-<td style="text-align: right;">19.45%</td>
+<td style="text-align: right;">6.71%</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Ridge regression</td>
-<td style="text-align: right;">6.92%</td>
-<td style="text-align: right;">6.80%</td>
-<td style="text-align: right;">9.17%</td>
+<td style="text-align: left;">25 other tests at 70 mph</td>
+<td style="text-align: right;">8.50%</td>
+<td style="text-align: right;">6.82%</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Adjust for similar vehicles</td>
-<td style="text-align: right;">6.39%</td>
-<td style="text-align: right;">6.74%</td>
-<td style="text-align: right;">9.12%</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Geometric mean</td>
-<td style="text-align: right;">6.71%</td>
-<td style="text-align: right;">6.82%</td>
+<td style="text-align: left;">68 Car and Driver tests at 75 mph</td>
+<td style="text-align: right;">19.45%</td>
 <td style="text-align: right;">9.06%</td>
 </tr>
 </tbody>
 </table>
-<p>For fitted models in the first column, I left out each manufacturer group in turn. I chose the geometric mean after looking at those results. On the other two samples, the more complicated models came within 0.12 percentage points of the simple formula. That’s why I use the simple one in the calculator.</p>
-</section><section id="rivian"><header><span>EV Range Lab &nbsp; / &nbsp; 04</span><span>Rivian</span></header><h2 id="what-a-second-run-can-change">What a second run can change</h2>
-<p>Two 2024 Rivian R1Ts in the Out of Spec spreadsheet had dual motors, 21-inch wheels and the same listed Pirelli tires. The Max Pack was rated for 410 miles and the Large Pack for 352. The Large Pack went ten miles farther.</p>
-<p>The notes for the Large Pack list an earlier result. Use that one instead and the Max Pack wins by 27 miles.</p>
-<figure class="race"><figcaption>Rivian R1T · 70 mph range</figcaption><div class="run"><span>Large · earlier</span><div><i style="width:25.714285714285715%"></i></div><b>308 mi</b></div><div class="run"><span>Max Pack</span><div><i style="width:64.28571428571429%"></i></div><b>335 mi</b></div><div class="run"><span>Large · listed</span><div><i style="width:78.57142857142857%"></i></div><b>345 mi</b></div><div class="scale"><span>290 mi</span><span>325</span><span>360 mi</span></div></figure>
+<p>The more complicated models averaged within 0.12 percentage points of the simple formula on the two outside samples. I had seen many outside results during the study, so I’d want a fresh batch of tests to check those gains. And individual misses can still be big. The formula gave the Lexus RZ450e 185 miles at 75 mph. Car and Driver got 120. <a href="https://www.caranddriver.com/lexus/rz-2023">Car and Driver RZ test</a></p>
+<p>I keep thinking about the two Rivian R1Ts in the spreadsheet. One Large Pack entry lists 345 miles and mentions an earlier 308-mile result. The Max Pack did 335 miles. Which truck wins depends on which Large Pack result you use. The notes leave out enough about the earlier run that I can’t say what caused the 37-mile swing. I’d like to see repeat attempts published as separate rows with the tires, pressure, weather, kWh used, and the point where the car began losing power. <a href="https://outofspecstudios.com/70-mph-range">Out of Spec test archive</a></p>
+<h2 id="which-drives-are-here">Which drives are here?</h2>
+<p>The results browser contains the 154 drives used in the model study. The 61 Out of Spec drives came from 82 published records. I kept current or upcoming model years with ratings, skipped explicitly used cars, and required a usable EPA road-load match. The matched archive ends March 17, 2025. Some matches use the median of several certification rows. Only five archive entries stated mileage, so model year tells us little about battery wear.</p>
+<p>The other 93 drives come from InsideEVs / State of Charge and Car and Driver. Some reports share a vehicle name or configuration. Each row keeps its own source and test speed. Four outside 70 mph drives ended with 1–2% charge left. Dropping them moved model error from 6.82% to 6.87%. For the Optiq I used 249 miles when performance began to fall, before it reached a charger at 252.3. <a href="https://insideevs.com/reviews/443791/ev-range-test-results/">InsideEVs test roundup</a> · <a href="https://insideevs.com/reviews/756344/cadillac-optiq-awd-70-mph-range-test/">Optiq test</a></p>
+<p>The calculator uses the same weather and accessory assumptions for every car. I’d use the 80% to 10% column to compare what a 20-mile full-charge lead looks like between stops. At that charge window it’s about 14 miles. For a trip, I’d still leave room for wind, weather and a charger that might be out of service.</p>
 
-<p>The difference between the two Large Pack runs was 37 miles. The notes don’t say whether the earlier attempt used the same truck, tires or route. I can’t estimate normal test-to-test variation from that one example. I can say that keeping only the main entry changes which truck I’d pick.</p>
-<h3 id="what-about-the-r2">What about the R2?</h3>
-<p>A <a href="https://www.rivianforums.com/forum/threads/68176/">viewer’s breakdown</a> of <a href="https://www.youtube.com/watch?v=xqCOWdgrYbw">Out of Spec’s five-car comparison</a> puts the 21-inch R2 at 226 miles on 85 kWh. It also mentions a tire-pressure issue. I couldn’t verify those details against the transcript, so I left that drive out of the 154.</p>
-<p>If both figures are right, the R2 used 85,000 ÷ 226 ≈ <strong>376 Wh/mi</strong>. The road-load calculation gives 319 Wh/mi. At that rate 85 kWh would last 266 miles. The reported run required about 18% more energy per mile than the calculation allows.</p>
-<p>If 85 kWh actually left the battery, changing the pack-size assumption won’t explain the gap. I’d want the speed, wind, tire pressure and energy logs from that drive. The separate 260-mile Car and Driver result at 75 mph is a useful comparison, but it can’t supply those missing measurements.</p>
-</section><section id="gm"><header><span>EV Range Lab &nbsp; / &nbsp; 05</span><span>General Motors</span></header><h2 id="how-much-of-the-silverado-gap-was-battery">How much of the Silverado gap was battery?</h2>
-<p>I started collecting these results because I wanted to know whether GM vehicles faced different test conditions. Five of the seven recent GM entries in the original sample were Silverados or Hummers. A Chevrolet average would tell a prospective Equinox buyer very little.</p>
-<p>Even the two Silverado work trucks finished 105 miles apart. Both entries list 18-inch Bridgestone Alenza tires.</p>
-<table>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Silverado EV</th>
-<th style="text-align: right;">Listed kWh</th>
-<th style="text-align: right;">Miles driven</th>
-<th style="text-align: right;">Miles per listed kWh</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">4WT</td>
-<td style="text-align: right;">215</td>
-<td style="text-align: right;">434</td>
-<td style="text-align: right;">2.02</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">3WT</td>
-<td style="text-align: right;">193</td>
-<td style="text-align: right;">329</td>
-<td style="text-align: right;">1.70</td>
-</tr>
-</tbody>
-</table>
-<p>The trucks averaged 1.86 miles per listed kWh. At that rate the 4WT’s extra 22 kWh account for <strong>41 miles</strong>. The remaining <strong>64 miles</strong> come from the difference in miles per listed kWh. Using the unrounded values, the split is exact.</p>
-<blockquote>
-<p>Distance = energy × miles per kWh</p>
-<p>105 ≈ (215 − 193) × 1.86 + 204 × 0.314</p>
-</blockquote>
-<p>Here 204 is the average battery size in kWh, and 0.314 is the difference in miles per listed kWh. The second term includes how much of the listed energy was available and how quickly each truck used it. The notes mention a 15 mph headwind for the 3WT. Even an equal return leg leaves some penalty because drag depends on airspeed squared.</p>
-<blockquote>
-<p>½ [(70 + 15)² + (70 − 15)²] = 70² + 15²</p>
-</blockquote>
-<p>That adds 15² ÷ 70² ≈ 4.6% to average aerodynamic drag under steady wind along the route. For the Silverado, I estimate that would cut range by about 3%. I don’t know the actual exposure. The EPA data also gave me the same median road load for both trucks.</p>
-<h3 id="weather-and-the-test-date">Weather and the test date</h3>
-<p>On 12 external drives with temperature reports, a model using similar vehicles missed by 18.4 miles on average. The temperature version missed by 14.0. Six temperatures were approximate, and the two models also weight similar cars differently.</p>
-<p>Only five Out of Spec dates had multiple entries. On each date, every car missed the forecast in the same direction. The archive dates may reflect publication, and we don’t know which vehicles were offered for testing. I couldn’t separate a GM effect from the choice of vehicles and conditions.</p>
-</section><section id="methods"><header><span>EV Range Lab &nbsp; / &nbsp; 06</span><span>Test selection</span></header><h2 id="what-id-check-before-paying-for-more-range">What I’d check before paying for more range</h2>
-<p>For the three cars I started with, the formula gives 225 miles for the BMW, 225 for the Bolt and 219 for the Mercedes. It picks up the difference between the BMW and the Mercedes, but misses the BMW’s 11-mile lead over the Bolt.</p>
-<p>Across all pairs, how often did the formula pick the winner when it disagreed with the EPA ranking? I used the unrounded forecasts here.</p>
-<table>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Source</th>
-<th style="text-align: right;">Formula right</th>
-<th style="text-align: right;">EPA right</th>
-<th style="text-align: right;">Tied</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">Out of Spec</td>
-<td style="text-align: right;">80</td>
-<td style="text-align: right;">36</td>
-<td style="text-align: right;">1</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">InsideEVs / State of Charge</td>
-<td style="text-align: right;">21</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">0</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Car and Driver</td>
-<td style="text-align: right;">130</td>
-<td style="text-align: right;">33</td>
-<td style="text-align: right;">20</td>
-</tr>
-</tbody>
-</table>
-<p>I’d use the formula to compare two cars, then look for a repeat drive if the difference determines whether I can skip a stop. A 20-mile full-battery advantage amounts to about <strong>14 miles between 80% and 10% charge</strong>, assuming the same efficiency over that part of the battery.</p>
-<h3 id="how-i-chose-the-tests">How I chose the tests</h3>
-<p>The original inventory had 354 published records across four outlets, including mixed driving. I kept the highway tests separate by speed and publication. Of 82 Out of Spec records, 65 had a current or upcoming model year, a rating and no explicit used-car flag. Only five of the 82 stated mileage. Model year tells us little about battery health.</p>
-<p>Four of the 65 lacked a usable EPA road-load match. Nineteen of the remaining 61 had several possible matches. I used the median of each coefficient. The matched archive ends March 17, 2025.</p>
-<p>The model search covered 706 parameter combinations. I tuned each model on the training groups, but earlier scores informed later choices. I’d also seen many of the external results before scoring them. This was a retrospective study.</p>
-<p>Four of the 25 external 70 mph drives ended with 1–2% charge remaining. Dropping them changed the geometric mean’s error from 6.82% to 6.87%. In the <a href="https://insideevs.com/reviews/756344/cadillac-optiq-awd-70-mph-range-test/">Cadillac Optiq report</a>, I used 249 miles, where the car began limiting performance, instead of the 252.3 miles it covered by the time it reached the charger.</p>
-<p>In a range test I’d like to see both distances reported every time, with a separate row for each attempt.</p>
-</section><section id="project"><header><span>EV Range Lab &nbsp; / &nbsp; 07</span><span>Calculator</span></header><h2 id="compare-two-evs">Compare two EVs</h2>
-<p>Choose two cars and a speed. The first number is estimated range on a full charge. The second covers the 70% of the battery you use between 80% and 10%.</p>
-<div id="calc">
-<div class="switch"><label>Highway speed <select id="speed"><option value="70">70 mph</option><option value="75">75 mph</option></select></label><button id="reset">Reset comparison</button></div>
-<div class="cars"></div>
-<div id="diff" aria-live="polite"></div>
-</div>
-<script>
-const presets=[["Rivian R2 \u00b7 21\u2033", 330.0, 88.0, 22.83, 0.5386, 0.0164], ["Cadillac Vistiq", 305.0, 102.0, 41.28, 0.3382, 0.02421], ["Cadillac Lyriq RWD", 312.0, 102.0, 37.35, 0.2469, 0.02341], ["Cadillac Optiq", 302.0, 85.0, 31.21, 0.2476, 0.02188], ["Equinox FWD", 319.0, 85.0, 28.225, 0.2571, 0.0218949999999999], ["Equinox AWD", 285.0, 85.0, 31.64, 0.2312, 0.02185], ["Lexus RZ450e", 196.0, 63.4, 26.099, 0.70299, 0.0122305], ["Volvo EX60 P10", 330.0, 91.0, 32.495, 0.1114, 0.01903]], cards=document.querySelector(".cars"),speed=document.querySelector("#speed"), diff=document.querySelector("#diff");
-function load(car,num){let p=presets[num];if(!p)return; car.querySelectorAll('input').forEach((v,i)=>v.value=p[i+1]);}
-function calculate(car){
- let fields=[...car.querySelectorAll('input')], [R,E,A,B,C]=fields.map(f=>f.valueAsNumber);
- let wh=v=> (A+B*v+C*v*v*101325/(287.05*(273.15+38/1.8)*1.225))*4.44822*.44704/.90+800/v;
- let result=Math.sqrt(R*1000*E/wh(70))*wh(70)/wh(+speed.value);
- if(fields.some(x=>!x.checkValidity())||wh(70)<=0||wh(+speed.value)<=0||!Number.isFinite(result))result=NaN;
- car.querySelector('output').textContent=Number.isFinite(result)?Math.round(result)+' mi':'Check inputs';
- car.querySelector('.cost').textContent=Number.isFinite(result)?Math.round(wh(+speed.value))+' Wh/mi at reference conditions':'Enter a positive rating, energy and road load';
- car.querySelector('.window').textContent=Number.isFinite(result)?Math.round(.7*result)+' mi from 80% to 10%':'';
- return result;
-}
-function update(){
- let [a,b]=[...cards.children].map(calculate), gap=Math.round(a)-Math.round(b);
- diff.textContent=isFinite(gap)?(gap===0?'Even to the nearest mile':('Car '+(gap>0?'A':'B')+' leads by '+Math.abs(gap)+' mi'))+' at '+speed.value+' mph':'Check both cars to compare';
-}
-for(let i of [0,1]){
- let box=document.createElement('div'),name='Car '+(i?'B':'A');
- box.innerHTML='<b>'+name+'</b><select aria-label="'+name+' model">'+presets.map((p,j)=>'<option value="'+j+'">'+p[0]+'</option>').join('')+'<option value="custom">Custom vehicle</option></select><output></output><div class="window"></div><div class="cost"></div><div class="fields">'+['Rated mi','Battery kWh','A','B','C'].map((t,j)=>'<label>'+t+'<input aria-label="'+name+' '+t+'" type="number" step="any" required '+(j<2?'min="0.01"':'')+'></label>').join('')+'</div>';
- let picker=box.querySelector('select');
- picker.onchange=()=>{load(box,picker.value);update()};
- box.querySelectorAll('input').forEach(field=>field.oninput=()=>{picker.value='custom';update()});
- cards.appendChild(box);
-}
-function reset(){speed.value='70';[...cards.children].forEach((c,i)=>{c.querySelector('select').value=i;load(c,i)});update()}
-document.querySelector('#reset').onclick=reset; speed.onchange=update;reset()
+  </article>
+  <footer id="research">
+    <h2>Research downloads</h2>
+    <a href="range.pdf">Article PDF</a>
+    <a href="research.zip" download>Data and code ZIP</a>
+    <a href="https://github.com/anujtewari17/anujtewari17.github.io/tree/master/ev-range-lab">GitHub</a>
+  </footer>
+</main>
+<script id="test-data" type="application/json">[{"id":"OOS2","name":"2022 Porsche Taycan 4 Cross Turismo (19'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":252,"epa":215.0,"battery":93.4,"a":41.904,"b":0.483,"c":0.015546,"conditions":["Archive date \u00b7 2021-10-13","Temperature (\u00b0F) \u00b7 47 - 64","Tires \u00b7 Michelin Pilot Sport 4"]},{"id":"OOS3","name":"2022 Hyundai Ioniq 5 AWD (19'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":227,"epa":256.0,"battery":77.4,"a":26.003500000000003,"b":0.31425,"c":0.0217219999999999,"conditions":["Archive date \u00b7 2022-02-02","Temperature (\u00b0F) \u00b7 36 - 52","Tires \u00b7 Michelin Primacy All Season"]},{"id":"OOS4","name":"2022 Mercedes EQS 450+","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":344,"epa":350.0,"battery":107.8,"a":41.81,"b":0.4521,"c":0.0117,"conditions":["Archive date \u00b7 2022-03-04","Temperature (\u00b0F) \u00b7 47 - 69","Tires \u00b7 Bridgestone Blizzak LM005","Test notes \u00b7 Snow tires"]},{"id":"OOS6","name":"2022 Rivian R1T quad motor, large (20'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":289,"epa":274.0,"battery":135.0,"a":46.64,"b":0.84915,"c":0.01782,"conditions":["Archive date \u00b7 2022-03-20","Temperature (\u00b0F) \u00b7 46 - 59","Tires \u00b7 Pirelli Scorpion All Terrain Plus","Test notes \u00b7 Slight head/tailwind in Nebraska"]},{"id":"OOS7","name":"2022 Kia EV6 (AWD 19'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":254,"epa":274.0,"battery":77.4,"a":23.992,"b":0.2289,"c":0.020912,"conditions":["Archive date \u00b7 2022-03-29","Temperature (\u00b0F) \u00b7 63 - 77","Tires \u00b7 Kumho Crugen HP71","Test notes \u00b7 15-20 mph winds in Colorado"]},{"id":"OOS8","name":"2022 Volvo XC40 Recharge (20'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":210,"epa":223.0,"battery":75.0,"a":30.9,"b":0.4793,"c":0.02025,"conditions":["Archive date \u00b7 2022-03-30","Temperature (\u00b0F) \u00b7 59 - 66","Tires \u00b7 Pirelli Scorpion Zero"]},{"id":"OOS9","name":"2022 Tesla Model 3 Performance","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":280,"epa":315.0,"battery":82.0,"a":49.01,"b":-0.2001,"c":0.02,"conditions":["Archive date \u00b7 2022-04-28","Temperature (\u00b0F) \u00b7 50 - 72","Tires \u00b7 Pirelli P Zero Electric"]},{"id":"OOS10","name":"2022 Ford F150 Lightning Platinum","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":260,"epa":300.0,"battery":131.0,"a":40.12,"b":0.3314,"c":0.03574,"conditions":["Archive date \u00b7 2022-06-11","Temperature (\u00b0F) \u00b7 88 - 100","Tires \u00b7 General Grabber HTS","Test notes \u00b7 Slight wind in Nebraska, a few miles of construction traffic at 50 mph"]},{"id":"OOS11","name":"2022 Volvo C40 Recharge","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":222,"epa":226.0,"battery":75.0,"a":30.9,"b":0.4793,"c":0.01934,"conditions":["Archive date \u00b7 2022-06-26","Temperature (\u00b0F) \u00b7 80 - 94","Tires \u00b7 Pirelli Scorpion Zero Electric","Test notes \u00b7 I-80 closed so drove on I-25 through Wyoming"]},{"id":"OOS12","name":"2022 BMW i4 M50","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":245,"epa":227.0,"battery":81.5,"a":59.5,"b":0.167,"c":0.01844,"conditions":["Archive date \u00b7 2022-07-03","Temperature (\u00b0F) \u00b7 83 - 93","Tires \u00b7 Pirelli P Zero Electric","Test notes \u00b7 15 mph tail/headwind in Nebraska, a few miles of rain in Nebraska"]},{"id":"OOS13","name":"2023 Genesis GV60 Performance","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":235,"epa":235.0,"battery":77.4,"a":37.211,"b":0.05101,"c":0.025823,"conditions":["Archive date \u00b7 2022-08-20","Temperature (\u00b0F) \u00b7 70 - 85","Tires \u00b7 Michelin Pilot Sport EV"]},{"id":"OOS14","name":"2022 Chevrolet Bolt EUV","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":234,"epa":247.0,"battery":66.0,"a":31.12,"b":0.0175,"c":0.02251,"conditions":["Archive date \u00b7 2022-08-23","Temperature (\u00b0F) \u00b7 82 - 86","Tires \u00b7 Michelin Energy Saver A/S","Test notes \u00b7 Slightly windy in Nebraska"]},{"id":"OOS16","name":"2022 Tesla Model X LR (20'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":331,"epa":348.0,"battery":100.0,"a":33.56,"b":0.4237,"c":0.0168,"conditions":["Archive date \u00b7 2022-09-09","Temperature (\u00b0F) \u00b7 76 - 100","Tires \u00b7 Continental Cross Contact LX Sport"]},{"id":"OOS17","name":"2022 Lucid Air Grand Touring (19'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":436,"epa":516.0,"battery":112.0,"a":35.879000000000005,"b":0.14125,"c":0.012305,"conditions":["Archive date \u00b7 2022-10-05","Temperature (\u00b0F) \u00b7 58 - 65","Tires \u00b7 Pirelli P Zero Electric A/S","Test notes \u00b7 Slight 5 mph wind"]},{"id":"OOS18","name":"2023 Mercedes EQE 350 4MATIC (20'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":292,"epa":305.0,"battery":90.6,"a":55.97,"b":0.4521,"c":0.0117,"conditions":["Archive date \u00b7 2022-10-07","Temperature (\u00b0F) \u00b7 64 - 74","Tires \u00b7 Bridgestone Turanza T005"]},{"id":"OOS19","name":"2022 Tesla Model S Plaid (19'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":365,"epa":396.0,"battery":100.0,"a":29.64,"b":0.6164,"c":0.01,"conditions":["Archive date \u00b7 2022-10-11","Temperature (\u00b0F) \u00b7 52 - 81","Tires \u00b7 Pirelli P Zero Electric","Test notes \u00b7 Slight wind 5-10 mph"]},{"id":"OOS21","name":"2023 Mercedes EQB 350 4MATIC (19'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":211,"epa":227.0,"battery":70.5,"a":39.79,"b":0.2279,"c":0.01886,"conditions":["Archive date \u00b7 2022-10-22","Temperature (\u00b0F) \u00b7 59 - 77","Tires \u00b7 Continental ProContact GX SSR","Test notes \u00b7 Crosswind in Colorado at end"]},{"id":"OOS22","name":"2023 Rivian R1S quad motor, large (20'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":287,"epa":276.0,"battery":135.0,"a":63.825,"b":0.40585,"c":0.02763,"conditions":["Archive date \u00b7 2022-11-01","Temperature (\u00b0F) \u00b7 54 - 68","Tires \u00b7 Pirelli Scorpion All Terrain Electric","Test notes \u00b7 Avoided winds in Nebraska, 1 mile on dirt road"]},{"id":"OOS26","name":"2023 Tesla Model X Plaid (20'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":286,"epa":326.0,"battery":95.0,"a":30.62,"b":0.7106,"c":0.0136,"conditions":["Archive date \u00b7 2023-02-16","Temperature (\u00b0F) \u00b7 37 - 50","Tires \u00b7 Continental CrossContact LX Sport","Test notes \u00b7 10 mph crosswind in Nebraska"]},{"id":"OOS27","name":"2023 Kia EV6 GT","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":214,"epa":206.0,"battery":77.4,"a":50.663,"b":0.11592,"c":0.024634,"conditions":["Archive date \u00b7 2023-03-16","Temperature (\u00b0F) \u00b7 44 - 52","Tires \u00b7 Goodyear Eagle F1"]},{"id":"OOS29","name":"2023 Nissan Ariya Platinum+ e-4orce","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":240,"epa":257.0,"battery":87.0,"a":31.56,"b":0.0097,"c":0.02575,"conditions":["Archive date \u00b7 2023-04-05","Temperature (\u00b0F) \u00b7 53 - 66","Tires \u00b7 Bridgestone Alenza","Test notes \u00b7 Cross winds in Colorado, tail/headwinds in Nebraska"]},{"id":"OOS31","name":"2023 Toyota bZ4X","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":212,"epa":222.0,"battery":72.8,"a":27.554,"b":0.43369,"c":0.015312,"conditions":["Archive date \u00b7 2023-05-30","Temperature (\u00b0F) \u00b7 60 - 77","Tires \u00b7 Bridgestone Alenza","Test notes \u00b7 Start/end in Loveland"]},{"id":"OOS32","name":"2023 Volkswagen ID.4 RWD (20'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":192,"epa":208.0,"battery":62.0,"a":24.56,"b":0.35318,"c":0.015587,"conditions":["Archive date \u00b7 2023-06-05","Temperature (\u00b0F) \u00b7 57 - 72","Tires \u00b7 Pirelli Scorpion Electric"]},{"id":"OOS33","name":"2023 Tesla Model 3 RWD (18'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":264,"epa":272.0,"battery":60.0,"a":37.17,"b":0.047,"c":0.0144,"conditions":["Archive date \u00b7 2023-07-04","Temperature (\u00b0F) \u00b7 87 - 95","Tires \u00b7 Michelin MXM4"]},{"id":"OOS34","name":"2023 Mercedes EQS SUV 450+ (21'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":375,"epa":305.0,"battery":107.8,"a":48.78,"b":0.4521,"c":0.01804,"conditions":["Archive date \u00b7 2023-07-24","Temperature (\u00b0F) \u00b7 85 - 100","Tires \u00b7 Pirelli Scorpion Zero"]},{"id":"OOS35","name":"2024 Mercedes AMG EQE SUV","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":272,"epa":235.0,"battery":90.6,"a":47.43,"b":0.5064,"c":0.02165,"conditions":["Archive date \u00b7 2023-08-01","Temperature (\u00b0F) \u00b7 70 - 100","Tires \u00b7 Michelin Pilot Sport Electric","Test notes \u00b7 A few miles of construction at 65 mph"]},{"id":"OOS36","name":"2023 Volkswagen ID.4 AWD Pro S (20'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":248,"epa":255.0,"battery":82.0,"a":28.65,"b":0.41928,"c":0.015505,"conditions":["Archive date \u00b7 2023-09-02","Temperature (\u00b0F) \u00b7 79 - 90","Tires \u00b7 Pirelli Scorpion Zero Electric","Test notes \u00b7 5-10 mph tail/headwind in Nebraska"]},{"id":"OOS38","name":"2024 Audi Q8 e-tron (21'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":290,"epa":285.0,"battery":106.0,"a":41.727,"b":0.0055,"c":0.020851,"conditions":["Archive date \u00b7 2023-09-26","Temperature (\u00b0F) \u00b7 73 - 79","Tires \u00b7 Continental CrossContact"]},{"id":"OOS39","name":"2024 Mercedes EQE SUV 500 4MATIC (20'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":304,"epa":269.0,"battery":90.6,"a":50.58,"b":0.4521,"c":0.01728,"conditions":["Archive date \u00b7 2023-09-28","Temperature (\u00b0F) \u00b7 73 - 81","Tires \u00b7 Cooper Discover Crossrange"]},{"id":"OOS40","name":"2024 Hyundai Ioniq 6 (20'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":281,"epa":270.0,"battery":77.4,"a":33.548500000000004,"b":0.160795,"c":0.0191679999999999,"conditions":["Archive date \u00b7 2023-09-28","Temperature (\u00b0F) \u00b7 78 - 85","Tires \u00b7 Pirelli P Zero All Season Electric"]},{"id":"OOS41","name":"2023 Tesla Model Y AWD 4680 (19'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":229,"epa":279.0,"battery":67.6,"a":34.26,"b":0.3191,"c":0.0142,"conditions":["Archive date \u00b7 2023-10-07","Temperature (\u00b0F) \u00b7 73 - 77","Tires \u00b7 Continental ProContact RX","Test notes \u00b7 Test by Branden Flasch in North Carolina, 10 mph tail/headwind"]},{"id":"OOS42","name":"2024 Rivian R1T dual motor, max (21'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":335,"epa":410.0,"battery":141.0,"a":45.4,"b":0.4034,"c":0.02074,"conditions":["Archive date \u00b7 2023-12-27","Temperature (\u00b0F) \u00b7 48 - 59","Tires \u00b7 Pirelli Scorpion Verde A/S","Test notes \u00b7 10 mph crosswind in Nebraska"]},{"id":"OOS43","name":"2024 Kia EV9 GT-Line (21'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":266,"epa":270.0,"battery":99.8,"a":34.837,"b":0.29656,"c":0.024462,"conditions":["Archive date \u00b7 2023-12-30","Temperature (\u00b0F) \u00b7 34 - 51","Tires \u00b7 Hankook ego ion"]},{"id":"OOS44","name":"2024 Kia EV9 Light LR (19'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":277,"epa":304.0,"battery":99.8,"a":35.498,"b":0.28997,"c":0.0228,"conditions":["Archive date \u00b7 2024-01-28","Temperature (\u00b0F) \u00b7 41 - 53","Tires \u00b7 Kumho Crugen EV HP71"]},{"id":"OOS45","name":"2024 Chevrolet Silverado EV 4WT (18'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":434,"epa":450.0,"battery":215.0,"a":58.48,"b":0.1855,"c":0.03304,"conditions":["Archive date \u00b7 2024-03-20","Temperature (\u00b0F) \u00b7 48 - 68","Tires \u00b7 Bridgestone Alenza"]},{"id":"OOS48","name":"2024 Rivian R1T dual motor, large (21'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":345,"epa":352.0,"battery":135.0,"a":52.25,"b":0.23335,"c":0.026175,"conditions":["Archive date \u00b7 2024-03-20","Temperature (\u00b0F) \u00b7 48 - 68","Tires \u00b7 Pirelli Scorpion Verde A/S","Test notes \u00b7 Previous test:  48 - 59 F, 308 miles, 2.4 mi/kWh"]},{"id":"OOS49","name":"2024 Chevrolet Silverado EV 3WT (18'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":329,"epa":393.0,"battery":193.0,"a":58.48,"b":0.1855,"c":0.03304,"conditions":["Archive date \u00b7 2024-03-30","Temperature (\u00b0F) \u00b7 55 - 73","Tires \u00b7 Bridgestone Alenza","Test notes \u00b7 15 mph headwind"]},{"id":"OOS50","name":"2024 BMW i5 (21'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":280,"epa":270.0,"battery":81.2,"a":42.4,"b":0.192,"c":0.017665,"conditions":["Archive date \u00b7 2024-04-05","Temperature (\u00b0F) \u00b7 53 - 73","Tires \u00b7 Continental Eco Contact 6Q"]},{"id":"OOS51","name":"2024 Fiat 500e","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":123,"epa":149.0,"battery":42.0,"a":24.37,"b":0.48245,"c":0.01687,"conditions":["Archive date \u00b7 2024-04-22","Temperature (\u00b0F) \u00b7 63 - 77","Tires \u00b7 Pirelli Cinturato P7 Electric","Test notes \u00b7 15-20 mph crosswind"]},{"id":"OOS52","name":"2024 Tesla Model Y RWD (19'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":250,"epa":259.0,"battery":62.0,"a":36.35,"b":0.0507,"c":0.0178,"conditions":["Archive date \u00b7 2024-04-28","Temperature (\u00b0F) \u00b7 64 - 78","Tires \u00b7 Continental ProContact RX","Test notes \u00b7 Test by Branden Flasch in South Carolina"]},{"id":"OOS55","name":"2024 Rivian R1S dual motor, max (21'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":346,"epa":400.0,"battery":141.0,"a":47.5,"b":0.2963,"c":0.023,"conditions":["Archive date \u00b7 2024-06-21","Temperature (\u00b0F) \u00b7 72 - 86","Tires \u00b7 Pirelli Scorpion Verde A/S","Test notes \u00b7 Slight 5 mph wind"]},{"id":"OOS56","name":"2025 Rivian R1S dual motor, standard (22'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":241,"epa":270.0,"battery":92.5,"a":38.69,"b":0.4763,"c":0.02168,"conditions":["Archive date \u00b7 2024-07-21","Temperature (\u00b0F) \u00b7 60-71","Tires \u00b7 Pirelli Scorpion Verde A/S"]},{"id":"OOS57","name":"2025 Lucid Air Grand Touring (19'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":511,"epa":512.0,"battery":118.0,"a":37.2,"b":0.0175,"c":0.01626,"conditions":["Archive date \u00b7 2024-08-31","Temperature (\u00b0F) \u00b7 60 - 90","Tires \u00b7 Pirelli P Zero Electric A/S","Test notes \u00b7 Drove at slow speeds another 12 miles (523 total)"]},{"id":"OOS59","name":"2024 BMW i7 eDrive50 (20'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":343,"epa":301.0,"battery":105.7,"a":41.7,"b":0.1325,"c":0.01795,"conditions":["Archive date \u00b7 2024-10-07","Temperature (\u00b0F) \u00b7 50-80"]},{"id":"OOS60","name":"2024 Mercedes EQS 450+ (20'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":412,"epa":352.0,"battery":107.8,"a":38.89,"b":0.4521,"c":0.01251,"conditions":["Archive date \u00b7 2024-10-07","Temperature (\u00b0F) \u00b7 50-80"]},{"id":"OOS61","name":"2024 Tesla Model 3 AWD (18'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":370,"epa":341.0,"battery":78.6,"a":30.98,"b":0.1596,"c":0.0141,"conditions":["Archive date \u00b7 2024-10-07","Temperature (\u00b0F) \u00b7 73-87","Tires \u00b7 Hankook Ventus S1 A/S","Test notes \u00b7 Slight wind 5-10 mph"]},{"id":"OOS62","name":"2024 Tesla Model 3 Performance","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":288,"epa":303.0,"battery":77.8,"a":39.03,"b":0.3014,"c":0.0143,"conditions":["Archive date \u00b7 2024-10-08","Temperature (\u00b0F) \u00b7 73-87","Tires \u00b7 Pirelli P Zero"]},{"id":"OOS63","name":"2024 Tesla Model 3 AWD LG (19'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":308,"epa":305.0,"battery":78.6,"a":30.98,"b":0.1596,"c":0.0141,"conditions":["Archive date \u00b7 2024-10-08","Temperature (\u00b0F) \u00b7 73-87","Tires \u00b7 Continental Pro Contact RX"]},{"id":"OOS64","name":"2024 Hyundai IONIQ 6 SE (18'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":332,"epa":361.0,"battery":77.4,"a":25.3655,"b":0.153055,"c":0.016023,"conditions":["Archive date \u00b7 2024-10-08","Temperature (\u00b0F) \u00b7 50-80","Tires \u00b7 Hankook Ventus AS2"]},{"id":"OOS65","name":"2024 Tesla Model 3 RWD LFP (18'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":277,"epa":272.0,"battery":60.0,"a":27.02,"b":0.2873,"c":0.0122,"conditions":["Archive date \u00b7 2024-10-08","Temperature (\u00b0F) \u00b7 73-87","Tires \u00b7 Michelin Primacy AS"]},{"id":"OOS66","name":"2024 Tesla Model 3 RWD LR (18'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":386,"epa":363.0,"battery":78.6,"a":27.02,"b":0.2873,"c":0.0122,"conditions":["Archive date \u00b7 2024-10-08","Temperature (\u00b0F) \u00b7 70 - 85","Tires \u00b7 Michelin Primacy A/S"]},{"id":"OOS67","name":"2025 Porsche Taycan (19'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":367,"epa":318.0,"battery":95.0,"a":34.98,"b":0.2706,"c":0.01505,"conditions":["Archive date \u00b7 2024-10-27","Temperature (\u00b0F) \u00b7 47 - 55"]},{"id":"OOS68","name":"2025 Porsche Macan Turbo EV (22'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":292,"epa":288.0,"battery":100.0,"a":41.769,"b":0.20441,"c":0.021514,"conditions":["Archive date \u00b7 2024-11-03","Temperature (\u00b0F) \u00b7 49 - 66","Tires \u00b7 Michelin Pilot Sport All Season"]},{"id":"OOS69","name":"2024 Chevrolet Blazer EV AWD (21'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":248,"epa":283.0,"battery":85.0,"a":38.48,"b":0.1719,"c":0.0244,"conditions":["Archive date \u00b7 2024-11-08","Temperature (\u00b0F) \u00b7 34 - 55","Tires \u00b7 Bridgestone Alenza Enlighten","Test notes \u00b7 AWD, 21\" wheels"]},{"id":"OOS70","name":"2024 Chevrolet Silverado EV RST (24'')","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":378,"epa":440.0,"battery":215.0,"a":58.48,"b":0.1855,"c":0.03304,"conditions":["Archive date \u00b7 2024-11-10","Temperature (\u00b0F) \u00b7 40 - 56","Tires \u00b7 Michelin Primacy LTX","Test notes \u00b7 Extreme wind 40+ mph"]},{"id":"OOS71","name":"2025 Hyundai Ioniq 5 N (21\")","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":218,"epa":221.0,"battery":84.0,"a":44.306,"b":0.25372,"c":0.02423,"conditions":["Archive date \u00b7 2024-12-09","Temperature (\u00b0F) \u00b7 59 - 67"]},{"id":"OOS72","name":"2025 Volkswagen ID.Buzz (20\")","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":214,"epa":231.0,"battery":86.0,"a":47.26,"b":0.1723,"c":0.02505,"conditions":["Archive date \u00b7 2024-12-23","Temperature (\u00b0F) \u00b7 47 - 58"]},{"id":"OOS73","name":"2024 Hummer EV 3X (18\")","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":323,"epa":359.0,"battery":217.0,"a":58.21,"b":0.0563,"c":0.05244,"conditions":["Archive date \u00b7 2024-12-23","Temperature (\u00b0F) \u00b7 47 - 58","Test notes \u00b7 Extreme off-road package"]},{"id":"OOS75","name":"2025 Rivian R1T tri motor, max (20\")","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":298,"epa":329.0,"battery":141.0,"a":57.27,"b":0.5062,"c":0.02077,"conditions":["Archive date \u00b7 2025-01-16","Temperature (\u00b0F) \u00b7 46 - 57","Tires \u00b7 Pirelli Scorpion All Terrain Plus","Test notes \u00b7 5-15 mph wind"]},{"id":"OOS76","name":"2025 Hyundai Ioniq 5 AWD (19\")","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":231,"epa":290.0,"battery":84.0,"a":29.592,"b":0.17387,"c":0.021653,"conditions":["Archive date \u00b7 2025-01-24","Temperature (\u00b0F) \u00b7 34 - 43","Tires \u00b7 Kumho Crugen HP71"]},{"id":"OOS80","name":"2025 Tesla Model Y LR AWD (19\")","speed":70,"publisher":"OOS","url":"https://outofspecstudios.com/70-mph-range","miles":296,"epa":335.0,"battery":82.0,"a":37.77,"b":-0.1538,"c":0.02044,"conditions":["Archive date \u00b7 2025-03-17","Temperature (\u00b0F) \u00b7 65 - 70","Test notes \u00b7 Extreme wind 30+ mph"]},{"id":"IE0","name":"2022 Lucid Air Dream Edition Range","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/443791/ev-range-test-results/","miles":500.1,"epa":520.0,"battery":118.0,"a":35.861000000000004,"b":0.14245,"c":0.0123,"conditions":[]},{"id":"IE1","name":"2022 Mercedes EQS 450+","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/443791/ev-range-test-results/","miles":395.0,"epa":350.0,"battery":107.8,"a":41.81,"b":0.4521,"c":0.0117,"conditions":[]},{"id":"IE2","name":"2022 BMW iX xDrive50 20in","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/593029/bmw-ix-70mph-range-test/","miles":345.0,"epa":324.0,"battery":105.2,"a":43.7,"b":0.175,"c":0.01995,"conditions":[]},{"id":"IE3","name":"2023 Cadillac Lyriq RWD","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/675643/cadillac-lyriq-range-test-review/","miles":330.0,"epa":312.0,"battery":102.0,"a":37.35,"b":0.2469,"c":0.02341,"conditions":["Temperature (\u00b0F) \u00b7 upper 60s to about 80 approx","Wind \u00b7 very little"]},{"id":"IE4","name":"2021 Porsche Taycan RWD Performance Plus","speed":70,"publisher":"IE","url":"https://insideevs.com/news/548397/porsche-taycan-rwd-range-test/","miles":297.0,"epa":225.0,"battery":93.4,"a":38.51,"b":0.43415,"c":0.01304,"conditions":["Temperature (\u00b0F) \u00b7 60 to 70"]},{"id":"IE5","name":"2023 Ford Mustang Mach-E Premium AWD extended","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/663649/ford-mustang-mache-range-test/","miles":285.0,"epa":290.0,"battery":91.0,"a":32.99,"b":0.29015,"c":0.020545,"conditions":["Temperature (\u00b0F) \u00b7 mostly mid 60s approx"]},{"id":"IE6","name":"2022 Ford F-150 Lightning Lariat extended","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/443791/ev-range-test-results/","miles":270.0,"epa":320.0,"battery":131.0,"a":36.21,"b":0.3396,"c":0.03459,"conditions":[]},{"id":"IE7","name":"2022 Kia EV6 GT-Line AWD 20in","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/443791/ev-range-test-results/","miles":245.0,"epa":274.0,"battery":77.4,"a":33.661,"b":0.14685,"c":0.022228,"conditions":[]},{"id":"IE8","name":"2022 BMW i4 M50 20in","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/590360/bmw-i4-m50-range-test/","miles":239.0,"epa":227.0,"battery":81.5,"a":59.5,"b":0.167,"c":0.01844,"conditions":[]},{"id":"IE9","name":"2020 Hyundai Kona Electric","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/430304/2020-hyundai-kona-highway-range-test-70mph/","miles":245.0,"epa":258.0,"battery":64.0,"a":24.859,"b":-0.20036,"c":0.023656,"conditions":["Temperature (\u00b0F) \u00b7 70 to 79","Ended with some charge remaining"]},{"id":"IE10","name":"2021 Volkswagen ID.4 First Edition","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/494147/volkswagen-id4-70mph-range-test/","miles":230.0,"epa":250.0,"battery":77.0,"a":28.935,"b":0.3751,"c":0.0155164999999999,"conditions":["Temperature (\u00b0F) \u00b7 40 to 48","Ended with some charge remaining"]},{"id":"IE11","name":"2021 Ford Mustang Mach-E standard AWD","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/520484/mustang-mach-e-range-test/","miles":216.0,"epa":211.0,"battery":68.0,"a":32.69,"b":0.2393,"c":0.02023,"conditions":[]},{"id":"IE12","name":"2021 Polestar 2","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/508700/polestar-2-highway-range-test/","miles":226.0,"epa":233.0,"battery":75.0,"a":34.52,"b":0.2109,"c":0.01648,"conditions":["Wind \u00b7 mild"]},{"id":"IE13","name":"2022 Jaguar I-Pace EV400","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/443791/ev-range-test-results/","miles":195.0,"epa":234.0,"battery":84.7,"a":48.599,"b":0.64016,"c":0.01862,"conditions":["Temperature (\u00b0F) \u00b7 30s and 40s approx"]},{"id":"IE14","name":"2020 Nissan Leaf SL Plus","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/420126/nissan-leaf-plus-highway-range-test-video/","miles":185.4,"epa":215.0,"battery":62.0,"a":30.36,"b":0.3201,"c":0.01956,"conditions":["Temperature (\u00b0F) \u00b7 70 to 75","Wind \u00b7 8 to 10 mph crosswind","Ended with some charge remaining"]},{"id":"IE15","name":"2022 Ford F-150 Lightning Pro standard","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/602519/ford-f150-lightning-pro-range-test/","miles":213.8,"epa":230.0,"battery":98.0,"a":38.74,"b":0.335,"c":0.03526,"conditions":[]},{"id":"IE16","name":"2019 Audi e-tron","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/443791/ev-range-test-results/","miles":188.0,"epa":204.0,"battery":83.6,"a":35.745,"b":0.38704,"c":0.018042,"conditions":[]},{"id":"IE17","name":"2020 Hyundai Ioniq Electric","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/431136/2020-hyundai-ioniq-highway-range-test/","miles":167.2,"epa":170.0,"battery":38.3,"a":21.606,"b":0.13422,"c":0.017512,"conditions":["Temperature (\u00b0F) \u00b7 71 to 79","Wind \u00b7 4 to 6 mph crosswind","Ended with some charge remaining"]},{"id":"IE18","name":"2020 MINI Cooper SE","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/415276/mini-cooper-se-highway-range-test-70mph/","miles":108.2,"epa":110.0,"battery":28.9,"a":27.8,"b":0.382,"c":0.01474,"conditions":["Wind \u00b7 7 mph out and back"]},{"id":"IE19","name":"2021 Ford Mustang Mach-E AWD extended","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/502506/mustang-mach-e-70mph-range-test/","miles":282.5,"epa":270.0,"battery":88.0,"a":40.540000000000006,"b":0.33065,"c":0.02019,"conditions":["Temperature (\u00b0F) \u00b7 low 70s approx"]},{"id":"IE20","name":"2024 Lucid Air Grand Touring","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/730309/lucid-air-gt-range-test/","miles":463.0,"epa":516.0,"battery":118.0,"a":37.2,"b":0.0175,"c":0.01626,"conditions":[]},{"id":"IE21","name":"2024 Chevrolet Equinox EV FWD","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/732566/chevrolet-equinox-ev-range-test/","miles":303.0,"epa":319.0,"battery":85.0,"a":28.225,"b":0.2571,"c":0.0218949999999999,"conditions":["Temperature (\u00b0F) \u00b7 mid 80s approx","Wind \u00b7 little"]},{"id":"IE22","name":"2025 Hyundai Ioniq 5 N","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/744265/hyundai-ioniq5n-70mph-range-test/","miles":230.0,"epa":221.0,"battery":84.0,"a":44.306,"b":0.25372,"c":0.02423,"conditions":["Temperature (\u00b0F) \u00b7 above 80"]},{"id":"IE23","name":"2025 Cadillac Optiq AWD","speed":70,"publisher":"IE","url":"https://insideevs.com/reviews/756344/cadillac-optiq-awd-70-mph-range-test/","miles":249.0,"epa":302.0,"battery":85.0,"a":31.21,"b":0.2476,"c":0.02188,"conditions":["Temperature (\u00b0F) \u00b7 around 40 approx"]},{"id":"IE24","name":"2025 Nissan Ariya Platinum+ e-4ORCE","speed":70,"publisher":"IE","url":"https://insideevs.com/news/758939/nissan-ariya-70-mph-highway-range-test/","miles":249.6,"epa":257.0,"battery":87.0,"a":31.56,"b":0.0097,"c":0.02575,"conditions":["Temperature (\u00b0F) \u00b7 50 to 60"]},{"id":"CD0","name":"2024 Acura ZDX Type S","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/acura/zdx-2024","miles":260.0,"epa":278.0,"battery":102.0,"a":48.74,"b":0.2582,"c":0.02418,"conditions":[]},{"id":"CD1","name":"2022 Audi e-tron GT quattro","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/audi/e-tron-gt-2022","miles":240.0,"epa":238.0,"battery":83.7,"a":40.353,"b":0.41236,"c":0.014608,"conditions":[]},{"id":"CD2","name":"2025 Audi RS e-tron GT Performance","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/audi/e-tron-gt-2025","miles":280.0,"epa":278.0,"battery":97.0,"a":43.845,"b":0.3686,"c":0.016595,"conditions":[]},{"id":"CD3","name":"2022 Audi Q4 e-tron","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/audi/q4-e-tron-2023","miles":190.0,"epa":241.0,"battery":77.0,"a":32.642,"b":0.32916,"c":0.017693,"conditions":[]},{"id":"CD4","name":"2024 Audi Q4 Sportback 55 e-tron Quattro","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/audi/q4-e-tron-2024","miles":220.0,"epa":258.0,"battery":77.0,"a":30.59,"b":0.4813,"c":0.0157,"conditions":[]},{"id":"CD5","name":"2025 Audi Q6 e-tron Quattro","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/audi/q6-e-tron-2025","miles":250.0,"epa":295.0,"battery":94.0,"a":35.8,"b":0.2439,"c":0.01998,"conditions":[]},{"id":"CD6","name":"2022 BMW i4 eDrive40","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/bmw/i4-2022","miles":280.0,"epa":282.0,"battery":84.7,"a":40.2,"b":0.0515,"c":0.0172049999999999,"conditions":[]},{"id":"CD7","name":"2024 BMW i5 M60 xDrive","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/bmw/i5-2024","miles":230.0,"epa":240.0,"battery":81.2,"a":44.9,"b":0.171,"c":0.01818,"conditions":[]},{"id":"CD8","name":"2023 BMW i7 xDrive60","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/bmw/i7-2023","miles":260.0,"epa":308.0,"battery":101.7,"a":40.4,"b":0.199,"c":0.01813,"conditions":[]},{"id":"CD9","name":"2022 BMW iX xDrive50","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/bmw/ix-2022","miles":290.0,"epa":315.0,"battery":105.2,"a":44.0,"b":0.175,"c":0.02131,"conditions":[]},{"id":"CD10","name":"2023 BMW iX M60","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/bmw/ix-2023","miles":290.0,"epa":274.0,"battery":106.3,"a":48.35,"b":0.1589999999999999,"c":0.0214299999999999,"conditions":[]},{"id":"CD11","name":"2026 BMW iX xDrive45","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/bmw/ix-2026","miles":290.0,"epa":279.0,"battery":100.0,"a":44.7,"b":0.124,"c":0.02115,"conditions":[]},{"id":"CD15","name":"2023 Cadillac Lyriq Luxury AWD","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/cadillac/lyriq-2023","miles":220.0,"epa":307.0,"battery":102.0,"a":40.58,"b":0.1203,"c":0.02506,"conditions":[]},{"id":"CD16","name":"2026 Cadillac Lyriq-V Premium","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/cadillac/lyriq-2026","miles":260.0,"epa":285.0,"battery":102.0,"a":49.36,"b":0.2272,"c":0.02603,"conditions":[]},{"id":"CD17","name":"2025 Cadillac Optiq Luxury 2","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/cadillac/optiq-2025","miles":240.0,"epa":302.0,"battery":85.0,"a":31.21,"b":0.2476,"c":0.02188,"conditions":[]},{"id":"CD18","name":"2026 Cadillac Vistiq Sport","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/cadillac/vistiq-2026","miles":250.0,"epa":305.0,"battery":102.0,"a":41.28,"b":0.3382,"c":0.02421,"conditions":[]},{"id":"CD19","name":"2024 Chevrolet Blazer EV RS AWD","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/chevrolet/blazer-ev-2024","miles":200.0,"epa":279.0,"battery":85.0,"a":38.48,"b":0.1719,"c":0.0244,"conditions":[]},{"id":"CD22","name":"2022 Chevrolet Bolt EUV","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/chevrolet/bolt-euv-2022","miles":190.0,"epa":247.0,"battery":65.0,"a":31.12,"b":0.0175,"c":0.02251,"conditions":[]},{"id":"CD23","name":"2024 Chevrolet Equinox EV 3RS","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/chevrolet/equinox-ev-2024","miles":260.0,"epa":319.0,"battery":85.0,"a":28.225,"b":0.2571,"c":0.0218949999999999,"conditions":[]},{"id":"CD24","name":"2024 Chevrolet Equinox EV 2LT AWD","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/chevrolet/equinox-ev-2024","miles":260.0,"epa":285.0,"battery":85.0,"a":31.64,"b":0.2312,"c":0.02185,"conditions":[]},{"id":"CD25","name":"2024 Fiat 500e Inspired By Music","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/fiat/500e-2024","miles":120.0,"epa":141.0,"battery":37.0,"a":24.37,"b":0.48245,"c":0.01687,"conditions":[]},{"id":"CD26","name":"2022 Ford F-150 Lightning Platinum","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/ford/f-150-lightning-2022","miles":230.0,"epa":300.0,"battery":131.0,"a":40.12,"b":0.3314,"c":0.03574,"conditions":[]},{"id":"CD28","name":"2023 Genesis Electrified GV70","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/genesis/electrified-gv70-2023","miles":190.0,"epa":236.0,"battery":77.4,"a":42.437,"b":-0.26002,"c":0.029125,"conditions":[]},{"id":"CD29","name":"2023 Genesis GV60 Performance AWD","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/genesis/gv60-2023","miles":200.0,"epa":235.0,"battery":77.4,"a":37.211,"b":0.05101,"c":0.025823,"conditions":[]},{"id":"CD31","name":"2027 Genesis GV60 Magma","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/genesis/gv60-2027","miles":200.0,"epa":222.0,"battery":84.0,"a":47.035,"b":0.22311,"c":0.024006,"conditions":[]},{"id":"CD34","name":"2024 Honda Prologue Elite AWD","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/honda/prologue-2024","miles":240.0,"epa":273.0,"battery":85.0,"a":35.82,"b":0.1625,"c":0.0247249999999999,"conditions":[]},{"id":"CD35","name":"2025 Hyundai Ioniq 5 XRT","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/hyundai/ioniq-5-2025","miles":200.0,"epa":259.0,"battery":84.0,"a":30.437,"b":0.28621,"c":0.021653,"conditions":[]},{"id":"CD36","name":"2025 Hyundai Ioniq 5 N","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/hyundai/ioniq-5-n-2025","miles":190.0,"epa":221.0,"battery":84.0,"a":44.306,"b":0.25372,"c":0.02423,"conditions":[]},{"id":"CD37","name":"2023 Hyundai Ioniq 6 SE Long Range","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/hyundai/ioniq-6-2023","miles":260.0,"epa":361.0,"battery":77.4,"a":23.958,"b":0.15007,"c":0.015929,"conditions":[]},{"id":"CD38","name":"2024 Hyundai Kona Electric Limited","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/hyundai/kona-electric-2024","miles":230.0,"epa":261.0,"battery":64.8,"a":22.805,"b":0.18097,"c":0.019957,"conditions":[]},{"id":"CD39","name":"2023 Kia EV6 GT","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/kia/ev6-2023","miles":190.0,"epa":206.0,"battery":77.4,"a":50.663,"b":0.11592,"c":0.024634,"conditions":[]},{"id":"CD40","name":"2024 Kia EV9","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/kia/ev9-2024","miles":240.0,"epa":270.0,"battery":99.8,"a":34.837,"b":0.29656,"c":0.024462,"conditions":[]},{"id":"CD41","name":"2023 Kia Niro EV","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/kia/niro-ev-2023","miles":210.0,"epa":253.0,"battery":64.8,"a":24.889,"b":0.1738,"c":0.020328,"conditions":[]},{"id":"CD42","name":"2023 Lexus RZ450e Premium","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/lexus/rz-2023","miles":120.0,"epa":196.0,"battery":63.4,"a":26.099,"b":0.70299,"c":0.0122305,"conditions":[]},{"id":"CD43","name":"2022 Lucid Air Grand Touring","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/lucid-motors/air-2022","miles":410.0,"epa":516.0,"battery":112.0,"a":35.879000000000005,"b":0.14125,"c":0.012305,"conditions":[]},{"id":"CD44","name":"2023 Lucid Air Touring","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/lucid-motors/air-2023","miles":280.0,"epa":384.0,"battery":92.0,"a":37.58,"b":0.126,"c":0.0127,"conditions":[]},{"id":"CD45","name":"2024 Lucid Air Pure RWD","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/lucid-motors/air-2024","miles":300.0,"epa":394.0,"battery":88.0,"a":30.19,"b":0.1119,"c":0.01396,"conditions":[]},{"id":"CD46","name":"2026 Lucid Gravity Touring","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/lucid-motors/gravity-2026","miles":260.0,"epa":337.0,"battery":89.0,"a":38.11,"b":0.0274,"c":0.021135,"conditions":[]},{"id":"CD47","name":"2026 Lucid Gravity Grand Touring","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/lucid-motors/gravity-2027","miles":310.0,"epa":407.0,"battery":123.0,"a":39.515,"b":0.02835,"c":0.0212499999999999,"conditions":[]},{"id":"CD49","name":"2023 Mercedes-Benz EQE350 4Matic SUV","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/mercedes-benz/eqe-suv-2023","miles":260.0,"epa":253.0,"battery":90.6,"a":50.58,"b":0.4521,"c":0.01711,"conditions":[]},{"id":"CD50","name":"2023 Mercedes-Benz EQE500 4Matic SUV","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/mercedes-benz/eqe-suv-2023","miles":250.0,"epa":269.0,"battery":90.6,"a":44.51,"b":0.4521,"c":0.01728,"conditions":[]},{"id":"CD51","name":"2022 Mercedes-Benz EQS580 4Matic","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/mercedes-benz/eqs-2022","miles":350.0,"epa":340.0,"battery":107.8,"a":48.56,"b":0.4521,"c":0.0117,"conditions":[]},{"id":"CD52","name":"2022 Mercedes-Benz EQS450+","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/mercedes-benz/eqs-2022","miles":400.0,"epa":350.0,"battery":107.8,"a":41.81,"b":0.4521,"c":0.0117,"conditions":[]},{"id":"CD53","name":"2025 Mercedes-Benz EQS450 4Matic Sedan","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/mercedes-benz/eqs-2025","miles":400.0,"epa":367.0,"battery":118.0,"a":43.84,"b":0.4521,"c":0.01193,"conditions":[]},{"id":"CD54","name":"2023 Mercedes-Benz EQS450 4Matic SUV","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/mercedes-benz/eqs-suv-2023","miles":290.0,"epa":285.0,"battery":108.4,"a":56.65,"b":0.4521,"c":0.01862,"conditions":[]},{"id":"CD55","name":"2023 Mercedes-Benz EQS580 4Matic SUV","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/mercedes-benz/eqs-suv-2023","miles":290.0,"epa":285.0,"battery":108.4,"a":56.65,"b":0.4521,"c":0.01839,"conditions":[]},{"id":"CD56","name":"2025 Mini Countryman SE ALL4","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/mini/countryman-electric-2025","miles":180.0,"epa":204.0,"battery":65.0,"a":37.8,"b":0.175,"c":0.02042,"conditions":[]},{"id":"CD58","name":"2023 Nissan Ariya e-4ORCE Platinum+","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/nissan/ariya-2023","miles":210.0,"epa":267.0,"battery":87.0,"a":31.56,"b":0.0097,"c":0.02575,"conditions":[]},{"id":"CD59","name":"2023 Polestar 2 Performance","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/polestar/polestar-2-2023","miles":210.0,"epa":260.0,"battery":75.0,"a":34.52,"b":0.2109,"c":0.01624,"conditions":[]},{"id":"CD60","name":"2024 Polestar 2 Plus","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/polestar/polestar-2-2024","miles":250.0,"epa":320.0,"battery":79.0,"a":35.69,"b":0.1104,"c":0.01673,"conditions":[]},{"id":"CD61","name":"2025 Porsche Macan 4S Electric","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/porsche/macan-ev-2025","miles":240.0,"epa":288.0,"battery":95.0,"a":41.63,"b":0.131,"c":0.02398,"conditions":[]},{"id":"CD62","name":"2025 Porsche Taycan 4S","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/porsche/taycan-2025","miles":330.0,"epa":295.0,"battery":97.0,"a":44.22,"b":0.2823799999999999,"c":0.017459,"conditions":[]},{"id":"CD63","name":"2021 Porsche Taycan Cross Turismo 4S","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/porsche/taycan-cross-turismo-2022","miles":240.0,"epa":215.0,"battery":83.7,"a":41.904,"b":0.483,"c":0.015546,"conditions":[]},{"id":"CD65","name":"2022 Rivian R1S Launch Edition","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/rivian/r1s-2022","miles":230.0,"epa":316.0,"battery":128.9,"a":47.2375,"b":0.5272049999999999,"c":0.0216535,"conditions":[]},{"id":"CD66","name":"2025 Rivian R1S Tri-Motor Max","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/rivian/r1s-2025","miles":250.0,"epa":371.0,"battery":140.0,"a":45.62,"b":0.2727,"c":0.02222,"conditions":[]},{"id":"CD68","name":"2027 Rivian R2 Performance AWD Launch Edition","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/rivian/r2-2027","miles":260.0,"epa":330.0,"battery":88.0,"a":22.83,"b":0.5386,"c":0.0164,"conditions":[]},{"id":"CD69","name":"2024 Subaru Solterra Touring","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/subaru/solterra-2024","miles":200.0,"epa":222.0,"battery":65.4,"a":27.586,"b":0.43109,"c":0.015615,"conditions":[]},{"id":"CD71","name":"2024 Tesla Model 3 Long Range RWD","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/tesla/model-3-2024","miles":310.0,"epa":363.0,"battery":79.7,"a":27.02,"b":0.2873,"c":0.0122,"conditions":[]},{"id":"CD72","name":"2024 Tesla Model 3 Performance","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/tesla/model-3-2024","miles":260.0,"epa":303.0,"battery":79.7,"a":39.03,"b":0.3014,"c":0.0143,"conditions":[]},{"id":"CD73","name":"2026 Tesla Model 3 Base","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/tesla/model-3-2026","miles":270.0,"epa":321.0,"battery":70.0,"a":27.99,"b":0.1172,"c":0.01335,"conditions":[]},{"id":"CD74","name":"2026 Tesla Model S Plaid","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/tesla/model-s-2026","miles":300.0,"epa":368.0,"battery":99.0,"a":44.47,"b":0.4598,"c":0.01294,"conditions":[]},{"id":"CD75","name":"2026 Tesla Model X","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/tesla/model-x-2026","miles":300.0,"epa":352.0,"battery":100.0,"a":33.38,"b":0.2674,"c":0.01659,"conditions":[]},{"id":"CD76","name":"2026 Tesla Model Y Premium RWD","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/tesla/model-y-2026","miles":270.0,"epa":357.0,"battery":80.0,"a":23.94,"b":0.2504,"c":0.01533,"conditions":[]},{"id":"CD77","name":"2026 Toyota bZ XLE Plus FWD","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/toyota/bz-2027","miles":250.0,"epa":314.0,"battery":67.0,"a":22.182,"b":0.30225,"c":0.015609,"conditions":[]},{"id":"CD78","name":"2024 Volkswagen ID.4 Pro S AWD","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/volkswagen/id4-2024","miles":240.0,"epa":263.0,"battery":77.0,"a":29.65,"b":0.2534,"c":0.01836,"conditions":[]},{"id":"CD79","name":"2022 Volvo C40 Recharge Ultimate","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/volvo/c40-recharge-2022","miles":200.0,"epa":226.0,"battery":75.0,"a":30.9,"b":0.4793,"c":0.01934,"conditions":[]},{"id":"CD80","name":"2025 Volvo EX30 Twin Motor Performance Ultra","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/volvo/ex30-2025","miles":160.0,"epa":253.0,"battery":64.0,"a":40.08,"b":-0.2533,"c":0.02067,"conditions":[]},{"id":"CD81","name":"2027 Volvo EX60 P10 AWD Ultra","speed":75,"publisher":"CD","url":"https://www.caranddriver.com/volvo/ex60-2027","miles":290.0,"epa":330.0,"battery":91.0,"a":32.495,"b":0.1114,"c":0.01903,"conditions":[]}]</script>
+<script>(() => {
+  'use strict';
+
+  const byId = (id) => document.getElementById(id);
+  const records = JSON.parse(byId('test-data').textContent);
+  const tests = new Map(records.map(record => [record.id, record]));
+  const publishers = {
+    OOS: 'Out of Spec',
+    IE: 'InsideEVs / State of Charge',
+    CD: 'Car and Driver',
+  };
+  const sources = Object.keys(publishers);
+  const speed = byId('speed');
+  const shortlist = byId('shortlist');
+  const picker = byId('car-picker');
+  const status = byId('shortlist-status');
+  const fields = ['epa', 'battery', 'a', 'b', 'c'];
+  const storageKey = 'ev-range-lab-shortlist-v1';
+  const active = new Map();
+
+  const formatMiles = number => new Intl.NumberFormat('en-US', {
+    maximumFractionDigits: 1,
+  }).format(number) + ' mi';
+
+  function sourceLink(record) {
+    const link = document.createElement('a');
+    link.href = record.url;
+    link.textContent = publishers[record.publisher];
+    return link;
+  }
+
+  for (const source of sources) {
+    byId('publisher').add(new Option(publishers[source], source));
+    const group = document.createElement('optgroup');
+    group.label = publishers[source];
+    records.filter(record => record.publisher === source)
+      .sort((first, second) => first.name.localeCompare(second.name))
+      .forEach(record => group.append(new Option(record.name, record.id)));
+    picker.append(group);
+  }
+
+  function save() {
+    const cars = [...active.values()].map(({entry, record}) => record ? {id: record.id} : {
+      custom: Object.fromEntries([...entry.querySelectorAll('input')].map(input => [input.name, input.value])),
+    });
+    try {
+      localStorage.setItem(storageKey, JSON.stringify({speed: speed.value, cars}));
+    } catch {
+      // This page also works with browser storage disabled.
+    }
+  }
+
+  function forecastRange(epa, battery, a, b, c, mph) {
+    const densityRatio = 101325 / (287.05 * (273.15 + 38 / 1.8) * 1.225);
+    const wattHoursPerMile = v => (a + b * v + c * v ** 2 * densityRatio) *
+      4.44822 * 0.44704 / 0.90 + 800 / v;
+    const baseCost = wattHoursPerMile(70);
+    const selectedCost = wattHoursPerMile(mph);
+    if (baseCost <= 0 || selectedCost <= 0) return NaN;
+    return Math.sqrt(epa * 1000 * battery / baseCost) * baseCost / selectedCost;
+  }
+
+  function updateEstimates() {
+    const estimates = [];
+    for (const {entry, record} of active.values()) {
+      const inputs = fields.map(name => entry.querySelector('input[name="' + name + '"]'));
+      const [epa, battery, a, b, c] = inputs.map(input => input.valueAsNumber);
+      const estimate = inputs.every(input => input.validity.valid && input.value !== '')
+        ? forecastRange(epa, battery, a, b, c, Number(speed.value)) : NaN;
+      if (!record) {
+        entry.querySelector('h3').textContent = entry.querySelector('[name="name"]').value.trim() || 'Custom vehicle';
+      }
+      const valid = Number.isFinite(estimate) && estimate > 0;
+      entry.querySelector('.forecast').textContent = valid ? formatMiles(Math.round(estimate)) : '—';
+      entry.querySelector('.window').textContent = valid ? formatMiles(Math.round(estimate * 0.7)) : '—';
+      entry.querySelector('.epa').textContent = Number.isFinite(epa) && epa > 0 ? formatMiles(epa) : '—';
+      entry.querySelector('.specs').toggleAttribute('data-incomplete', !valid);
+      estimates.push({entry, miles: valid ? estimate : 0});
+    }
+    const longest = estimates.reduce((max, {miles}) => Math.max(max, miles), 1);
+    for (const {entry, miles} of estimates) {
+      entry.querySelector('.meter i').style.width = (miles / longest * 100) + '%';
+    }
+  }
+
+  function syncList(message = '') {
+    for (const option of picker.options) option.disabled = active.has(option.value);
+    const available = [...picker.options].find(option => !option.disabled);
+    if (active.has(picker.value) || !picker.value) picker.value = available?.value ?? '';
+    picker.disabled = !available;
+    byId('add-car').querySelector('button').disabled = !available;
+    status.textContent = message || (active.size ? active.size + (active.size === 1 ? ' car selected' : ' cars selected') : 'Add a car above or choose one from the test results.');
+    updateEstimates();
+    renderResults();
+    save();
+  }
+
+  let customId = 0;
+  function addEntry(record, custom = {}) {
+    if (record && active.has(record.id)) return null;
+    const key = record?.id ?? 'custom-' + (++customId);
+    const entry = byId('entry').content.firstElementChild.cloneNode(true);
+    const inputs = entry.querySelectorAll('input');
+    const specs = entry.querySelector('details');
+    if (record) {
+      entry.querySelector('h3').textContent = record.name;
+      entry.querySelector('.provenance').append(sourceLink(record));
+      entry.querySelector('.measured').textContent = formatMiles(record.miles) + ' / ' + record.speed + ' mph';
+      entry.querySelector('.measured').title = 'Measured at ' + record.speed + ' mph';
+      entry.querySelector('.custom-name').hidden = true;
+      inputs.forEach(input => {
+        input.value = record[input.name] ?? '';
+        input.readOnly = true;
+      });
+    } else {
+      entry.querySelector('.provenance').textContent = 'Custom entry';
+      entry.querySelector('.measured').textContent = '—';
+      specs.open = true;
+      inputs.forEach(input => { input.value = custom[input.name] ?? ''; });
+      entry.addEventListener('input', () => {
+        updateEstimates();
+        save();
+      });
+    }
+    const remove = entry.querySelector('.remove');
+    remove.setAttribute('aria-label', 'Remove ' + (record?.name ?? 'custom vehicle'));
+    remove.addEventListener('click', () => {
+      const focusTarget = entry.nextElementSibling?.querySelector('.remove') ??
+        entry.previousElementSibling?.querySelector('.remove') ?? byId('custom-car');
+      active.delete(key);
+      entry.remove();
+      syncList((record?.name ?? 'Custom vehicle') + ' removed. ' + active.size + ' in comparison.');
+      focusTarget.focus();
+    });
+    shortlist.append(entry);
+    active.set(key, {entry, record});
+    return entry;
+  }
+
+  byId('add-car').addEventListener('submit', event => {
+    event.preventDefault();
+    const record = tests.get(picker.value);
+    if (record && addEntry(record)) {
+      syncList(record.name + ' added. ' + active.size + ' in comparison.');
+      if (picker.disabled) byId('custom-car').focus();
+    }
+  });
+
+  byId('custom-car').addEventListener('click', () => {
+    const entry = addEntry(null);
+    syncList('Custom vehicle added. Enter its EPA rating, battery size and road-load coefficients.');
+    entry.querySelector('[name="name"]').focus();
+  });
+
+  speed.addEventListener('change', () => {
+    updateEstimates();
+    save();
+    status.textContent = 'Forecasts updated for ' + speed.value + ' mph.';
+  });
+
+  const search = byId('search');
+  const testSpeed = byId('test-speed');
+  const publisher = byId('publisher');
+  const order = byId('order');
+  const resultsBody = byId('results-body');
+  const pageSize = 12;
+  let page = 0;
+
+  function vsEpa(record) {
+    return (record.miles / record.epa - 1) * 100;
+  }
+  function addCell(row, text, className = '') {
+    const cell = row.insertCell();
+    cell.textContent = text;
+    cell.className = className;
+    return cell;
+  }
+
+  function renderResults() {
+    const words = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    const matches = records.filter(record =>
+      (!testSpeed.value || String(record.speed) === testSpeed.value) &&
+      (!publisher.value || record.publisher === publisher.value) &&
+      words.every(word => record.name.toLowerCase().includes(word)));
+    matches.sort((a, b) => {
+      if (order.value === 'name') return a.name.localeCompare(b.name);
+      if (order.value === 'gap') return vsEpa(b) - vsEpa(a);
+      return b.miles - a.miles;
+    });
+    const pages = Math.ceil(matches.length / pageSize);
+    page = Math.min(page, Math.max(0, pages - 1));
+    resultsBody.replaceChildren();
+    for (const record of matches.slice(page * pageSize, (page + 1) * pageSize)) {
+      const row = resultsBody.insertRow();
+      const name = document.createElement('th');
+      name.scope = 'row';
+      name.textContent = record.name;
+      name.append(sourceLink(record));
+      if (record.conditions.length) {
+        const details = document.createElement('details');
+        const summary = document.createElement('summary');
+        summary.textContent = 'Test conditions';
+        details.append(summary);
+        for (const condition of record.conditions) {
+          const note = document.createElement('div');
+          note.textContent = condition;
+          details.append(note);
+        }
+        name.append(details);
+      }
+      row.append(name);
+      addCell(row, record.speed + ' mph');
+      addCell(row, formatMiles(record.miles), 'driven');
+      addCell(row, formatMiles(record.epa));
+      const gap = vsEpa(record);
+      const rounded = Math.round(gap * 10) / 10;
+      addCell(row, (rounded > 0 ? '+' : '') + rounded.toFixed(1) + '%', rounded < 0 ? 'lower' : 'higher');
+      const button = document.createElement('button');
+      button.type = 'button';
+      const added = active.has(record.id);
+      button.textContent = added ? 'Added' : '+ Add';
+      button.setAttribute('aria-label', (added ? 'View comparison for ' : 'Add ') + record.name);
+      button.addEventListener('click', () => {
+        if (!added) {
+          const index = row.sectionRowIndex;
+          addEntry(record);
+          syncList(record.name + ' added. ' + active.size + ' in comparison.');
+          byId('result-count').textContent += ' · ' + record.name + ' added';
+          resultsBody.rows[index]?.querySelector('button')?.focus();
+        } else {
+          window.location.hash = 'project';
+          active.get(record.id).entry.querySelector('.remove').focus();
+        }
+      });
+      addCell(row, '').append(button);
+    }
+    if (!matches.length) {
+      const cell = addCell(resultsBody.insertRow(), 'No matching test results.');
+      cell.colSpan = 6;
+    }
+    byId('result-count').textContent = matches.length + (matches.length === 1 ? ' test' : ' tests');
+    byId('page-count').textContent = pages ? (page + 1) + ' / ' + pages : '0 / 0';
+    byId('previous').disabled = page === 0;
+    byId('next').disabled = page + 1 >= pages;
+  }
+
+  for (const element of [search, testSpeed, publisher, order]) {
+    element.addEventListener('input', () => {
+      page = 0;
+      renderResults();
+    });
+  }
+  byId('previous').addEventListener('click', () => { page--; renderResults(); });
+  byId('next').addEventListener('click', () => { page++; renderResults(); });
+
+  let saved;
+  try {
+    saved = JSON.parse(localStorage.getItem(storageKey));
+  } catch {
+    saved = null;
+  }
+
+  if (Array.isArray(saved?.cars)) {
+    if (saved.speed === '75') speed.value = '75';
+    for (const item of saved.cars) {
+      if (tests.has(item?.id)) addEntry(tests.get(item.id));
+      else if (item?.custom && typeof item.custom === 'object') addEntry(null, item.custom);
+    }
+  } else {
+    for (const id of ['OOS45', 'OOS49']) addEntry(tests.get(id));
+  }
+  syncList();
+})();
 </script>
-<div class="print"><h3 id="two-car-example-at-70-mph">Two-car example at 70 mph</h3>
-<table>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Input or estimate</th>
-<th style="text-align: right;">R2, 21-inch</th>
-<th style="text-align: right;">Vistiq</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">Rated miles</td>
-<td style="text-align: right;">330</td>
-<td style="text-align: right;">305</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Listed kWh</td>
-<td style="text-align: right;">88</td>
-<td style="text-align: right;">102</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">A</td>
-<td style="text-align: right;">22.83</td>
-<td style="text-align: right;">41.28</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">B</td>
-<td style="text-align: right;">0.5386</td>
-<td style="text-align: right;">0.3382</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">C</td>
-<td style="text-align: right;">0.01640</td>
-<td style="text-align: right;">0.02421</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Reference Wh/mi</td>
-<td style="text-align: right;">319</td>
-<td style="text-align: right;">412</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Physics miles</td>
-<td style="text-align: right;">276</td>
-<td style="text-align: right;">248</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Forecast miles</strong></td>
-<td style="text-align: right;"><strong>302</strong></td>
-<td style="text-align: right;"><strong>275</strong></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>80% to 10% window</strong></td>
-<td style="text-align: right;"><strong>211</strong></td>
-<td style="text-align: right;"><strong>192</strong></td>
-</tr>
-</tbody>
-</table>
-<p>The R2 leads by 27 miles at 70 mph. <a href="https://anujtewari.net/ev-range-lab/#project">Change the cars or speed in the online calculator</a>.</p>
-</div>
-
-<p>For a different car, enter the combined EPA rating, usable battery capacity and target coefficients A, B and C from the <a href="https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy">EPA test-car files</a>. Check the model year, drivetrain and wheels. The file uses pounds-force and mph.</p>
-<p>The calculator assumes 70°F, sea-level pressure, 90% drivetrain efficiency and 800 watts for accessories. It can’t account for your route, wind or battery condition. Leave a reserve when planning a charging stop.</p>
-</section><footer id="research"><h2>Research files</h2><p>Read offline, inspect the inputs or rerun the comparisons.</p><a href="range.pdf">Read the article <b>PDF · 7 pages</b></a><a href="research.zip" download>Data, models and scripts <b>ZIP</b></a><a href="https://github.com/anujtewari17/anujtewari17.github.io/tree/master/ev-range-lab">View on GitHub <b>↗</b></a><small>EV Range Lab · Independent research by Anuj Tewari</small></footer></main></body></html>
+</body>
+</html>
