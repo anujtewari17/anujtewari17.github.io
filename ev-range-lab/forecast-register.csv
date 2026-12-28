@@ -1,0 +1,155 @@
+version,status,id,vehicle,epa_combined_mi,capacity_kwh,capacity_basis,A,B,C,forecast_70_mi,forecast_75_mi,reported_epa_highway_mi,prior_test_mph,prior_source
+G1,historical preset,OOS2,2022 Porsche Taycan 4 Cross Turismo (19''),215.0,93.4,listed or estimated,41.904,0.483,0.015546,241.773884,222.976882,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS3,2022 Hyundai Ioniq 5 AWD (19''),256.0,77.4,listed or estimated,26.003500000000003,0.31425,0.0217219999999999,238.693403,215.862252,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS4,2022 Mercedes EQS 450+,350.0,107.8,listed or estimated,41.81,0.4521,0.0117,355.961131,330.865423,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS6,"2022 Rivian R1T quad motor, large (20'')",274.0,135.0,listed or estimated,46.64,0.84915,0.01782,291.695928,269.06125,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS7,2022 Kia EV6 (AWD 19''),274.0,77.4,listed or estimated,23.992,0.2289,0.020912,256.818023,231.887339,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS8,2022 Volvo XC40 Recharge (20''),223.0,75.0,listed or estimated,30.9,0.4793,0.02025,213.036751,193.934795,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS9,2022 Tesla Model 3 Performance,315.0,82.0,listed or estimated,49.01,-0.2001,0.02,293.036875,267.75681,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS10,2022 Ford F150 Lightning Platinum,300.0,131.0,listed or estimated,40.12,0.3314,0.03574,272.24664,245.002485,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS11,2022 Volvo C40 Recharge,226.0,75.0,listed or estimated,30.9,0.4793,0.01934,217.328585,198.081575,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS12,2022 BMW i4 M50,227.0,81.5,listed or estimated,59.5,0.167,0.01844,225.377998,208.222256,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS13,2023 Genesis GV60 Performance,235.0,77.4,listed or estimated,37.211,0.05101,0.025823,220.147274,198.796247,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS14,2022 Chevrolet Bolt EUV,247.0,66.0,listed or estimated,31.12,0.0175,0.02251,225.166444,203.210315,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS16,2022 Tesla Model X LR (20''),348.0,100.0,listed or estimated,33.56,0.4237,0.0168,325.122812,297.745083,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS17,2022 Lucid Air Grand Touring (19''),516.0,112.0,listed or estimated,35.879000000000005,0.14125,0.012305,487.67234,450.415403,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS18,2023 Mercedes EQE 350 4MATIC (20''),305.0,90.6,listed or estimated,55.97,0.4521,0.0117,289.786822,271.17421,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS19,2022 Tesla Model S Plaid (19''),396.0,100.0,listed or estimated,29.64,0.6164,0.01,377.237494,349.908287,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS21,2023 Mercedes EQB 350 4MATIC (19''),227.0,70.5,listed or estimated,39.79,0.2279,0.01886,218.717443,199.982873,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS22,"2023 Rivian R1S quad motor, large (20'')",276.0,135.0,listed or estimated,63.825,0.40585,0.02763,270.787028,247.833486,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS26,2023 Tesla Model X Plaid (20''),326.0,95.0,listed or estimated,30.62,0.7106,0.0136,304.886025,280.921549,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS27,2023 Kia EV6 GT,206.0,77.4,listed or estimated,50.663,0.11592,0.024634,199.041371,181.391569,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS29,2023 Nissan Ariya Platinum+ e-4orce,257.0,87.0,listed or estimated,31.56,0.0097,0.02575,250.733385,225.534417,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS31,2023 Toyota bZ4X,222.0,72.8,listed or estimated,27.554,0.43369,0.015312,231.441604,211.756536,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS32,2023 Volkswagen ID.4 RWD (20''),208.0,62.0,listed or estimated,24.56,0.35318,0.015587,212.507311,193.784845,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS33,2023 Tesla Model 3 RWD (18''),272.0,60.0,listed or estimated,37.17,0.047,0.0144,253.735129,233.179923,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS34,2023 Mercedes EQS SUV 450+ (21''),305.0,107.8,listed or estimated,48.78,0.4521,0.01804,294.000008,270.837949,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS35,2024 Mercedes AMG EQE SUV,235.0,90.6,listed or estimated,47.43,0.5064,0.02165,224.066878,205.287669,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS36,2023 Volkswagen ID.4 AWD Pro S (20''),255.0,82.0,listed or estimated,28.65,0.41928,0.015505,262.283393,240.021769,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS38,2024 Audi Q8 e-tron (21''),285.0,106.0,listed or estimated,41.727,0.0055,0.020851,304.634729,277.364262,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS39,2024 Mercedes EQE SUV 500 4MATIC (20''),269.0,90.6,listed or estimated,50.58,0.4521,0.01728,254.489645,234.92525,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS40,2024 Hyundai Ioniq 6 (20''),270.0,77.4,listed or estimated,33.548500000000004,0.160795,0.0191679999999999,258.130461,234.8559,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS41,2023 Tesla Model Y AWD 4680 (19''),279.0,67.6,listed or estimated,34.26,0.3191,0.0142,256.340449,235.773334,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS42,"2024 Rivian R1T dual motor, max (21'')",410.0,141.0,listed or estimated,45.4,0.4034,0.02074,383.043319,350.789458,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS43,2024 Kia EV9 GT-Line (21''),270.0,99.8,listed or estimated,34.837,0.29656,0.024462,261.647143,237.026029,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS44,2024 Kia EV9 Light LR (19''),304.0,99.8,listed or estimated,35.498,0.28997,0.0228,283.897301,257.73782,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS45,2024 Chevrolet Silverado EV 4WT (18''),450.0,215.0,listed or estimated,58.48,0.1855,0.03304,431.505941,391.487946,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS48,"2024 Rivian R1T dual motor, large (21'')",352.0,135.0,listed or estimated,52.25,0.23335,0.026175,328.460137,299.324037,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS49,2024 Chevrolet Silverado EV 3WT (18''),393.0,193.0,listed or estimated,58.48,0.1855,0.03304,382.064091,346.631349,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS50,2024 BMW i5 (21''),270.0,81.2,listed or estimated,42.4,0.192,0.017665,260.900208,239.302626,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS51,2024 Fiat 500e,149.0,42.0,listed or estimated,24.37,0.48245,0.01687,140.119338,127.688458,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS52,2024 Tesla Model Y RWD (19''),259.0,62.0,listed or estimated,36.35,0.0507,0.0178,236.008147,215.306379,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS55,"2024 Rivian R1S dual motor, max (21'')",400.0,141.0,listed or estimated,47.5,0.2963,0.023,372.693935,340.347938,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS56,"2025 Rivian R1S dual motor, standard (22'')",270.0,92.5,listed or estimated,38.69,0.4763,0.02168,249.742351,227.832378,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS57,2025 Lucid Air Grand Touring (19''),512.0,118.0,listed or estimated,37.2,0.0175,0.01626,474.168396,433.901145,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS59,2024 BMW i7 eDrive50 (20''),301.0,105.7,listed or estimated,41.7,0.1325,0.01795,318.132979,291.383424,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS60,2024 Mercedes EQS 450+ (20''),352.0,107.8,listed or estimated,38.89,0.4521,0.01251,355.703381,329.49375,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS61,2024 Tesla Model 3 AWD (18''),341.0,78.6,listed or estimated,30.98,0.1596,0.0141,324.81163,297.718576,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS62,2024 Tesla Model 3 Performance,303.0,77.8,listed or estimated,39.03,0.3014,0.0143,282.260294,260.270264,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS63,2024 Tesla Model 3 AWD LG (19''),305.0,78.6,listed or estimated,30.98,0.1596,0.0141,307.188039,281.564997,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS64,2024 Hyundai IONIQ 6 SE (18''),361.0,77.4,listed or estimated,25.3655,0.153055,0.016023,327.182501,297.478705,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS65,2024 Tesla Model 3 RWD LFP (18''),272.0,60.0,listed or estimated,27.02,0.2873,0.0122,258.143762,237.266627,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS66,2024 Tesla Model 3 RWD LR (18''),363.0,78.6,listed or estimated,27.02,0.2873,0.0122,341.323463,313.719247,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS67,2025 Porsche Taycan (19''),318.0,95.0,listed or estimated,34.98,0.2706,0.01505,322.688507,296.302998,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS68,2025 Porsche Macan Turbo EV (22''),288.0,100.0,listed or estimated,41.769,0.20441,0.021514,281.510046,256.6231,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS69,2024 Chevrolet Blazer EV AWD (21''),283.0,85.0,listed or estimated,38.48,0.1719,0.0244,251.033312,227.540295,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS70,2024 Chevrolet Silverado EV RST (24''),440.0,215.0,listed or estimated,58.48,0.1855,0.03304,426.684494,387.113642,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS71,"2025 Hyundai Ioniq 5 N (21"")",221.0,84.0,listed or estimated,44.306,0.25372,0.02423,213.978936,194.742679,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS72,"2025 Volkswagen ID.Buzz (20"")",231.0,86.0,listed or estimated,47.26,0.1723,0.02505,220.641784,200.749577,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS73,"2024 Hummer EV 3X (18"")",359.0,217.0,listed or estimated,58.21,0.0563,0.05244,332.486238,297.785537,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS75,"2025 Rivian R1T tri motor, max (20"")",329.0,141.0,listed or estimated,57.27,0.5062,0.02077,326.015532,300.277321,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS76,"2025 Hyundai Ioniq 5 AWD (19"")",290.0,84.0,listed or estimated,29.592,0.17387,0.021653,270.362094,244.584058,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,OOS80,"2025 Tesla Model Y LR AWD (19"")",335.0,82.0,listed or estimated,37.77,-0.1538,0.02044,308.950977,280.136793,,70,https://outofspecstudios.com/70-mph-range
+G1,historical preset,IE0,2022 Lucid Air Dream Edition Range,520.0,118.0,listed,35.861000000000004,0.14245,0.0123,502.405067,464.026579,,70,https://insideevs.com/reviews/443791/ev-range-test-results/
+G1,historical preset,IE1,2022 Mercedes EQS 450+,350.0,107.8,usable,41.81,0.4521,0.0117,355.961131,330.865423,,70,https://insideevs.com/reviews/443791/ev-range-test-results/
+G1,historical preset,IE2,2022 BMW iX xDrive50 20in,324.0,105.2,usable,43.7,0.175,0.01995,313.613937,286.750882,,70,https://insideevs.com/reviews/593029/bmw-ix-70mph-range-test/
+G1,historical preset,IE3,2023 Cadillac Lyriq RWD,312.0,102.0,usable,37.35,0.2469,0.02341,289.267563,262.559689,,70,https://insideevs.com/reviews/675643/cadillac-lyriq-range-test-review/
+G1,historical preset,IE4,2021 Porsche Taycan RWD Performance Plus,225.0,93.4,gross,38.51,0.43415,0.01304,263.831385,244.036538,,70,https://insideevs.com/news/548397/porsche-taycan-rwd-range-test/
+G1,historical preset,IE5,2023 Ford Mustang Mach-E Premium AWD extended,290.0,91.0,usable,32.99,0.29015,0.020545,275.772138,250.721581,268.0,70,https://insideevs.com/reviews/663649/ford-mustang-mache-range-test/
+G1,historical preset,IE6,2022 Ford F-150 Lightning Lariat extended,320.0,131.0,usable,36.21,0.3396,0.03459,286.510139,257.628842,283.0,70,https://insideevs.com/reviews/443791/ev-range-test-results/
+G1,historical preset,IE7,2022 Kia EV6 GT-Line AWD 20in,274.0,77.4,listed,33.661,0.14685,0.022228,248.233116,224.887825,,70,https://insideevs.com/reviews/443791/ev-range-test-results/
+G1,historical preset,IE8,2022 BMW i4 M50 20in,227.0,81.5,usable,59.5,0.167,0.01844,225.377998,208.222256,,70,https://insideevs.com/reviews/590360/bmw-i4-m50-range-test/
+G1,historical preset,IE9,2020 Hyundai Kona Electric,258.0,64.0,usable,24.859,-0.20036,0.023656,240.212409,214.614135,,70,https://insideevs.com/reviews/430304/2020-hyundai-kona-highway-range-test-70mph/
+G1,historical preset,IE10,2021 Volkswagen ID.4 First Edition,250.0,77.0,usable,28.935,0.3751,0.0155164999999999,254.213004,232.569198,,70,https://insideevs.com/reviews/494147/volkswagen-id4-70mph-range-test/
+G1,historical preset,IE11,2021 Ford Mustang Mach-E standard AWD,211.0,68.0,usable,32.69,0.2393,0.02023,206.910425,188.048903,193.7,70,https://insideevs.com/reviews/520484/mustang-mach-e-range-test/
+G1,historical preset,IE12,2021 Polestar 2,233.0,75.0,usable,34.52,0.2109,0.01648,243.372791,222.678313,222.0,70,https://insideevs.com/reviews/508700/polestar-2-highway-range-test/
+G1,historical preset,IE13,2022 Jaguar I-Pace EV400,234.0,84.7,usable,48.599,0.64016,0.01862,218.479249,201.263209,,70,https://insideevs.com/reviews/443791/ev-range-test-results/
+G1,historical preset,IE14,2020 Nissan Leaf SL Plus,215.0,62.0,listed,30.36,0.3201,0.01956,199.362148,181.278596,,70,https://insideevs.com/reviews/420126/nissan-leaf-plus-highway-range-test-video/
+G1,historical preset,IE15,2022 Ford F-150 Lightning Pro standard,230.0,98.0,usable,38.74,0.335,0.03526,207.668354,186.844877,201.6,70,https://insideevs.com/reviews/602519/ford-f150-lightning-pro-range-test/
+G1,historical preset,IE16,2019 Audi e-tron,204.0,83.6,usable,35.745,0.38704,0.018042,223.457583,204.416124,,70,https://insideevs.com/reviews/443791/ev-range-test-results/
+G1,historical preset,IE17,2020 Hyundai Ioniq Electric,170.0,38.3,listed,21.606,0.13422,0.017512,156.575504,141.550475,,70,https://insideevs.com/reviews/431136/2020-hyundai-ioniq-highway-range-test/
+G1,historical preset,IE18,2020 MINI Cooper SE,110.0,28.9,usable,27.8,0.382,0.01474,105.025809,96.157616,,70,https://insideevs.com/reviews/415276/mini-cooper-se-highway-range-test-70mph/
+G1,historical preset,IE19,2021 Ford Mustang Mach-E AWD extended,270.0,88.0,usable,40.540000000000006,0.33065,0.02019,254.724362,232.75651,249.2,70,https://insideevs.com/reviews/502506/mustang-mach-e-70mph-range-test/
+G1,historical preset,IE20,2024 Lucid Air Grand Touring,516.0,118.0,listed,37.2,0.0175,0.01626,476.017013,435.592774,,70,https://insideevs.com/reviews/730309/lucid-air-gt-range-test/
+G1,historical preset,IE21,2024 Chevrolet Equinox EV FWD,319.0,85.0,usable,28.225,0.2571,0.0218949999999999,280.070773,253.373488,291.0,70,https://insideevs.com/reviews/732566/chevrolet-equinox-ev-range-test/
+G1,historical preset,IE22,2025 Hyundai Ioniq 5 N,221.0,84.0,listed,44.306,0.25372,0.02423,213.978936,194.742679,202.0,70,https://insideevs.com/reviews/744265/hyundai-ioniq5n-70mph-range-test/
+G1,historical preset,IE23,2025 Cadillac Optiq AWD,302.0,85.0,listed,31.21,0.2476,0.02188,270.568978,245.189784,,70,https://insideevs.com/reviews/756344/cadillac-optiq-awd-70-mph-range-test/
+G1,historical preset,IE24,2025 Nissan Ariya Platinum+ e-4ORCE,257.0,87.0,listed,31.56,0.0097,0.02575,250.733385,225.534417,249.0,70,https://insideevs.com/news/758939/nissan-ariya-70-mph-highway-range-test/
+G1,historical preset,CD0,2024 Acura ZDX Type S,278.0,102.0,listed,48.74,0.2582,0.02418,261.26907,238.310288,,75,https://www.caranddriver.com/acura/zdx-2024
+G1,historical preset,CD1,2022 Audi e-tron GT quattro,238.0,83.7,listed,40.353,0.41236,0.014608,249.802128,230.516503,,75,https://www.caranddriver.com/audi/e-tron-gt-2022
+G1,historical preset,CD2,2025 Audi RS e-tron GT Performance,278.0,97.0,listed,43.845,0.3686,0.016595,281.108091,258.851325,,75,https://www.caranddriver.com/audi/e-tron-gt-2025
+G1,historical preset,CD3,2022 Audi Q4 e-tron,241.0,77.0,listed,32.642,0.32916,0.017693,240.050079,219.202253,,75,https://www.caranddriver.com/audi/q4-e-tron-2023
+G1,historical preset,CD4,2024 Audi Q4 Sportback 55 e-tron Quattro,258.0,77.0,listed,30.59,0.4813,0.0157,249.198797,228.366489,,75,https://www.caranddriver.com/audi/q4-e-tron-2024
+G1,historical preset,CD5,2025 Audi Q6 e-tron Quattro,295.0,94.0,listed,35.8,0.2439,0.01998,285.554493,260.105121,,75,https://www.caranddriver.com/audi/q6-e-tron-2025
+G1,historical preset,CD6,2022 BMW i4 eDrive40,282.0,84.7,listed,40.2,0.0515,0.0172049999999999,286.685298,262.484046,,75,https://www.caranddriver.com/bmw/i4-2022
+G1,historical preset,CD7,2024 BMW i5 M60 xDrive,240.0,81.2,listed,44.9,0.171,0.01818,243.077352,223.031029,,75,https://www.caranddriver.com/bmw/i5-2024
+G1,historical preset,CD8,2023 BMW i7 xDrive60,308.0,101.7,listed,40.4,0.199,0.01813,311.084733,284.797818,,75,https://www.caranddriver.com/bmw/i7-2023
+G1,historical preset,CD9,2022 BMW iX xDrive50,315.0,105.2,listed,44.0,0.175,0.02131,302.711018,276.278569,,75,https://www.caranddriver.com/bmw/ix-2022
+G1,historical preset,CD10,2023 BMW iX M60,274.0,106.3,listed,48.35,0.1589999999999999,0.0214299999999999,280.553463,256.557599,,75,https://www.caranddriver.com/bmw/ix-2023
+G1,historical preset,CD11,2026 BMW iX xDrive45,279.0,100.0,listed,44.7,0.124,0.02115,280.897462,256.399816,,75,https://www.caranddriver.com/bmw/ix-2026
+G1,historical preset,CD15,2023 Cadillac Lyriq Luxury AWD,307.0,102.0,listed,40.58,0.1203,0.02506,285.054458,258.32426,,75,https://www.caranddriver.com/cadillac/lyriq-2023
+G1,historical preset,CD16,2026 Cadillac Lyriq-V Premium,285.0,102.0,listed,49.36,0.2272,0.02603,259.529302,236.224221,,75,https://www.caranddriver.com/cadillac/lyriq-2026
+G1,historical preset,CD17,2025 Cadillac Optiq Luxury 2,302.0,85.0,listed,31.21,0.2476,0.02188,270.568978,245.189784,,75,https://www.caranddriver.com/cadillac/optiq-2025
+G1,historical preset,CD18,2026 Cadillac Vistiq Sport,305.0,102.0,listed,41.28,0.3382,0.02421,274.920188,250.043647,,75,https://www.caranddriver.com/cadillac/vistiq-2026
+G1,historical preset,CD19,2024 Chevrolet Blazer EV RS AWD,279.0,85.0,listed,38.48,0.1719,0.0244,249.252911,225.926513,,75,https://www.caranddriver.com/chevrolet/blazer-ev-2024
+G1,historical preset,CD22,2022 Chevrolet Bolt EUV,247.0,65.0,listed,31.12,0.0175,0.02251,223.454127,201.664967,,75,https://www.caranddriver.com/chevrolet/bolt-euv-2022
+G1,historical preset,CD23,2024 Chevrolet Equinox EV 3RS,319.0,85.0,listed,28.225,0.2571,0.0218949999999999,280.070773,253.373488,,75,https://www.caranddriver.com/chevrolet/equinox-ev-2024
+G1,historical preset,CD24,2024 Chevrolet Equinox EV 2LT AWD,285.0,85.0,listed,31.64,0.2312,0.02185,263.560037,238.857585,,75,https://www.caranddriver.com/chevrolet/equinox-ev-2024
+G1,historical preset,CD25,2024 Fiat 500e Inspired By Music,141.0,37.0,listed,24.37,0.48245,0.01687,127.935396,116.58543,,75,https://www.caranddriver.com/fiat/500e-2024
+G1,historical preset,CD26,2022 Ford F-150 Lightning Platinum,300.0,131.0,listed,40.12,0.3314,0.03574,272.24664,245.002485,,75,https://www.caranddriver.com/ford/f-150-lightning-2022
+G1,historical preset,CD28,2023 Genesis Electrified GV70,236.0,77.4,listed,42.437,-0.26002,0.029125,221.072576,198.714729,,75,https://www.caranddriver.com/genesis/electrified-gv70-2023
+G1,historical preset,CD29,2023 Genesis GV60 Performance AWD,235.0,77.4,listed,37.211,0.05101,0.025823,220.147274,198.796247,,75,https://www.caranddriver.com/genesis/gv60-2023
+G1,historical preset,CD31,2027 Genesis GV60 Magma,222.0,84.0,listed,47.035,0.22311,0.024006,214.748546,195.699855,,75,https://www.caranddriver.com/genesis/gv60-2027
+G1,historical preset,CD34,2024 Honda Prologue Elite AWD,273.0,85.0,listed,35.82,0.1625,0.0247249999999999,247.822722,224.196062,,75,https://www.caranddriver.com/honda/prologue-2024
+G1,historical preset,CD35,2025 Hyundai Ioniq 5 XRT,259.0,84.0,listed,30.437,0.28621,0.021653,248.432038,225.199764,,75,https://www.caranddriver.com/hyundai/ioniq-5-2025
+G1,historical preset,CD36,2025 Hyundai Ioniq 5 N,221.0,84.0,listed,44.306,0.25372,0.02423,213.978936,194.742679,,75,https://www.caranddriver.com/hyundai/ioniq-5-n-2025
+G1,historical preset,CD37,2023 Hyundai Ioniq 6 SE Long Range,361.0,77.4,listed,23.958,0.15007,0.015929,330.083664,299.823409,,75,https://www.caranddriver.com/hyundai/ioniq-6-2023
+G1,historical preset,CD38,2024 Hyundai Kona Electric Limited,261.0,64.8,listed,22.805,0.18097,0.019957,236.890601,213.804739,,75,https://www.caranddriver.com/hyundai/kona-electric-2024
+G1,historical preset,CD39,2023 Kia EV6 GT,206.0,77.4,listed,50.663,0.11592,0.024634,199.041371,181.391569,,75,https://www.caranddriver.com/kia/ev6-2023
+G1,historical preset,CD40,2024 Kia EV9,270.0,99.8,listed,34.837,0.29656,0.024462,261.647143,237.026029,,75,https://www.caranddriver.com/kia/ev9-2024
+G1,historical preset,CD41,2023 Kia Niro EV,253.0,64.8,listed,24.889,0.1738,0.020328,230.409426,208.137302,,75,https://www.caranddriver.com/kia/niro-ev-2023
+G1,historical preset,CD42,2023 Lexus RZ450e Premium,196.0,63.4,listed,26.099,0.70299,0.0122305,201.029883,185.251512,,75,https://www.caranddriver.com/lexus/rz-2023
+G1,historical preset,CD43,2022 Lucid Air Grand Touring,516.0,112.0,listed,35.879000000000005,0.14125,0.012305,487.67234,450.415403,,75,https://www.caranddriver.com/lucid-motors/air-2022
+G1,historical preset,CD44,2023 Lucid Air Touring,384.0,92.0,listed,37.58,0.126,0.0127,376.979244,348.19326,,75,https://www.caranddriver.com/lucid-motors/air-2023
+G1,historical preset,CD45,2024 Lucid Air Pure RWD,394.0,88.0,listed,30.19,0.1119,0.01396,377.392958,345.629395,,75,https://www.caranddriver.com/lucid-motors/air-2024
+G1,historical preset,CD46,2026 Lucid Gravity Touring,337.0,89.0,listed,38.11,0.0274,0.021135,304.284395,276.389546,,75,https://www.caranddriver.com/lucid-motors/gravity-2026
+G1,historical preset,CD47,2026 Lucid Gravity Grand Touring,407.0,123.0,listed,39.515,0.02835,0.0212499999999999,390.430076,354.893445,,75,https://www.caranddriver.com/lucid-motors/gravity-2027
+G1,historical preset,CD49,2023 Mercedes-Benz EQE350 4Matic SUV,253.0,90.6,listed,50.58,0.4521,0.01711,247.398322,228.444728,,75,https://www.caranddriver.com/mercedes-benz/eqe-suv-2023
+G1,historical preset,CD50,2023 Mercedes-Benz EQE500 4Matic SUV,269.0,90.6,listed,44.51,0.4521,0.01728,259.149597,238.549203,,75,https://www.caranddriver.com/mercedes-benz/eqe-suv-2023
+G1,historical preset,CD51,2022 Mercedes-Benz EQS580 4Matic,340.0,107.8,usable,48.56,0.4521,0.0117,342.36998,319.306187,,75,https://www.caranddriver.com/mercedes-benz/eqs-2022
+G1,historical preset,CD52,2022 Mercedes-Benz EQS450+,350.0,107.8,usable,41.81,0.4521,0.0117,355.961131,330.865423,,75,https://www.caranddriver.com/mercedes-benz/eqs-2022
+G1,historical preset,CD53,2025 Mercedes-Benz EQS450 4Matic Sedan,367.0,118.0,usable,43.84,0.4521,0.01193,377.00056,350.59734,,75,https://www.caranddriver.com/mercedes-benz/eqs-2025
+G1,historical preset,CD54,2023 Mercedes-Benz EQS450 4Matic SUV,285.0,108.4,listed,56.65,0.4521,0.01862,276.558964,255.413547,,75,https://www.caranddriver.com/mercedes-benz/eqs-suv-2023
+G1,historical preset,CD55,2023 Mercedes-Benz EQS580 4Matic SUV,285.0,108.4,listed,56.65,0.4521,0.01839,277.397526,256.281676,,75,https://www.caranddriver.com/mercedes-benz/eqs-suv-2023
+G1,historical preset,CD56,2025 Mini Countryman SE ALL4,204.0,65.0,listed,37.8,0.175,0.02042,197.921199,180.241732,,75,https://www.caranddriver.com/mini/countryman-electric-2025
+G1,historical preset,CD58,2023 Nissan Ariya e-4ORCE Platinum+,267.0,87.0,listed,31.56,0.0097,0.02575,255.564915,229.880373,,75,https://www.caranddriver.com/nissan/ariya-2023
+G1,historical preset,CD59,2023 Polestar 2 Performance,260.0,75.0,listed,34.52,0.2109,0.01624,258.203164,236.351143,,75,https://www.caranddriver.com/polestar/polestar-2-2023
+G1,historical preset,CD60,2024 Polestar 2 Plus,320.0,79.0,listed,35.69,0.1104,0.01673,297.971376,272.424275,,75,https://www.caranddriver.com/polestar/polestar-2-2024
+G1,historical preset,CD61,2025 Porsche Macan 4S Electric,288.0,95.0,listed,41.63,0.131,0.02398,269.072888,244.311439,,75,https://www.caranddriver.com/porsche/macan-ev-2025
+G1,historical preset,CD62,2025 Porsche Taycan 4S,295.0,97.0,listed,44.22,0.2823799999999999,0.017459,291.006075,267.462323,,75,https://www.caranddriver.com/porsche/taycan-2025
+G1,historical preset,CD63,2021 Porsche Taycan Cross Turismo 4S,215.0,83.7,listed,41.904,0.483,0.015546,228.875169,211.080993,,75,https://www.caranddriver.com/porsche/taycan-cross-turismo-2022
+G1,historical preset,CD65,2022 Rivian R1S Launch Edition,316.0,128.9,listed,47.2375,0.5272049999999999,0.0216535,308.891221,283.017101,,75,https://www.caranddriver.com/rivian/r1s-2022
+G1,historical preset,CD66,2025 Rivian R1S Tri-Motor Max,371.0,140.0,listed,45.62,0.2727,0.02222,364.950729,333.242955,,75,https://www.caranddriver.com/rivian/r1s-2025
+G1,historical preset,CD68,2027 Rivian R2 Performance AWD Launch Edition,330.0,88.0,listed,22.83,0.5386,0.0164,301.699808,275.048829,,75,https://www.caranddriver.com/rivian/r2-2027
+G1,historical preset,CD69,2024 Subaru Solterra Touring,222.0,65.4,listed,27.586,0.43109,0.015615,218.32379,199.647246,,75,https://www.caranddriver.com/subaru/solterra-2024
+G1,historical preset,CD71,2024 Tesla Model 3 Long Range RWD,363.0,79.7,listed,27.02,0.2873,0.0122,343.703561,315.906856,,75,https://www.caranddriver.com/tesla/model-3-2024
+G1,historical preset,CD72,2024 Tesla Model 3 Performance,303.0,79.7,listed,39.03,0.3014,0.0143,285.686127,263.429201,,75,https://www.caranddriver.com/tesla/model-3-2024
+G1,historical preset,CD73,2026 Tesla Model 3 Base,321.0,70.0,listed,27.99,0.1172,0.01335,310.589996,284.373594,,75,https://www.caranddriver.com/tesla/model-3-2026
+G1,historical preset,CD74,2026 Tesla Model S Plaid,368.0,99.0,listed,44.47,0.4598,0.01294,338.484171,314.164263,,75,https://www.caranddriver.com/tesla/model-s-2026
+G1,historical preset,CD75,2026 Tesla Model X,352.0,100.0,listed,33.38,0.2674,0.01659,341.165921,312.051738,,75,https://www.caranddriver.com/tesla/model-x-2026
+G1,historical preset,CD76,2026 Tesla Model Y Premium RWD,357.0,80.0,listed,23.94,0.2504,0.01533,327.932881,298.638303,,75,https://www.caranddriver.com/tesla/model-y-2026
+G1,historical preset,CD77,2026 Toyota bZ XLE Plus FWD,314.0,67.0,listed,22.182,0.30225,0.015609,277.769574,252.690562,,75,https://www.caranddriver.com/toyota/bz-2027
+G1,historical preset,CD78,2024 Volkswagen ID.4 Pro S AWD,263.0,77.0,listed,29.65,0.2534,0.01836,255.268606,232.22574,,75,https://www.caranddriver.com/volkswagen/id4-2024
+G1,historical preset,CD79,2022 Volvo C40 Recharge Ultimate,226.0,75.0,usable,30.9,0.4793,0.01934,217.328585,198.081575,,75,https://www.caranddriver.com/volvo/c40-recharge-2022
+G1,historical preset,CD80,2025 Volvo EX30 Twin Motor Performance Ultra,253.0,64.0,listed,40.08,-0.2533,0.02067,240.499001,218.020475,,75,https://www.caranddriver.com/volvo/ex30-2025
+G1,historical preset,CD81,2027 Volvo EX60 P10 AWD Ultra,330.0,91.0,listed,32.495,0.1114,0.01903,315.229031,286.486476,,75,https://www.caranddriver.com/volvo/ex60-2027
