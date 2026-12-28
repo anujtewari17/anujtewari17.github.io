@@ -301,6 +301,117 @@ input:invalid:not(:focus):not(:placeholder-shown):not(:required) { border-color:
 #points .key {margin-top:12px;}
 #points summary {margin:12px 0;}
 @media screen and (max-width:520px){#owner-view .settings {grid-template-columns:1fr;}}
+
+.sr {position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap;}
+@media print { .downloads {display:none;} }
+@media screen {
+ .inactive,body:not([data-view="project"]) .hero {display:none;}
+ .frame,main {max-width:980px;}
+ main {padding-bottom:48px;}
+ nav a[aria-current] {color:#ffdb8a;text-decoration:underline;text-underline-offset:6px;}
+ nav a:focus-visible {outline-color:#ffdb8a;}
+ .hero {padding:38px 0 50px;}
+ .hero h1 {font-size:clamp(2rem,4.4vw,3.1rem);font-weight:680;}
+ .hero p {margin-top:10px;font-size:1rem;}
+ .hero .land {width:46%;}
+ #project {position:relative;max-width:850px;margin:-20px auto 0;box-shadow:0 5px 22px #23362108;padding:clamp(14px,3vw,28px);}
+ .lookup {display:flex;align-items:center;gap:16px;}
+ .finder {flex:1;min-width:0;position:relative;}
+ .finder svg {position:absolute;left:16px;top:calc(50% - 10px);color:#486554;pointer-events:none;}
+ #quick {height:52px;padding:0 12px 0 48px;border-radius:10px;font-size:1rem;border-color:#9cad9f;}
+ #quick:focus {outline:2px solid var(--accent);outline-offset:-1px;}
+ .switch {display:flex;gap:3px;border-radius:10px;padding:4px;background:#eef1eb;}
+ .switch button {min-height:44px;padding:5px 17px;border:0;color:#415749;background:transparent;font-weight:650;border-radius:7px;}
+ .switch button[aria-pressed=true] {background:#205b46;color:white;}
+ #matches {position:absolute;top:calc(100% + 6px);left:0;right:0;max-height:min(45vh,410px);overflow:auto;overscroll-behavior:contain;background:white;border-radius:10px;border:1px solid #adbeaf;box-shadow:0 14px 38px #102c2330;z-index:3;}
+ #matches p {padding:15px;margin:0;font-size:.9rem;}
+ #matches button,#examples button {display:flex;width:100%;gap:16px;align-items:center;border:0;border-radius:0;border-bottom:1px solid #e3e7df;text-align:left;min-height:62px;font-size:.98rem;font-weight:580;padding:10px 4px;}
+ #matches button {padding:12px 14px;font-size:.92rem;}
+ #matches button[aria-selected=true] {background:#e8f0e6;}
+ #matches button small {display:block;font-weight:450;color:#526456;}
+ #matches strong,#examples strong {margin-left:auto;color:#205b46;font-weight:700;white-space:nowrap;}
+ .plus {width:29px;height:29px;display:grid;place-items:center;flex-shrink:0;background:#e8f1e9;color:#245d45;font-size:1.3rem;border-radius:50%;font-weight:480;line-height:1;}
+ .subhead,.extras {display:flex;align-items:center;justify-content:space-between;gap:6px;}
+ .subhead {margin-top:21px;min-height:36px;border-bottom:1px solid var(--border);padding-bottom:4px;}
+ .subhead h3 {font-size:.88rem;letter-spacing:0;font-weight:600;margin:0;color:#57675d;}
+ .subhead button,.extras button {padding:0;min-height:34px;border:0;color:var(--accent);background:none;font-weight:550;}
+ .subhead button:hover,.extras button:hover {text-decoration:underline;}
+ .extras {font-size:.86rem;margin:13px 0 8px;font-weight:550;}
+ .extras a,.plan-this {text-decoration:none;}
+ .extras a:hover,.plan-this:hover {text-decoration:underline;}
+ #input-help {padding-top:14px;}
+ #input-help summary {color:#53685b;}
+ .car-entry {display:grid;grid-template-columns:minmax(0,1fr) auto 36px;grid-template-rows:auto 5px auto auto;gap:10px 16px;align-items:center;border:0;border-bottom:1px solid var(--border);padding:18px 0 12px;}
+ .car-entry:focus {outline:none;}
+ #shortlist .car-title {grid-column:1;grid-row:1;padding:0;}
+ .car-title h3 {font-size:1.14rem;margin:0;}
+ .main-figure {grid-column:2;grid-row:1;text-align:right;}
+ .range-label {font-size:.78rem;color:var(--muted);}
+ .forecast {line-height:1.15;font-size:1.58rem;letter-spacing:-.04em;}
+ .car-entry .remove {grid-column:3;grid-row:1;border:0;color:#56695f;font-size:1.48rem;line-height:1;font-weight:430;min-width:36px;padding:0;}
+ .meter {grid-column:1/-1;grid-row:2;margin:0;height:5px;}
+ .stats {grid-column:1/-1;grid-row:3;display:flex;flex-wrap:wrap;gap:4px 22px;color:#536258;font-size:.88rem;}
+ .stats b {color:#243b30;font-weight:600;}
+ .plan-this {grid-column:2/-1;grid-row:4;justify-self:end;font-size:.87rem;font-weight:610;z-index:1;padding:5px;}
+ .specs {grid-column:1/-1;grid-row:4;}
+ .plan-this {align-self:start;}
+ .specs summary {width:fit-content;max-width:65%;padding-block:5px;}
+ .window-line {font-size:.87rem;margin:5px 0;}
+ .specs a {display:inline-block;margin:8px 0 0;font-size:.85rem;}
+ #context summary {padding:12px 0 0;font-weight:600;}
+ #close-gap {margin:10px 0;}
+ #article {margin:38px auto;}
+ .downloads {float:right;}
+ .chart-control {margin-top:14px;}
+ .chart-control summary {font-weight:550;}
+ #log>p,#history>p {max-width:74ch;}
+ #log>p:first-of-type,#history>p:first-of-type {font-size:.9rem;}
+}
+@media screen and (max-width:790px){
+ .hero p {max-width:33ch;}
+ .hero .land {width:43%;}
+ .switch button {padding:4px 12px;}
+ #project {margin-top:-12px;}
+ #matches {right:-194px;}
+}
+@media screen and (max-width:620px){
+ nav {justify-content:space-between;font-size:.8rem;gap:10px 6px;}
+ .wordmark {font-size:1rem;}
+ .hero {padding:22px 0 24px;}
+ .hero .land {position:absolute;width:38%;margin:0;bottom:0;}
+ .hero h1 {font-size:clamp(1.64rem,7.4vw,2.2rem);}
+ .hero p {font-size:.9rem;width:63%;margin-top:6px;}
+ #project {margin-top:12px;}
+ .lookup {flex-direction:column;align-items:stretch;gap:10px;}
+ .switch button {flex:1;min-height:33px;}
+ #quick {height:48px;padding-left:40px;}
+ .finder svg {left:12px;}
+ #matches {right:0;max-height:min(44vh,315px);}
+ #matches button,#examples button {gap:9px;font-size:.89rem;line-height:1.35;min-height:60px;}
+ #matches button {padding:10px;}
+ .subhead {margin-top:12px;}
+ .car-entry {gap:8px;grid-template-columns:minmax(0,1fr) auto 28px;}
+ .car-title h3 {font-size:1rem;line-height:1.3;}
+ .car-entry .remove {min-width:28px;min-height:38px;}
+ .range-label {font-size:.7rem;}
+ .forecast {font-size:1.37rem;}
+ .stats {font-size:.8rem;gap:3px 12px;}
+ .extras,.extras button {font-size:.81rem;}
+ .provenance {font-size:.77rem;}
+ .downloads {display:block;float:none;margin-bottom:12px;}
+}
+@media screen and (max-width:355px){
+ nav {font-size:.735rem;}
+ .hero .land {width:34%;}
+ .hero p {width:68%;}
+ #examples button,#matches button {font-size:.83rem;gap:6px;}
+ .plus {width:24px;height:24px;}
+}
+#drive details {border-top:1px solid var(--border);padding:10px 0;} #drive summary {font-weight:600;}
+@media screen {
+ main>section, #article, #nyland, #challenge {scroll-margin-top:200px;}
+ #project {scroll-margin-top:400px;}
+}
 </style>
 </head>
 <body id="top">
@@ -308,11 +419,10 @@ input:invalid:not(:focus):not(:placeholder-shown):not(:required) { border-color:
  <div class="frame">
   <nav aria-label="Main">
    <a class="wordmark" href="#top"><svg width="31" height="24" viewBox="0 0 31 24" aria-hidden="true"><g fill="none" stroke="#efcb76" stroke-width="3"><path d="M2 20L12 3H28M10 20L16 10H27M18 20L20 17H26"/></g></svg>EV Range Lab</a>
-   <a href="#project">Compare</a><a href="#plan">Plan</a><a href="#results">Tests</a><a href="#article">Research</a><a href="#log">Log a drive</a>
+   <a href="#project">Compare</a><a href="#plan">Plan</a><a href="#results">Tests</a><a href="#article">Research</a><a href="#log">Drive log</a>
   </nav>
-  <div class="hero"><div><h1>How far at 70 mph?</h1>
-   <p>Compare highway range, check a charging stop or look up the drive behind a number.</p>
-   <a href="#results">Browse 862 range results ↓</a></div>
+  <div class="hero"><div><h1>How far at <span id="headline-speed">70</span> mph?</h1>
+   <p>Pick a car to see its range. Add more to compare.</p></div>
    <svg viewBox="0 0 570 224" class="land" aria-hidden="true">
     <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#112c23"/><stop offset="1" stop-color="#61947c"/></linearGradient>
     <linearGradient id="fade"><stop stop-color="#112c23"/><stop offset="1" stop-color="#112c23" stop-opacity="0"/></linearGradient>
@@ -339,31 +449,37 @@ input:invalid:not(:focus):not(:placeholder-shown):not(:required) { border-color:
 
 <main>
   <section id="project" class="tool-section" aria-labelledby="compare-heading">
-  <div class="section-heading">
-    <div><h2 id="compare-heading">Compare EVs</h2><p>Add any number of cars. US forecasts use 70°F. Nyland estimates use the conditions reported for each pair.</p></div>
-    <label>Forecast speed<select id="speed"><option value="70">70 mph</option><option value="75">75 mph</option></select></label>
+  <h2 id="compare-heading" class="sr">Compare EVs</h2>
+  <div class="lookup">
+    <div class="finder">
+      <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></g></svg>
+      <input id="quick" type="search" role="combobox" aria-label="Find a car" aria-autocomplete="list" aria-expanded="false" aria-controls="matches" placeholder="Search by make or model" autocomplete="off" spellcheck="false">
+      <div id="matches" role="listbox" aria-label="Available cars" hidden></div>
+    </div>
+    <div class="switch" role="group" aria-label="Highway speed">
+      <button type="button" data-speed="70" aria-pressed="true">70 mph</button>
+      <button type="button" data-speed="75" aria-pressed="false">75 mph</button>
+    </div>
   </div>
-  <div class="toolbar">
-    <label class="quick">Filter vehicles<input id="quick" type="search" placeholder="Model or trim"></label>
-    <form id="add-car">
-      <label>Vehicle<select id="car-picker" required></select></label>
-      <button class="primary">Add car</button>
-    </form>
-    <button id="custom-car">Add custom car</button>
+  <p id="shortlist-status" class="sr" role="status"></p>
+  <div id="intro"><div class="subhead"><h3>Quick picks · estimated range</h3><button id="undo" hidden>Undo clear</button></div><div id="examples"></div></div>
+  <div id="selection" hidden>
+    <div class="subhead"><h3 id="chosen-title">Your comparison</h3><button id="clear" type="button">Clear all</button></div>
+    <div id="shortlist"></div>
+    <details id="context" hidden><summary></summary><div id="close-gap"></div></details>
   </div>
-  <p id="shortlist-status" class="muted" role="status"></p>
-  <div id="shortlist"></div>
-  <div id="close-gap" hidden></div>
+  <div class="extras"><a href="#results">Browse all tests →</a><button id="custom-car">Add custom car</button></div>
   <template id="entry">
     <div class="car-entry">
       <div class="car-title"><h3></h3><p class="provenance"></p></div>
-      <div class="car-metric"><span>Forecast</span><output class="forecast"></output><div class="meter" aria-hidden="true"><i></i></div></div>
-      <div class="car-metric"><span>80% → 10%</span><b class="window"></b></div>
-      <div class="car-metric"><span>EPA</span><b class="epa"></b></div>
-      <div class="car-metric"><span>Published range</span><b class="measured"></b></div>
-      <div class="actions"><a class="plan-this" href="#plan">Plan</a><button class="remove">Remove</button></div>
+      <div class="main-figure"><span class="range-label">Estimated range</span><output class="forecast"></output></div>
+      <button class="remove" title="Remove car">×</button>
+      <div class="meter" aria-hidden="true"><i></i></div>
+      <div class="stats"><span class="epa-line">EPA <b class="epa"></b></span><span class="measured-line">Tested <b class="measured"></b></span></div>
+      <a class="plan-this" href="#plan">Plan a trip →</a>
       <details class="specs">
-        <summary>Inputs and calculation</summary>
+        <summary>Details</summary>
+        <p class="window-line">80% to 10% charge · <b class="window"></b></p>
         <div class="fields">
           <label class="custom-name">Name<input name="name" type="text" maxlength="120" autocomplete="off"></label>
           <label>EPA range (mi)<input name="epa" type="number" min="0.01" step="any" required></label>
@@ -375,14 +491,14 @@ input:invalid:not(:focus):not(:placeholder-shown):not(:required) { border-color:
       </details>
     </div>
   </template>
-  <details id="input-help"><summary>Calculator assumptions and custom inputs</summary>
+  <details id="input-help"><summary>How estimates work</summary>
     <p>For matched Nyland runs, the calculator fits Wh/km against speed squared through the 90 and 120 km/h readings. It interpolates at 70 mph and extends slightly to 75 mph (120.7 km/h). Single runs show the reported range only. US EPA ratings apply to the US entries.</p>
     <p>US forecasts assume level roads, 70°F, sea-level air pressure, 90% drivetrain efficiency and 800 W of accessory use. The charge window is 70% of the full-range estimate. Presets use usable capacity when available and listed capacity otherwise.</p>
     <p>For a custom car, match the model year, wheels and drivetrain in the EPA file and use the target A, B and C coefficients in pounds-force and mph. <a href="https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy">EPA test-car files</a></p>
   </details>
 </section>
 <section id="plan" class="tool-section" aria-labelledby="plan-title">
- <div class="section-heading"><div><h2 id="plan-title">Plan a charging stop</h2><p>Try one highway leg with a US car or a custom build. Nyland’s measurements stay at their recorded conditions.</p></div><button type="button" id="restore">Reset</button></div>
+ <div class="section-heading"><div><h2 id="plan-title">Plan a charging stop</h2><p>Estimate your arrival charge for one highway leg.</p></div><button type="button" id="restore">Reset</button></div>
  <div class="plan-grid">
   <form id="leg" onsubmit="return false">
    <label>Vehicle<select id="vehicle"></select></label>
@@ -391,11 +507,14 @@ input:invalid:not(:focus):not(:placeholder-shown):not(:required) { border-color:
     <label>Speed (mph)<input id="cruise" type="number" min="40" max="85" value="70" required></label>
     <label>Start charge (%)<input id="start" type="number" min="1" max="100" value="80" required></label>
     <label>Reserve (%)<input id="reserve" type="number" min="0" max="99" value="10" required></label>
+   </div>
+   <details id="terrain"><summary>Weather, hills and cabin power</summary>
+    <div class="settings">
     <label>Outside (°F)<input id="temp" type="number" min="-30" max="120" value="70" required></label>
     <label>Headwind (mph)<input id="wind" type="number" min="-35" max="35" value="0" required></label>
    </div>
    <p class="hint">Use a negative wind speed for a tailwind.</p>
-   <details id="terrain"><summary>Altitude, elevation and cabin power</summary>
+
     <div class="settings">
      <label>Mean altitude (ft)<input id="alt" type="number" min="-1000" max="15000" value="0" required></label>
      <label>Net climb (ft)<input id="rise" type="number" min="-16000" max="16000" value="0" required></label>
@@ -404,11 +523,11 @@ input:invalid:not(:focus):not(:placeholder-shown):not(:required) { border-color:
     </div><p class="hint">Include people and cargo. Use negative climb for a descent. Enter average heating or AC demand above the base 0.8 kW.</p>
    </details>
   </form>
-  <div class="readout"><div id="verdict" role="status"></div><div id="profile"></div></div>
+  <div class="readout"><div id="verdict" role="status"></div><details class="chart-control"><summary>Range by speed and temperature</summary><div id="profile"></div></details></div>
  </div>
  <p class="hint">Looking for winter data? <a href="winter.html">Explore cold-weather tests and try the winter calculator.</a></p>
  <details class="method"><summary>How the planner works</summary>
- <p>The starting point is the 70 mph forecast. Energy use here is battery capacity divided by that calibrated range, adjusted for conditions. The comparison above also shows the raw road-load calculation. The 20-mile example is a sensitivity check with no probability attached. The planner scales it by the change in road-load energy per mile. Air pressure follows the standard atmosphere at the mean altitude. Temperature changes air density, and along-road wind changes the airspeed in the quadratic term. That term also captures some rolling resistance, so the wind effect is approximate.</p>
+ <p>The starting point is the 70 mph forecast. Energy use here is battery capacity divided by that calibrated range, adjusted for conditions. The Compare tab also shows the raw road-load calculation. The 20-mile example is a sensitivity check with no probability attached. The planner scales it by the change in road-load energy per mile. Air pressure follows the standard atmosphere at the mean altitude. Temperature changes air density, and along-road wind changes the airspeed in the quadratic term. That term also captures some rolling resistance, so the wind effect is approximate.</p>
  <p>Temperature alone leaves cabin power and usable capacity unchanged. Try extra HVAC power separately. A net climb adds m × g × height divided by 90% efficiency. For a descent the estimate credits 65% of potential energy. Distance estimates assume the same average grade continues. Short hills, traffic, towing, changing winds and battery temperature can all change the result.</p>
  <p>Conditions other than the 70°F reference are experimental. The 70 and 75 mph forecasts have road-test comparisons. Other speeds are extrapolations. Use the car’s navigation and check the charger before relying on a stop.</p>
  </details>
@@ -443,7 +562,8 @@ input:invalid:not(:focus):not(:placeholder-shown):not(:required) { border-color:
   <noscript><p>Enable JavaScript for the comparison and test browser. The analysis and downloads are available below.</p></noscript>
   <section id="log" class="tool-section" aria-labelledby="log-title">
  <h2 id="log-title">Log a drive</h2>
- <p>One uninterrupted leg per entry. Repeats on the same route are especially useful. Leave your name, VIN, exact location and license plate out.</p>
+ <p><a href="#history">Plot saved drives →</a></p>
+ <p>Enter one uninterrupted leg. Include battery readings to plot efficiency later. Leave out personal details.</p>
  <form id="drive"><fieldset disabled>
   <div class="logfields">
    <label>Year, model and trim<input name="vehicle" maxlength="90" required placeholder="2026 Vistiq Sport AWD"></label>
@@ -454,16 +574,22 @@ input:invalid:not(:focus):not(:placeholder-shown):not(:required) { border-color:
    <label>Ambient (°F)<input name="temp" type="number" min="-60" max="140" required></label>
    <label>Start charge (%)<input name="start" type="number" min="0" max="100" step="any" required></label>
    <label>End charge (%)<input name="end" type="number" min="0" max="100" step="any" required></label>
+  </div>
+  <details id="energy-fields"><summary>Battery and efficiency readings (optional)</summary>
+  <div class="logfields">
    <label>Battery used (kWh)<input name="kwh" type="number" min="0.01" max="400" step="any"></label>
    <label>Energy source<select name="source"><option value="">No reading</option><option>Battery monitor</option><option>Trip computer</option></select></label>
    <label>Usable pack (kWh)<input name="pack" type="number" min="1" max="400" step="any"></label>
    <label>Displayed mi/kWh<input name="display" type="number" min=".1" max="20" step="any"></label>
+  </div></details>
+  <details><summary>Tires, route and notes (optional)</summary>
+  <div class="logfields">
    <label>Tires and wheels<input name="tires" maxlength="70"></label>
    <label>Pressure (psi)<input name="psi" type="number" min="5" max="120"></label>
    <label>Anonymous route ID<input name="route" maxlength="35" placeholder="e.g. Loop A"></label>
    <label>End of leg<select name="endpoint"><option>Normal stop</option><option>Speed began to fall</option><option>Indicated zero</option><option>Stopped moving</option></select></label>
   </div>
-  <label>Conditions and notes<input name="notes" placeholder="Wind, traffic, rain, direction, preconditioning, cabin heat, odometer …" maxlength="300"></label>
+  <label>Conditions and notes<input name="notes" placeholder="Wind, traffic, rain, direction, preconditioning, cabin heat, odometer …" maxlength="300"></label></details>
   <button class="primary">Check drive</button></fieldset>
  </form>
  <div id="check-message" role="status"></div>
@@ -472,6 +598,7 @@ input:invalid:not(:focus):not(:placeholder-shown):not(:required) { border-color:
 </section>
 <section id="history" class="tool-section" aria-labelledby="history-heading">
  <h2 id="history-heading">Your efficiency by temperature</h2>
+ <p><a href="#log">← Log a drive</a></p>
  <p>Choose one or more CSVs saved from the drive log. Each point is one drive with a battery energy reading. Switch cars or filter by average speed to compare similar trips.</p>
  <label>Open drive logs on this device<input type="file" id="logs" accept=".csv,text/csv" multiple></label>
  <div id="load-result" role="status"></div>
@@ -488,7 +615,7 @@ input:invalid:not(:focus):not(:placeholder-shown):not(:required) { border-color:
 </section>
 
   <article id="article">
-    <p class="byline">Anuj Tewari · <a href="https://anujtewari.net/ev-range-lab/">EV Range Lab</a></p>
+    <p class="byline"><a class="downloads" href="#research">Data and downloads ↓</a> Anuj Tewari · <a href="https://anujtewari.net/ev-range-lab/">EV Range Lab</a></p>
     <h1 id="how-far-will-it-go-at-70-mph">How far will it go at 70 mph?</h1>
 <p>Across 25 highway tests outside Out of Spec, my formula missed by <strong>17.6 miles</strong> on average. The combined EPA rating missed by <strong>22.9 miles</strong>. EPA was closer on <strong>13 of the 25 drives</strong>.</p>
 <p>The Silverado is what got me started. Two Silverado EV work trucks in Out of Spec’s 70 mph spreadsheet wore the same listed 18-inch Bridgestone tires. The 4WT did 434 miles. The 3WT did 329. How much of that 105-mile difference was the battery?</p>
@@ -731,9 +858,9 @@ Highway forecast = √(305 × 248) ≈ <strong>275 mi</strong></p>
     BN: 'Bjørn Nyland',
   };
   const sources = Object.keys(publishers);
-  const speed = byId('speed');
+  const speed = {value:'70'};
   const shortlist = byId('shortlist');
-  const picker = byId('car-picker');
+
   const status = byId('shortlist-status');
   const fields = ['epa', 'battery', 'a', 'b', 'c'];
   const storageKey = 'ev-range-lab-shortlist-v1';
@@ -750,37 +877,152 @@ Highway forecast = √(305 × 248) ≈ <strong>275 mi</strong></p>
     return link;
   }
 
-  for (const source of sources) {
-    if (source !== 'BN') byId('publisher').add(new Option(publishers[source], source));
-    const group = document.createElement('optgroup');
-    group.label = publishers[source];
-    records.filter(record => record.publisher === source)
-      .sort((first, second) => first.name.localeCompare(second.name))
-      .forEach(record => {
-        const label = source === 'BN'
-          ? record.name + ' · ' + record.speed + ' km/h · ' + record.temp + '°C · row ' + record.row
-          : record.name;
-        group.append(new Option(label, record.id));
-      });
-    picker.append(group);
+  for(const source of sources) if(source!=='BN')byId('publisher').add(new Option(publishers[source],source));
+    const quick=byId('quick'),matches=byId('matches'),examples=byId('examples');
+  const picks=['OOS80','CD68','CD18','OOS76','OOS45'];
+  const speedButtons=document.querySelectorAll('[data-speed]');
+  const simplify=s=>s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g,'');
+  const index=records.map(record=>({
+    record, text:simplify(record.name+' '+publishers[record.publisher]+(record.publisher==='OOS'?' oos':'')+
+      (record.name.includes('Chevrolet')?' chevy':'')),
+    priority:picks.includes(record.id)?0:record.publisher!=='BN'?1:record.pair?2:3
+  })).sort((a,b)=>a.priority-b.priority||b.record.name.localeCompare(a.record.name,undefined,{numeric:true}));
+  let current=-1;
+  function closeList(){
+    matches.hidden=true;
+    quick.setAttribute('aria-expanded','false');
+    quick.removeAttribute('aria-activedescendant');
+    current=-1;
+  }
+  function pick(record){
+    if(active.has(record.id))return;
+    quick.value='';
+    quick.blur();
+    closeList();
+    const entry=addEntry(record);
+    syncList(record.name+' added. '+active.size+' selected.');
+    entry.setAttribute('tabindex','-1');
+    entry.focus({preventScroll:true});
+    entry.scrollIntoView({block:'nearest'});
+  }
+  function optionFor(record,suggestion){
+    const button=document.createElement('button');
+    button.type='button';
+    const name=document.createElement('span');
+    name.textContent=record.name.replaceAll("''",'"');
+    const plus=document.createElement('span');
+    plus.className='plus';plus.textContent='+';plus.setAttribute('aria-hidden','true');
+    const miles=document.createElement('strong');
+    const nyland=record.publisher==='BN';
+    const value=nyland ? nylandEstimate(record) : forecastRange(record.epa,record.battery,record.a,record.b,record.c,+speed.value);
+    miles.textContent=Number.isFinite(value)?formatMiles(Math.round(value)):'';
+    if(!suggestion){
+      const note=document.createElement('small');
+      note.textContent=nyland ? 'Nyland · '+record.speed+' km/h · '+record.temp+'°C · '+(record.pair?'Paired estimate':'Test only')+' · #'+record.row :
+        publishers[record.publisher]+' · tested at '+record.speed+' mph';
+      name.append(note);
+      button.id='match-'+record.id;
+      button.setAttribute('role','option');
+      button.setAttribute('aria-selected','false');
+      button.tabIndex=-1;
+      button.addEventListener('mousedown',event=>event.preventDefault());
+    }
+    button.append(name,miles,plus);
+    button.onclick=()=>pick(record);
+    return button;
+  }
+  function searchCars(){
+    const words=quick.value.trim().split(/\s+/).map(simplify).filter(Boolean);
+    const found=index.filter(({record,text})=>!active.has(record.id)&&words.every(word=>text.includes(word)));
+    closeList();
+    matches.replaceChildren();
+    for(const {record} of found.slice(0,40))matches.append(optionFor(record,false));
+    if(!found.length || found.length>40){
+      const message=document.createElement('p');
+      message.textContent=found.length?'Keep typing to narrow '+found.length+' matches.':'No more matches. Try another model or add a custom car.';
+      matches.append(message);
+    }
+    matches.hidden=false;
+    matches.scrollTop=0;
+    quick.setAttribute('aria-expanded','true');
+    status.textContent=found.length+' matches';
+  }
+  quick.onfocus=quick.oninput=searchCars;
+  quick.onclick=()=>{if(matches.hidden)searchCars();};
+  quick.onkeydown=event=>{
+    if(event.key==='Escape'&&!matches.hidden){event.preventDefault();closeList();return;}
+    if(event.key==='Tab'){closeList();return;}
+    if(!['ArrowDown','ArrowUp','Enter'].includes(event.key)||event.isComposing)return;
+    event.preventDefault();
+    if(matches.hidden)searchCars();
+    const items=matches.querySelectorAll('button');
+    if(!items.length)return;
+    if(event.key==='Enter'){items[Math.max(current,0)].click();return;}
+    items[current]?.setAttribute('aria-selected','false');
+    current=event.key==='ArrowDown'?(current+1)%items.length:(current<=0?items.length-1:current-1);
+    items[current].setAttribute('aria-selected','true');
+    quick.setAttribute('aria-activedescendant',items[current].id);
+    items[current].scrollIntoView({block:'nearest'});
+  };
+  document.addEventListener('pointerdown',e=>{if(!e.target.closest('.finder'))closeList();});
+  document.addEventListener('focusin',e=>{if(!e.target.closest('.finder'))closeList();});
+  function updateFinder(estimates){
+    byId('intro').hidden=!!active.size;
+    byId('selection').hidden=!active.size;
+    byId('headline-speed').textContent=speed.value;
+    byId('chosen-title').textContent=active.size===1?'Your car':'Your comparison';
+    quick.placeholder=active.size?'Add another car':'Search by make or model';
+    for(const b of speedButtons)b.setAttribute('aria-pressed',b.dataset.speed===speed.value);
+    if(active.size)byId('undo').hidden=true;
+    if(!active.size)examples.replaceChildren(...picks.map(k=>optionFor(tests.get(k),true)));
+    const context=byId('context');
+    context.hidden=byId('close-gap').hidden;
+    const both=estimates.length===2&&estimates.every(e=>e.spec&&e.miles>0);
+    const gap=both?Math.abs(estimates[0].miles-estimates[1].miles):0;
+    context.querySelector('summary').textContent=both?
+      (gap<1?'Less than a mile apart':Math.round(gap)+' miles apart')+' · '+(gap<10?'Too close to call':'How often does the order change?'):
+      'How to read this comparison';
+  }
+  for(const b of speedButtons)b.onclick=()=>{
+    speed.value=b.dataset.speed;
+    if(active.has(choice.value))byId('cruise').value=speed.value;
+    updateEstimates();save();
+    status.textContent='Estimates at '+speed.value+' mph';
+  };
+  let cleared=null;
+  byId('clear').onclick=()=>{
+    cleared=[...active];
+    active.clear();shortlist.replaceChildren();
+    quick.value='';closeList();
+    syncList('Comparison cleared.');
+    byId('undo').hidden=false;
+  };
+  byId('undo').onclick=()=>{
+    if(!cleared)return;
+    for(const [key,item] of cleared)if(!active.has(key)){
+      active.set(key,item);shortlist.append(item.entry);
+    }
+    cleared=null;byId('undo').hidden=true;
+    syncList('Comparison restored.');
+  };
+  function showSection(){
+    closeList();
+    const key=location.hash.slice(1);
+    const target=byId(key);
+    const section=target?.closest('main>section,main>article,main>footer')?.id||'project';
+    const visible=section==='research'?'article':section;
+    document.body.dataset.view=visible;
+    for(const panel of document.querySelectorAll('main>section,main>article,main>footer')){
+      panel.classList.toggle('inactive',panel.id!==visible&&!(visible==='article'&&panel.id==='research'));
+    }
+    for(const link of document.querySelectorAll('nav a:not(.wordmark)')){
+      if(link.hash==='#'+(visible==='history'?'log':visible))link.setAttribute('aria-current','page');
+      else link.removeAttribute('aria-current');
+    }
+    if(visible==='article'&&target&&key!=='article')target.scrollIntoView();
+    else window.scrollTo(0,0);
   }
 
-  function filterPicker() {
-    const terms = byId('quick').value.toLowerCase().trim().split(/\s+/);
-    let first;
-    for (const option of picker.options) {
-      option.hidden = !terms.every(t => option.text.toLowerCase().includes(t));
-      if (!option.disabled && !option.hidden && !first) first = option;
-    }
-    for (const group of picker.children) group.hidden = ![...group.children].some(x => !x.hidden);
-    if (!first || !picker.selectedOptions[0] || picker.selectedOptions[0].hidden || picker.selectedOptions[0].disabled) picker.value=first?.value || '';
-    picker.disabled = !first;
-    byId('add-car').querySelector('button').disabled = !first;
-  }
-  byId('quick').addEventListener('input', () => {
-    filterPicker();
-    status.textContent=picker.disabled?'No more matches. Clear the filter or add a custom vehicle.':active.size+' selected.';
-  });
   function save() {
     const cars = [...active.values()].map(({entry, record}) => record ? {id: record.id} : {
       custom: Object.fromEntries([...entry.querySelectorAll('input')].map(input => [input.name, input.value])),
@@ -860,6 +1102,12 @@ Highway forecast = √(305 × 248) ≈ <strong>275 mi</strong></p>
       entry.querySelector('.window').textContent = valid ? formatMiles(Math.round(estimate * 0.7)) : '—';
       entry.querySelector('.epa').textContent = Number.isFinite(epa) && epa > 0 ? formatMiles(epa) : '—';
       entry.querySelector('.specs').toggleAttribute('data-incomplete', !valid && !nyland);
+      entry.querySelector('.epa-line').hidden=nyland;
+      entry.querySelector('.measured-line').hidden=!record;
+      entry.querySelector('.window-line').hidden=!valid;
+      entry.querySelector('.meter').hidden=!valid;
+      entry.querySelector('.range-label').textContent=nyland&&!valid?'Reported range':speed.value+' mph estimate';
+      if(nyland&&!valid)entry.querySelector('.forecast').textContent=formatMiles(Math.round(record.miles));
       const planLink=entry.querySelector('.plan-this');
       planLink.hidden=nyland||!valid;
       if (!nyland) {
@@ -870,6 +1118,7 @@ Highway forecast = √(305 × 248) ≈ <strong>275 mi</strong></p>
       estimates.push({key,entry,record,spec,name:entry.querySelector('h3').textContent,miles: valid ? estimate : 0});
     }
     refreshPlanning(estimates);
+    updateFinder(estimates);
     const longest = estimates.reduce((max, {miles}) => Math.max(max, miles), 1);
     for (const {entry, miles} of estimates) {
       entry.querySelector('.meter i').style.width = (miles / longest * 100) + '%';
@@ -877,13 +1126,7 @@ Highway forecast = √(305 × 248) ≈ <strong>275 mi</strong></p>
   }
 
   function syncList(message = '') {
-    for (const option of picker.options) option.disabled = active.has(option.value);
-    const available = [...picker.options].find(option => !option.disabled);
-    if (active.has(picker.value) || !picker.value) picker.value = available?.value ?? '';
-    picker.disabled = !available;
-    byId('add-car').querySelector('button').disabled = !available;
     status.textContent = message || (active.size ? active.size + (active.size === 1 ? ' car selected' : ' cars selected') : 'Add a car above or choose one from the test results.');
-    filterPicker();
     updateEstimates();
     renderResults();
     save();
@@ -906,8 +1149,9 @@ Highway forecast = √(305 × 248) ≈ <strong>275 mi</strong></p>
       specs.querySelector('summary').textContent = 'Test conditions and data';
       showNotes(specs, nylandNotes(record));
     } else if (record) {
-      entry.querySelector('h3').textContent = record.name;
-      entry.querySelector('.provenance').append(sourceLink(record));
+      entry.querySelector('h3').textContent = record.name.replaceAll("''",'"');
+      specs.append(sourceLink(record));
+      entry.querySelector('.provenance').remove();
       entry.querySelector('.measured').textContent = formatMiles(record.miles) + ' / ' + record.speed + ' mph';
       entry.querySelector('.measured').title = 'Measured at ' + record.speed + ' mph';
       entry.querySelector('.custom-name').hidden = true;
@@ -916,7 +1160,8 @@ Highway forecast = √(305 × 248) ≈ <strong>275 mi</strong></p>
         input.readOnly = true;
       });
     } else {
-      entry.querySelector('.provenance').textContent = 'Custom entry';
+      entry.querySelector('.provenance').remove();
+      specs.querySelector('summary').textContent='Edit car';
       entry.querySelector('.measured').textContent = '—';
       specs.open = true;
       inputs.forEach(input => { input.value = custom[input.name] ?? ''; });
@@ -955,26 +1200,10 @@ Highway forecast = √(305 × 248) ≈ <strong>275 mi</strong></p>
     return entry;
   }
 
-  byId('add-car').addEventListener('submit', event => {
-    event.preventDefault();
-    const record = tests.get(picker.value);
-    if (record && addEntry(record)) {
-      byId('quick').value='';
-      syncList(record.name + ' added. ' + active.size + ' in comparison.');
-      if (picker.disabled) byId('custom-car').focus();
-    }
-  });
-
   byId('custom-car').addEventListener('click', () => {
     const entry = addEntry(null);
     syncList('Custom vehicle added. Enter its EPA rating, battery size and road-load coefficients.');
     entry.querySelector('[name="name"]').focus();
-  });
-
-  speed.addEventListener('change', () => {
-    updateEstimates();
-    save();
-    status.textContent = 'Forecasts updated for ' + speed.value + ' mph.';
   });
 
   const search = byId('search');
@@ -1155,6 +1384,7 @@ Highway forecast = √(305 × 248) ≈ <strong>275 mi</strong></p>
           resultsBody.rows[index]?.querySelector('button')?.focus();
         } else {
           window.location.hash = 'project';
+          showSection();
           active.get(record.id).entry.querySelector('.remove').focus();
         }
       });
@@ -1180,12 +1410,20 @@ Highway forecast = √(305 × 248) ≈ <strong>275 mi</strong></p>
     });
   }
   function syncHash() {
+    showSection();
+
     const key = location.hash.slice(1);
     if (!Object.hasOwn(series, key)) return;
     if (mode !== key) selectSeries(key);
-    if (key !== 'results') byId('results').scrollIntoView();
+
   }
   window.addEventListener('hashchange', syncHash);
+  document.querySelector('nav').addEventListener('click',event=>{
+    const link=event.target.closest('a');
+    if(link&&link.hash===location.hash&&!event.ctrlKey&&!event.metaKey){
+      event.preventDefault();syncHash();
+    }
+  });
   for (const element of [search, testSpeed, publisher, order, climate]) {
     element.addEventListener('input', () => {
       page = 0;
@@ -1210,6 +1448,7 @@ Highway forecast = √(305 × 248) ≈ <strong>275 mi</strong></p>
     byId('cruise').value=speed.value;
     estimateLeg();
   }
+  let priorCars=[];
   function refreshPlanning(estimates){
     const previous=choice.value;
     const cars=estimates.filter(e=>e.spec && e.miles>0);
@@ -1246,7 +1485,10 @@ Highway forecast = √(305 × 248) ≈ <strong>275 mi</strong></p>
     [...data.us].sort((a,b)=>a.name.localeCompare(b.name)).forEach(r=>{
       if(!planCars.has(r.id))option(r.id,r.name+' · '+publishers[r.publisher],r);
     });
-    choice.value=planCars.has(previous)?previous:'CD18';
+    const removed=priorCars.includes(previous)&&!cars.some(e=>e.key===previous);
+    if(cars.length&&(!priorCars.length||removed))setVehicle(cars[0].key);
+    else choice.value=planCars.has(previous)?previous:(cars[0]?.key||'CD18');
+    priorCars=cars.map(e=>e.key);
     estimateLeg();
   }
   function costs(s,x,v,t){
@@ -1478,8 +1720,6 @@ Highway forecast = √(305 × 248) ≈ <strong>275 mi</strong></p>
       if (tests.has(item?.id)) addEntry(tests.get(item.id));
       else if (item?.custom && typeof item.custom === 'object') addEntry(null, item.custom);
     }
-  } else {
-    for (const id of ['OOS45', 'OOS49']) addEntry(tests.get(id));
   }
   const initial = location.hash.slice(1);
   selectSeries(Object.hasOwn(series, initial) ? initial : 'results');
