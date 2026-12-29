@@ -1,79 +1,14 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>How much EV range do you lose in winter? | EV Range Lab</title>
-<meta name="description" content="Compare winter highway tests and see how much range five EVs lost at 20°F with cabin heating on and off. Learn where cold-weather forecasts fall short.">
-<link rel="canonical" href="https://anujtewari.net/ev-range-lab/winter.html">
-<style>
-*{box-sizing:border-box}body{margin:0;background:#f8f7f1;color:#152f37;font:17px/1.58 system-ui,sans-serif}
-main{max-width:800px;margin:auto;padding:30px 25px 80px}header{display:flex;justify-content:space-between;align-items:baseline;gap:10px;border-bottom:2px solid;padding:0 0 14px;font-weight:740}
-small,footer,.note{font-size:14px;color:#4d666a}h1,h2{font:normal 52px/1.07 Georgia,serif;letter-spacing:-.035em;margin:30px 0 18px}h2{font-size:34px;margin-top:45px}
-.lead{font:23px/1.45 Georgia,serif}a{color:#006c68;text-underline-offset:3px}table{font-variant-numeric:tabular-nums;width:100%;border-collapse:collapse;font-size:15px}
-td,th{text-align:right;border-bottom:1px solid #cad5d1;padding:10px 3px}th:first-child,td:first-child{text-align:left}
-th{font-size:13px}section{border-top:1px solid #8ca8a4;margin-top:36px}section h2{margin-top:25px}
-.box{background:#e3eee9;padding:22px;border-radius:10px;margin:20px 0}.chart{display:grid;grid-template-columns:1fr 75px;gap:4px 14px;font-size:15px;align-items:center;margin:14px 0}
-.chart b{grid-row:span 2;font:24px Georgia;text-align:right}.bar{background:#809598;height:12px;border-radius:2px}.green{background:#09736b}
-input,select{width:100%;max-width:100%;display:block;border:1px solid #83a3a0;background:#fff;color:#142f37;font:16px system-ui;padding:9px;border-radius:5px;margin-top:4px}
-label{font-size:14px;font-weight:600;display:block}#fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:15px 0}
-output{display:block;background:#143942;color:#fff;padding:18px;border-radius:6px;font-size:16px}output b{color:#9ee8cd;font-size:27px}
-footer{margin-top:40px;padding-top:16px;border-top:1px solid #acbdb6}
-@media(max-width:560px){main{padding:20px 16px 52px}h1{font-size:42px}h2{font-size:31px}body{font-size:16px}.lead{font-size:21px}.box{padding:14px}td,th{font-size:12px}#fields{grid-template-columns:repeat(2,minmax(0,1fr))}header small{font-size:11px}.chart{font-size:14px}}
-</style>
-<main><header><a href="https://anujtewari.net/ev-range-lab/">EV Range Lab</a> <small>Winter driving &nbsp; / &nbsp; Research note</small></header>
-<h1>What winter costs an EV</h1>
-<p class="lead">At 90 km/h, a BYD Sealion 7 used 189 Wh/km at 15°C and 225 Wh/km at −7°C. That’s an extra 36 Wh per kilometre. What happens at 120 km/h?</p>
-<p>On the warmer run at 120 km/h, Bjørn Nyland measured 259 Wh/km. Add the same 36 and you get <strong>295 Wh/km</strong>. He measured <strong>296</strong>. Carry over the 19% increase instead and you get 308. The tires changed between seasons, so that extra energy includes more than temperature.</p>
-<h2>Does it work on other cars?</h2>
-<p>We took eight configurations with dry-road tests at both speeds in two temperature bands. We hid the colder 120 km/h reading and predicted it three ways. The last two methods get an extra piece of information, the same car’s cold-weather change at 90 km/h.</p>
-<div class="box"><strong>Average absolute error at 120 km/h</strong><br><small>Wh/km · shorter bars mean smaller errors</small>
-<div class="chart"><span>Percentage from other makes</span><b>10.69</b><div class="bar" style="width:85.7%"></div></div>
-<div class="chart"><span>This car’s percentage change</span><b>12.47</b><div class="bar" style="width:100%"></div></div>
-<div class="chart"><span>This car’s extra Wh/km</span><b>5.77</b><div class="bar green" style="width:46.3%"></div></div></div>
-<p>Adding Wh/km beat the common percentage in five of eight cases. On the six configurations with matching tire names and wheel sizes across seasons, the errors were 5.69 versus 10.45 Wh/km. Allowing reported battery capacity to differ by up to 5% within a speed pair expanded the sample to eleven. The errors were 5.34 versus 9.64.</p>
-<p class="note">Four of the eight configurations were Teslas, including two wheel-cover settings on a Model S Plaid. These are paired observations from the same testing program. They do not establish a 46% improvement in US highway range predictions.</p>
-<section><h2>What if you only have the specs?</h2>
-<p>We took the original range forecast and added either a common percentage loss per degree or a common extra power demand per degree. We held each manufacturer group out while calibrating both adjustments.</p>
-<table><thead><tr><th>Mean absolute miss</th><th>Original</th><th>Percentage</th><th>Extra power</th></tr></thead>
-<tbody><tr><td>61 Out of Spec tests</td><td>20.10 mi</td><td>19.25 mi</td><td>19.18 mi</td></tr>
-<tr><td>12 InsideEVs tests</td><td>19.47 mi</td><td>12.29 mi</td><td>12.71 mi</td></tr></tbody></table>
-<p>The two weather models finished within half a mile of each other. The independent sample bottoms out at 40°F. Neither result tells us how far an unfamiliar car will travel at 10°F.</p></section>
-<section><h2>Heating accounts for much of the loss</h2>
-<p>AAA tested five EVs on a highway dynamometer cycle at 20°F, with climate control disabled and with the cabin set to 72°F. Both columns show range lost relative to 75°F with climate control off.</p>
-<table><thead><tr><th>Vehicle</th><th>Off</th><th>On</th><th>Difference</th></tr></thead><tbody><tr><td>2018 BMW i3s</td><td>15.9%</td><td>35.2%</td><td>19.2 pp</td></tr><tr><td>2018 Chevrolet Bolt</td><td>7.4%</td><td>32.4%</td><td>25.0 pp</td></tr><tr><td>2018 Nissan Leaf</td><td>7.0%</td><td>21.3%</td><td>14.2 pp</td></tr><tr><td>2017 Tesla Model S 75D</td><td>8.9%</td><td>29.0%</td><td>20.1 pp</td></tr><tr><td>2017 Volkswagen e-Golf</td><td>2.8%</td><td>18.5%</td><td>15.7 pp</td></tr></tbody></table>
-<p>Average range loss rose from 8.4% to 27.3%, a difference of 18.9 percentage points. BMW and Nissan used heat pumps with resistive backup. The remaining three cars used resistive heat. The groups overlap, and five older models cannot settle the heat-pump question for modern cars.</p>
-<p class="note">AAA’s highway cycle varies in speed. These percentages apply to that lab protocol. Applying them directly to steady 70 mph driving would be an extrapolation.</p></section>
-<section><h2>How long has the heater been running?</h2>
-<p>In Michigan, two 2013 Leafs had 84 qualifying trips at 40°F or colder lasting at least six minutes. Heater and compressor power averaged <strong>1.82 kW</strong> in the first three recorded minutes and <strong>1.24 kW</strong> in the last three. The early reading was higher on 69 trips. The difference persisted when we used five-minute windows.</p>
-<p>The logger often picked up a moving car. We can see demand falling during a drive, but we cannot tell how much energy went into warming a parked car.</p>
-<p>Across 318 trips in three Leafs, we held out one vehicle at a time. Given the measured speed profile and weather, average trip energy error was 208 Wh. Adding initial battery percentage brought it to 193 Wh. Including duration and both temperature interactions brought it to 184 Wh. When we held out eight-week periods instead, initial charge alone did best at 151 Wh against 160 Wh. Two cars supplied 312 of the 318 trips.</p>
-<p>We also held out entire 10°F bands from a Mach-E owner’s 45 trips. Adding starting charge and its interaction with cold reduced the error in battery use from 2.88 to 1.92 percentage points. Error in dashboard efficiency rose from 0.167 to 0.180 mi/kWh. Starting charge is part of the battery-use calculation and may also reflect direction or preconditioning. That makes it risky to interpret as a physical efficiency gain.</p></section>
-<section><h2>Try the calculation</h2>
-<p>Choose a measured example or enter your own readings. The estimate adds the extra energy per kilometre seen at 90 km/h to the warmer 120 km/h reading, scaled for the temperature difference. The two speeds are about 56 and 75 mph.</p>
-<div class="box"><label>Example<select id="example"></select></label>
-<div id="fields"></div><output id="result" aria-live="polite"></output>
-<p class="note">Use comparable tires, roads and HVAC settings. The result estimates energy consumption. A winter range estimate also needs usable battery energy at that temperature.</p></div></section>
-<footer>Sources &nbsp; <a href="https://docs.google.com/spreadsheets/d/1V6ucyFGKWuSQzvI8lMzvvWJHrBS82echMVJH37kwgjE/edit">Bjørn Nyland</a> · <a href="https://www.aaa.com/AAA/common/AAR/files/AAA-Electric-Vehicle-Range-Testing-Report.pdf">AAA, pp. 33 and 59–66</a> · <a href="https://github.com/gsoh/VED">Vehicle Energy Dataset</a> · <a href="https://www.macheforum.com/site/posts/562007/">Mach-E trip log</a> · <a href="https://anujtewari.net/ev-range-lab/">EV Range Lab</a><p>Exploratory analysis. The downloadable research package includes inputs, individual predictions, methods and checks. The 70 and 75 mph reference forecasts are unchanged. <a href="research.zip">Download the research files</a>.</p></footer></main>
-<script>
-const cases=[{"car":"2021 Tesla Model 3 SR+","make":"Tesla","cold_row90":131,"mild_row90":143,"c90":11.0,"w90":24.0,"c120":10.0,"w120":22.0,"cold90":130.0,"mild90":128.0,"cold120":180.0,"mild120":172.0,"slope90":0.0011926,"slope120":0.0037885,"common":191.5435184,"vehicle":174.4792867,"fixed_watts":173.3846154,"per_km":173.8461538,"common_add":202.1666667,"same_tires":true},{"car":"BYD Sealion 7 93 kWh AWD","make":"BYD","cold_row90":537,"mild_row90":594,"c90":-7.0,"w90":15.0,"c120":-7.0,"w120":15.0,"cold90":225.0,"mild90":189.0,"cold120":296.0,"mild120":259.0,"slope90":0.0079252,"slope120":0.0060696,"common":309.9524908,"vehicle":308.3333333,"fixed_watts":286.0,"per_km":295.0,"common_add":304.4171795,"same_tires":false},{"car":"Hyundai Ioniq 28 kWh","make":"Hyundai","cold_row90":389,"mild_row90":391,"c90":-23.0,"w90":-12.0,"c120":-23.0,"w120":-12.0,"cold90":206.0,"mild90":169.0,"cold120":246.0,"mild120":215.0,"slope90":0.017998,"slope120":0.0122449,"common":233.6071203,"vehicle":262.0710059,"fixed_watts":242.75,"per_km":252.0,"common_add":236.4585897,"same_tires":true},{"car":"MG4 XPower","make":"MG","cold_row90":401,"mild_row90":399,"c90":-24.0,"w90":-12.0,"c120":-24.0,"w120":-12.0,"cold90":263.0,"mild90":217.0,"cold120":340.0,"mild120":297.0,"slope90":0.0160214,"slope120":0.0112678,"common":325.5294818,"vehicle":359.9585253,"fixed_watts":331.5,"per_km":343.0,"common_add":319.4911888,"same_tires":true},{"car":"Nio EL6 100 kWh","make":"Nio","cold_row90":393,"mild_row90":395,"c90":-11.0,"w90":-3.0,"c120":-11.0,"w120":-3.0,"cold90":249.0,"mild90":213.0,"cold120":330.0,"mild120":302.0,"slope90":0.0195201,"slope120":0.0110832,"common":321.0901572,"vehicle":353.0422535,"fixed_watts":329.0,"per_km":338.0,"common_add":317.0607925,"same_tires":true},{"car":"Nissan Leaf 62 kWh","make":"Nissan","cold_row90":118,"mild_row90":41,"c90":-10.0,"w90":24.0,"c120":-12.0,"w120":24.0,"cold90":196.0,"mild90":151.0,"cold120":271.0,"mild120":220.0,"slope90":0.0076716,"slope120":0.0057914,"common":295.4516317,"vehicle":289.9781553,"fixed_watts":255.7352941,"per_km":267.6470588,"common_add":295.2735664,"same_tires":false},{"car":"Tesla Model 3 Performance","make":"Tesla","cold_row90":33,"mild_row90":223,"c90":5.0,"w90":20.0,"c120":5.0,"w120":20.0,"cold90":171.0,"mild90":147.0,"cold120":218.0,"mild120":197.0,"slope90":0.0100821,"slope120":0.0067528,"common":225.3668286,"vehicle":229.1632653,"fixed_watts":215.0,"per_km":221.0,"common_add":234.7083333,"same_tires":false},{"car":"Tesla Model S LR Palladium","make":"Tesla","cold_row90":297,"mild_row90":331,"c90":8.0,"w90":19.0,"c120":7.0,"w120":18.0,"cold90":157.0,"mild90":149.0,"cold120":216.0,"mild120":197.0,"slope90":0.0047545,"slope120":0.0083704,"common":217.4254222,"vehicle":207.5771812,"fixed_watts":203.0,"per_km":205.0,"common_add":224.6527778,"same_tires":false},{"car":"Tesla Model S Plaid (caps off)","make":"Tesla","cold_row90":307,"mild_row90":303,"c90":-8.0,"w90":4.0,"c120":-8.0,"w120":4.0,"cold90":188.0,"mild90":176.0,"cold120":244.0,"mild120":222.0,"slope90":0.0054965,"slope120":0.0078742,"common":247.2247737,"vehicle":237.1363636,"fixed_watts":231.0,"per_km":234.0,"common_add":252.1666667,"same_tires":true},{"car":"Tesla Model S Plaid (caps on)","make":"Tesla","cold_row90":309,"mild_row90":305,"c90":-9.0,"w90":4.0,"c120":-9.0,"w120":4.0,"cold90":189.0,"mild90":167.0,"cold120":238.0,"mild120":217.0,"slope90":0.0095195,"slope120":0.0071056,"common":243.8336643,"vehicle":245.5868263,"fixed_watts":233.5,"per_km":239.0,"common_add":249.6805556,"same_tires":true},{"car":"VW ID3 1st Plus","make":"VW","cold_row90":114,"mild_row90":116,"c90":-20.0,"w90":-10.0,"c120":-20.0,"w120":-8.0,"cold90":227.0,"mild90":201.0,"cold120":296.0,"mild120":271.0,"slope90":0.0121645,"slope120":0.0073534,"common":298.4304771,"vehicle":313.5920546,"fixed_watts":294.4,"per_km":302.2,"common_add":295.2911888,"same_tires":true}], by=id=>document.getElementById(id), selector=by("example");
-const fields={mild90:'90 km/h · warmer Wh/km',cold90:'90 km/h · colder Wh/km',mild120:'120 km/h · warmer Wh/km',w90:'90 km/h · warmer °C',c90:'90 km/h · colder °C',w120:'120 km/h · warmer °C',c120:'120 km/h · colder °C'};
-cases.forEach((v,i)=>selector.add(new Option(v.car,i)));selector.add(new Option("Your measurements","custom"));
-for (let [id,label] of Object.entries(fields)){
- let e=document.createElement("label");e.textContent=label;
- let box=document.createElement("input");box.type="number";box.id=id;box.step="any";box.required=true;
- box.oninput=()=>{selector.value='custom';calculate()};e.append(box);by("fields").append(e)
-}
-function calculate(){
- const r=by('result'),v={};
- for(const k in fields){v[k]=by(k).valueAsNumber;if(!Number.isFinite(v[k])){r.textContent="Fill in all seven readings.";return}}
- let a=v.w90-v.c90,b=v.w120-v.c120;
- if(Math.min(v.mild90,v.mild120,v.cold90)<=0||a<=0||b<=0){r.textContent="Use positive consumption figures and a warmer temperature above the colder one at each speed.";return}
- const delta=(v.cold90-v.mild90)*b/a,est=v.mild120+delta;
- if(!Number.isFinite(est)||est<=0){r.textContent="Check the readings. This combination gives an invalid estimate.";return}
- r.innerHTML="<b>"+est.toFixed(1)+" Wh/km</b> at 120 km/h in the cold<br>"+v.mild120+(delta>=0?" + ":" − ")+Math.abs(delta).toFixed(1)+" Wh/km";
- if(selector.value!='custom'){r.innerHTML+=" · measured "+cases[selector.value].cold120+" Wh/km"}
- if(a<8||b<8||a>36||b>36||Math.min(v.c90,v.c120)<-24||Math.max(v.w90,v.w120)>24)r.innerHTML+="<br>Outside the temperature coverage used in this check."
-}
-function load(){if(selector.value=='custom'){for(let k in fields)by(k).value=''}else{for(let k in fields)by(k).value=cases[selector.value][k]}calculate()}
-selector.onchange=load;selector.value='1';load();
-</script><!-- Cloudflare Web Analytics -->
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"2c6fdab292e842bdba9714609f6cd637"}'></script>
-<!-- End Cloudflare Web Analytics -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EV Range Lab has moved</title>
+  <link rel="canonical" href="https://www.rangeat70.com/winter">
+  <script>location.replace("https://www.rangeat70.com/winter" + location.search + location.hash);</script>
+  <meta http-equiv="refresh" content="0; url=https://www.rangeat70.com/winter">
+</head>
+<body>
+  <p>EV Range Lab has moved. <a href="https://www.rangeat70.com/winter">Continue to RangeAt70</a>.</p>
+</body>
 </html>
